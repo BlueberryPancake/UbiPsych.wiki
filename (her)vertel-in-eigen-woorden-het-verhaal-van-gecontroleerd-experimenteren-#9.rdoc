@@ -14,3 +14,4 @@ Definition of done
 Observatie, Hypothese testen, Experiment, Resultaat
 
 
+Observatie:
