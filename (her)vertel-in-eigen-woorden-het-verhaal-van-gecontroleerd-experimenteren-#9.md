@@ -11,9 +11,6 @@ Definition of done
 -vindbaar gemaakt op de team wiki
 
 1. 
-Observatie
-Hypothese testen
-Experiment
-Resultaat
+Observatie, Hypothese testen, Experiment, Resultaat
 
 
