@@ -43,5 +43,5 @@ Event happens
 4. Edison zorgt voor het deactiveren van iets waardoor je verplicht pauze moet nemen. (bijvoorbeeld Wi-fi)
 3. Geluid laten maken en weg laten rijden. Heel irritant dus moet je wel opstaan om het uit te zetten.
 2. Na een bepaalde tijd komt de Edison voorbij gereden die je er aan herinnert om pauze te nemen.
-### 1. De Edison een programma van piepjes laten horen. 1 Piepje, springen. 2 Piepjes, draai een rondje etc. terwijl je er achter aan loopt.  
+###De Edison een programma van piepjes laten horen. 1 Piepje, springen. 2 Piepjes, draai een rondje etc. terwijl je er achter aan loopt.  
   
