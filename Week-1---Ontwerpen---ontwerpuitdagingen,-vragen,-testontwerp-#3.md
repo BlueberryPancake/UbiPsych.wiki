@@ -1,5 +1,14 @@
 Ontwerpuitdagingen, vragen, testontwerp #3
 
+10 uur - 10:20  
+	20 problematische overgangen  
+
+10:20 - 10:45  
+	convergeren  
+
+10:45 - 11:00  
+	registreren  
+
 Punten Vera:
 
 1.  lekker in bed - moeten op staan voor school  
