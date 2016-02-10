@@ -82,3 +82,29 @@ Samen registreren
 
   
 ### De ontwerpuitdaging die wij hebben gekozen is: Lang stilzitten - Fit voelen.  
+
+
+##Vragen voor de doelgroep  
+  
+## Vragen Jill:
+
+1.	Hoe voel je je wanneer je lang stilzit achter je laptop?
+2.	Wat doe je om je fit te voelen?
+3.	Wat doe je tijdens het lange stilzitten?
+4.	Wat is het eerste dat je voelt als je denkt aan lang stilzitten?
+5.	Wat betekend fit zijn voor jou?
+6.	Wanneer voel jij je fit?
+7.	Wanneer vind je het niet erg om lang stil te zitten? Waarom?
+8.	Wat is daar anders aan dan wanneer je voor school lang stil zit?
+9.	Wat is er beter aan fit zijn dan lang stilzitten?
+10.	Wat doe je als je lang heb stilgezeten?
+11.	Waar heb je behoefte aan tijdens een lange zit?
+12.	Wat heb je nodig om het aangenamer te maken?
+13.	Waarom zit je soms lang stil?
+14.	Waar zit je het meest lang stil?
+15.	Hoe zou je je willen voelen bij het vooruitzicht van een lange zit?
+16.	Wat voor voordelen heeft lang stilzitten?
+17.	Wat voor nadelen heeft fit zijn?
+18.	Hoe erg vind je het om stil te zitten?
+19.	Wat zou je bereid zijn om te doen om fit te zijn? 
+20.	Als je dit al doet, helpt het? Waarom?
