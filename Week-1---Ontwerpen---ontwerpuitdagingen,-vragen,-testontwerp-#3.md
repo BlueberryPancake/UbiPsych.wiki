@@ -1,10 +1,10 @@
 Ontwerpuitdagingen, vragen, testontwerp #3
 
 Punten Jill:
+
 1.	Verward – helder
 2.	Afleiding – geconcentreerd
 3.	Stram – soepel
-
 4.	Chaos – overzicht
 5.	Geen internet – vloeiende verbinding
 6.	Programma loopt vast – Programma loopt vloeiend
