@@ -30,4 +30,38 @@ Bedenk welke vragen je in je probe wil stellen -> geef ze een ideale wereld opdr
 
 Spreek willekeurig een student aan -> stel de belangrijkste vragen -> vraag door -> bedank correspondent -> spreek een andere willekeurige student aan (herhaal dit een paar keer en maak dan een analyse)  
 
+## Vera
+
+### 1. Oberserveren  
+Een klas uitkiezen waar je mag testen.
+Ga in de klas zitten en observeer de les.
+Kijk wat opvalt (raken mensen afgeleid, verzitten ze vaak? willen ze pauze?)
+Naderhand vragen stellen
+
+
+### 2. Twee testgroepen :+1: 
+Verdeel de testgroep in 2en.  
+Groep 1 krijgt les in een oncomfortabele omgeving. Ook krijgen ze maar 1 keer pauze.  
+Groep 2 krijgt fijne stoelen, en moeten eens in de zoveeltijd even staan, lopen, een oefening doen.  
+Observeer wat opvalt.  
+Interview de groepen naderhand.  
+
+### 3. Laddering interview
+Vind enkele studenten om te interviewen.   
+Vraag of je het interview mag opnemen.   
+Stel van te voren vragen op. 
+Wanneer een student antwoord geeft, vraag zoveel mogelijk door op wat hij zegt, om op achterliggende gedachten te komen.  
+Schrijf het hele interview uit.  
+Analyseer.  
+
+
+### 4.  Probe
+Zoek een groep studenten om een probe bij uit te zetten.  
+De probe wordt een boekje waar verschillende opdrachten en vragen in staan, omdat het dan makkelijk mee in de tas kan. 
+De probe behandeld de situatie voor / tijdens / na  het werken.   
+In het onderdeel 'tijdens' staan soms opdrachtjes om de student op te laten staan of iets uit te laten voeren. 
+Vragen volgen naar aanleiding van de opdrachtjes.  
+
+
+
 
