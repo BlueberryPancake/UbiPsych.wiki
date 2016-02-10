@@ -1,5 +1,5 @@
 ##Flows Jill
-###Fly on the wall
+###Fly on the wall :+1: 
 Locatie bedenken > best gepaste locatie kiezen > inventariseren wanneer er veel mensen zijn > twee testmomenten uitzoeken (hoorcollege/werkcollege) > tactische plek uitzoeken om te observeren > op gekozen testmoment observeren > registreren wat ik observeer > conclusie trekken.  
 
 ###Probe
@@ -39,7 +39,7 @@ Kijk wat opvalt (raken mensen afgeleid, verzitten ze vaak? willen ze pauze?)
 Naderhand vragen stellen
 
 
-### 2. Twee testgroepen :+1: 
+### 2. Twee testgroepen 
 Verdeel de testgroep in 2en.  
 Groep 1 krijgt les in een oncomfortabele omgeving. Ook krijgen ze maar 1 keer pauze.  
 Groep 2 krijgt fijne stoelen, en moeten eens in de zoveeltijd even staan, lopen, een oefening doen.  
