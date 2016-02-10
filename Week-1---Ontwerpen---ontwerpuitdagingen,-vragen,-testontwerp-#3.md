@@ -8,8 +8,8 @@ Samen convergeren
 
 10:45 - 11:00  
 Samen registreren  
-
-
+  
+  
 Punten Vera:
 
 1.  lekker in bed - moeten op staan voor school  
@@ -78,4 +78,7 @@ Punten Jesse:
 17.	geen studieplek -> studieplek
 18.	natschool -> goed werkende workspace
 19.	hint -> goed intranet
-20.	verveling -> druk bezig
+20.	verveling -> druk bezig  
+
+  
+De ontwerpuitdaging die wij hebben gekozen is: Lang stilzitten - Fit voelen.  
