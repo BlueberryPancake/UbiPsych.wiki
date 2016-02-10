@@ -22,3 +22,26 @@ Punten Jill:
 18.	Inspiratieloos – bruisende waterval van ideeën
 19.	Zware tas – alles bij je hebben zonder te sjouwen
 20.	Duf binnen zitten – natuurlijke omgeving met prettige temperatuur
+
+Punten Jesse:
+
+1.	te laat -> op tijd
+2.	laptop leeg -> laptop vol
+3.	geen brood in huis -> ontbijten
+4.	psychische klachten -> mentaal gezond
+5.	ongezond -> gezond
+6.	geen vrije tijd -> vrije tijd
+7.	Onvoldoende -> voldoende
+8.	vermoeid -> energiek
+9.	in bed liggen -> slapen
+10.	jaar 1 -> afstuderen
+11.	slaaptekort -> uitgerust
+12.	rugklachten -> goede rug
+13.	stapel boeken -> boeken gelezen
+14.	bank hangen -> sporten
+15.	ideeloos -> geïnspireert
+16.	uitstellen -> op tijd inleveren
+17.	geen studieplek -> studieplek
+18.	natschool -> goed werkende workspace
+19.	hint -> goed intranet
+20.	verveling -> druk bezig
