@@ -32,7 +32,7 @@ Spreek willekeurig een student aan -> stel de belangrijkste vragen -> vraag door
 
 ## Flows Vera
 
-### 1. Oberserveren  
+### 1. Observeren  
 Een klas uitkiezen waar je mag testen.
 Ga in de klas zitten en observeer de les.
 Kijk wat opvalt (raken mensen afgeleid, verzitten ze vaak? willen ze pauze?)
