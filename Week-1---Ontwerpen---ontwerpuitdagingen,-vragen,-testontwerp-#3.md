@@ -1,13 +1,14 @@
 Ontwerpuitdagingen, vragen, testontwerp #3
 
 10 uur - 10:20  
-	20 problematische overgangen  
+Ieder voor zich 20 problematische overgangen bedenken  
 
 10:20 - 10:45  
-	convergeren  
+Samen convergeren  
 
 10:45 - 11:00  
-	registreren  
+Samen registreren  
+
 
 Punten Vera:
 
