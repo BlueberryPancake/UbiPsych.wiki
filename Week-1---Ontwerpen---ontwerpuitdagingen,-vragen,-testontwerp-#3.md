@@ -107,8 +107,9 @@ Samen registreren
 17.	Wat voor nadelen heeft fit zijn?
 18.	Hoe erg vind je het om stil te zitten?
 19.	Waar zou je bereid toe zijn om te doen om fit te zijn? 
-20.	Als je dit al doet, helpt het? Waarom?
-Vragen Vera:
+20.	Als je dit al doet, helpt het? Waarom?  
+
+## Vragen Vera:  
 
 1.   Hoelang zit je gemiddeld per dag stil?  
 2.   Waar komt dat door?  
@@ -127,3 +128,26 @@ Vragen Vera:
 15.  Doe je aan activiteiten naast school/werk?  
 16.  Welke zijn dit?  
 17.  Wat vind je hier wel of niet fijn aan?  
+
+## Vragen Jesse:  
+
+1.	Hoe lang zit jij gemiddeld per dag?  
+2.	Waar zit je op?  
+3.	Hoe vaak sta je op als je zit?  
+4.	Rek jij je veel uit?  
+5.	Vind jij dat je fijn kan zitten op school?  
+6.	Vind jij dat je fijn kan zitten thuis?  
+7.	Hoe zit jij als je op een stoel zit?  
+8.	Vind jij het vervelend om lang stil te zitten?  
+9.	Zou jij hier verandering in willen brengen?  
+10.	Zo ja hoe dan?  
+11.	Hoe voel jij je fit?  
+12.	Wat ga je doen als je vindt dat je te lang hebt gezeten?  
+13.	Wat doe jij er al aan om jezelf fit te voelen?  
+14.	Wat versta jij onder je fit voelen?  
+15.	Voel jij je graag fit?  
+16.	Waar wordt je blij van?  
+17.	Kun je dit toepassen op je zitgedrag?  
+18.	Beweeg jij veel als je zit?  
+19.	Ga jij vaak verzitten?  
+20.	Hoe ziet jouw ideale zitplek eruit?  
