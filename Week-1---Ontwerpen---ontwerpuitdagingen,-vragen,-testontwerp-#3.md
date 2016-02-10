@@ -1,4 +1,4 @@
-Ontwerpuitdagingen, vragen, testontwerp #3
+# Ontwerpuitdagingen, vragen, testontwerp #3
 
 10 uur - 10:20  
 Ieder voor zich 20 problematische overgangen bedenken  
@@ -10,7 +10,7 @@ Samen convergeren
 Samen registreren  
   
   
-Punten Vera:
+## Punten Vera:
 
 1.  lekker in bed - moeten op staan voor school  
 2.  thuis komen - eten op tafel  
@@ -34,7 +34,7 @@ Punten Vera:
 20. CMD'er - professional zijn  
 
 
-Punten Jill:
+## Punten Jill:
 
 1.	Verward – helder
 2.	Afleiding – geconcentreerd
@@ -57,7 +57,7 @@ Punten Jill:
 19.	Zware tas – alles bij je hebben zonder te sjouwen
 20.	Duf binnen zitten – natuurlijke omgeving met prettige temperatuur
 
-Punten Jesse:
+## Punten Jesse:
 
 1.	te laat -> op tijd
 2.	laptop leeg -> laptop vol
@@ -81,4 +81,4 @@ Punten Jesse:
 20.	verveling -> druk bezig  
 
   
-De ontwerpuitdaging die wij hebben gekozen is: Lang stilzitten - Fit voelen.  
+## De ontwerpuitdaging die wij hebben gekozen is: Lang stilzitten - Fit voelen.  
