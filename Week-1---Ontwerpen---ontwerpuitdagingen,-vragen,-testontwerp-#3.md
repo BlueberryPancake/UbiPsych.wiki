@@ -108,3 +108,22 @@ Samen registreren
 18.	Hoe erg vind je het om stil te zitten?
 19.	Waar zou je bereid toe zijn om te doen om fit te zijn? 
 20.	Als je dit al doet, helpt het? Waarom?
+Vragen Vera:
+
+1.   Hoelang zit je gemiddeld per dag stil?  
+2.   Waar komt dat door?  
+3.   Om hoeveel dagen per week gaat het?  
+4.   Welke gevolgen heeft dit voor je werkflow?  
+5.   Wat zou je anders willen?  
+6.   Op wat voor stoelen zit je gedurende de dag?  
+7.   Hoevaak neem je pauzes tussen door?  
+8.   Hoelang neem je pauze?  
+9.   Wat doe je tijdens je pauzes?  
+10.  Hoevaak sta je even op tussen het werk door?  
+11.  Ga je ook wel eens een rondje lopen?  
+12.  Hoe ervaar je het om lang achter elkaar te zitten?  
+13.  Waar heb je last van?  
+14.  Heb je ook last van lichamelijke klachten?  
+15.  Doe je aan activiteiten naast school/werk?  
+16.  Welke zijn dit?  
+17.  Wat vind je hier wel of niet fijn aan?  
