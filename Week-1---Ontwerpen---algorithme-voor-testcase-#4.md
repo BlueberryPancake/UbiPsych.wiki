@@ -30,7 +30,7 @@ Bedenk welke vragen je in je probe wil stellen -> geef ze een ideale wereld opdr
 
 Spreek willekeurig een student aan -> stel de belangrijkste vragen -> vraag door -> bedank correspondent -> spreek een andere willekeurige student aan (herhaal dit een paar keer en maak dan een analyse)  
 
-## Vera
+## Flows Vera
 
 ### 1. Oberserveren  
 Een klas uitkiezen waar je mag testen.
