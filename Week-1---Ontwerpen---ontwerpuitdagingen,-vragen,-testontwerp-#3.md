@@ -106,5 +106,5 @@ Samen registreren
 16.	Wat voor voordelen heeft lang stilzitten?
 17.	Wat voor nadelen heeft fit zijn?
 18.	Hoe erg vind je het om stil te zitten?
-19.	Wat zou je bereid zijn om te doen om fit te zijn? 
+19.	Waar zou je bereid toe zijn om te doen om fit te zijn? 
 20.	Als je dit al doet, helpt het? Waarom?
