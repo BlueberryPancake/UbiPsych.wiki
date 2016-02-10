@@ -151,3 +151,35 @@ Samen registreren
 18.	Beweeg jij veel als je zit?  
 19.	Ga jij vaak verzitten?  
 20.	Hoe ziet jouw ideale zitplek eruit?  
+
+## Geselecteerde vragen:  
+
+    Hoe voel je je wanneer je lang stilzit achter je laptop?  
+    Wat doe je om je fit te voelen?  
+    Wat doe je tijdens het lange stilzitten?  
+    Wat betekent fit zijn voor jou?  
+    Wanneer voel jij je fit?  
+    Wanneer vind je het niet erg om lang stil te zitten? Waarom?  
+    Wat is daar anders aan dan wanneer je voor school lang stil zit?  
+    Wat doe je als je lang heb stilgezeten?  
+    Wat heb je nodig om het aangenamer te maken?  
+    Waarom zit je soms lang stil?  
+    Wat voor nadelen heeft fit zijn?  
+    Hoe erg vind je het om stil te zitten?  
+    Wat zou je bereid zij te doen om fit te zijn?  
+    Als je dit al doet, helpt het? Waarom?  
+
+    Hoelang zit je gemiddeld per dag stil?  
+    Om hoeveel dagen per week gaat het?  
+    Welke gevolgen heeft dit voor je werkflow?  
+    Op wat voor stoelen zit je gedurende de dag?  
+    Hoevaak neem je pauzes tussen door?  
+    Hoelang neem je pauze?  
+    Wat doe je tijdens je pauzes?  
+    Heb je ook last van lichamelijke klachten?  
+
+    Hoe zit jij als je op een stoel zit?  
+    Wat ga je doen als je vindt dat je te lang hebt gezeten?  
+    Wat doe jij er al aan om jezelf fit te voelen?  
+    Wat versta jij onder je fit voelen?  
+    Hoe ziet jouw ideale zitplek eruit?  
