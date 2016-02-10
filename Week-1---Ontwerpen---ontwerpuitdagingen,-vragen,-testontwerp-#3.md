@@ -1,26 +1,27 @@
 Ontwerpuitdagingen, vragen, testontwerp #3
 
 Punten Vera:
-1.  lekker in bed - moeten op staan voor school
-2.  thuis komen - eten op tafel
-3.  chaos - orde
-4.  onduidelijkheid - weten wat er gedaan moet worden
-5.  trek op school - lekker broodje
-6.  slechte wifi - ongestoord doorwerken
-7.  opstartproblemen - motivatie om te werken
-8.  moe op school - kunnen werken
-9.  reizen naar huis - lekker warm thuis
-10. koud op RDM - warm
-11. brainstormideeen - veel ideeen
-12. ziek thuis - gezond
-13. wat moet ik eten - nieuw recept proberen
-14. githubaccount maken - weten hoe het werkt
-15. zin in koffie - lekker warm kopje koffie
-16. vies van de regen - schoon gedouched
-17. niet kunnen tekenen - goed kunnen uitbeelden
-18. verlegen - een goede presentatie geven
-19. nieuw groepje - goed kunnen samenwerken
-20. CMD'er - professional zijn
+
+1.  lekker in bed - moeten op staan voor school  
+2.  thuis komen - eten op tafel  
+3.  chaos - orde  
+4.  onduidelijkheid - weten wat er gedaan moet worden  
+5.  trek op school - lekker broodje  
+6.  slechte wifi - ongestoord doorwerken  
+7.  opstartproblemen - motivatie om te werken  
+8.  moe op school - kunnen werken  
+9.  reizen naar huis - lekker warm thuis  
+10. koud op RDM - warm  
+11. brainstormideeen - veel ideeen  
+12. ziek thuis - gezond  
+13. wat moet ik eten - nieuw recept proberen  
+14. githubaccount maken - weten hoe het werkt  
+15. zin in koffie - lekker warm kopje koffie  
+16. vies van de regen - schoon gedouched  
+17. niet kunnen tekenen - goed kunnen uitbeelden  
+18. verlegen - een goede presentatie geven  
+19. nieuw groepje - goed kunnen samenwerken  
+20. CMD'er - professional zijn  
 
 
 Punten Jill:
