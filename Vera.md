@@ -24,6 +24,24 @@ Vera
 
 ## Week 2  
 
+##### Testen  
 
+16. YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop  
+17. RELIABILITY & VALIDITY That's the QUESTION  
+
+##### Analyse  
+
+14. PERCEPTIE versus COGNITIE  
+15. STROOP EFFECT & LATERALISATIE van het BREIN  
+
+##### Ontwerpen  
+
+18. Probleem opdelen  
+19. Testontwerp  
+
+##### Prototypen  
+
+5. Werken testen met Q Edison  
+6. Q Edison *and beyond*  
 
     
