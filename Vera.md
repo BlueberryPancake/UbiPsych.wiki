@@ -44,4 +44,26 @@ Vera
 5. Werken testen met Q Edison  
 6. Q Edison *and beyond*  
 
-    
+## Week 3   
+
+##### Testen  
+
+21. Uitvoer gecontroleerde test van het IoT apparaat en/of service  
+22. Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?    
+
+##### Analyse  
+
+23. Communicatie als zuivere vorm van informatiedracht  
+24. De toekomst van Mens-Machine-Interactie Is brein-machine communicatie  
+
+##### Ontwerpen  
+
+25. Vul het vacuum  
+26. Voorbij het vacuum  
+
+##### Prototypen  
+
+27. Sensor, open u!    
+28. Na input komt...   
+
+##### Week 4
