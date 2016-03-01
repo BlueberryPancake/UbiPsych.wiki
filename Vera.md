@@ -1,5 +1,3 @@
-Vera  
-
 ## Week 1  
 
 ##### Testen  
