@@ -4,7 +4,7 @@ Vera
 
 ##### Testen  
 
-9. Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
+*9. Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
 10. Gecontroleerd experiment uitvoeren  
 
 ##### Analyse  
