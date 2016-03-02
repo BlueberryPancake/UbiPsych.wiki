@@ -57,6 +57,8 @@
 ##### Ontwerpen  
 
 25. Vul het vacuum  
+
+![Enchanted Objects](http://enchantedobjects.com/wp-content/uploads/EnchantedObjectsPoster.png)
 26. Voorbij het vacuum  
 
 ##### Prototypen  
