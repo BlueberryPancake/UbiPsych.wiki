@@ -58,7 +58,13 @@
 
 25. Vul het vacuum  
 
-![Enchanted Objects](http://enchantedobjects.com/wp-content/uploads/EnchantedObjectsPoster.png)
+**Smart Workspaces**
+
+The Internet of Things is eigenlijk overal te bedenken. Sommige technologieen om onze omgeving prettiger te maken zonder dat we daar zelf veel moeite voor hoeven, bestaan al. Zoals de slimme thermostaat. En google die bijhoudt dat ik elke dag naar mijn werk ga, laat mij op een dag weten hoe laat ik van huis moet vertrekken en welke bus ik moet nemen. In de toekomst zullen er nog veel meer apparaten of wel bij ons thuis, of wel op de werkplek, met elkaar samen werken. De lampen gaan uit wanneer je je huis verlaat. De printer bestelt zelf alvast nieuwe inkt als deze bijna op is. Smart Workspaces zullen werkplekken zijn waar verschillende apparaten op zo'n manier samen werken, dat het de planning in het bedrijf makkelijker maakt, de productiviteit van werknemers verhoogt,en ze tijd bespaard.
+
+Ons concept heeft natuurlijk heel veel te maken een werkplek: door het lang zitten voor (school)werk, zakt iemand op een gegeven moment in, waardoor de productiviteit waarschijnlijk lager wordt, maar er ook lichamelijke klachten het gevolg kunnnen zijn. Ons product zou een onderdeel kunnen zijn van een ecosysteem dat we in de toekomst een Smart Workspace noemen.
+
+
 26. Voorbij het vacuum  
 
 ##### Prototypen  
