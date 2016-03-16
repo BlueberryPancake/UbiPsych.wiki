@@ -94,4 +94,5 @@ Wil je iets ingewikkelders uitvoeren met waarden meten bijvoorbeeld, dan kun je 
   
 Zo, nu is het tijd voor:  
 *drumroll*   
-!!!TAART!!!  
+!!!TAART!!!
+![Taart](https://www.facebook.com/photo.php?fbid=697340660369396&set=a.134837236619744.17447.100002804046917&type=3&theater)
