@@ -55,7 +55,7 @@ We hebben [hier](https://drive.google.com/file/d/0B93btzVX2V77VUdlcmVEOWtib0E/vi
 Een probleem wat wij constateren is dat studenten die lang stil achter hun laptop moeten zitten, last van lichamelijke klachten krijgen. Onze beginsituaties is dus: *Lichamelijke klachten door lang stil zitten*  
 Het doel dat wij willen bereiken is: *Productief kunnen werken zonder lichamelijke klachten als gevolg*  
   
-Ladder of enchantment:
+Ladder of enchantment:  
 [Augmentation](https://drive.google.com/file/d/0B93btzVX2V77dV9IbkNLTGpLVzA/view?usp=sharing)  
 [Personalization](https://drive.google.com/file/d/0B93btzVX2V77b0lSVEh0bXBZcWs/view?usp=sharing)  
 [Socialization](https://drive.google.com/file/d/0B93btzVX2V77UFNOLVVHRU1yV2s/view?usp=sharing)  
