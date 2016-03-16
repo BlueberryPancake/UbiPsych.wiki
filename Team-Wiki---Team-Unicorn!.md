@@ -44,8 +44,11 @@ We hebben visualisaties gemaakt van de gedragexperiment begrippen om inzichtelij
   
 ### Analyseren  
 We hebben het verschil tussen perceptie en cognitie inzichtelijk gemaakt met [deze afbeelding](https://drive.google.com/file/d/0B5e1IbSIYwivbFFScWF5WDRTNFU/view?usp=sharing). Gewaarwording/perceptie is hoe iets ervaren wordt door iemand. Cognitie is wat iemand aangeleerd heeft. 
+[Mentaal model en Cognitief model](https://drive.google.com/file/d/0B93btzVX2V77NmVrdkVGMXA0dUk/view?usp=sharing)  
+[Affordance](https://drive.google.com/file/d/0B5e1IbSIYwivaW5EaUF4LXlCU2M/view?usp=sharing)  
+[Human centered, human factors, neuro-ethologie](https://drive.google.com/file/d/0B5e1IbSIYwivaFNoTHB2YmFTS0E/view?usp=sharing)  
   
-  
+
   
 ### Ontwerpen  
   
