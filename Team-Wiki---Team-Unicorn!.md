@@ -38,10 +38,10 @@ Bij Prototypen hebben we gekeken naar [wat de Q-Edison nou eigenlijk allemaal ka
 ### Testen  
 We hebben bij testen gekeken naar in wat voor soort ruimtes we onze test kunnen uitvoeren.  
 Dit zijn de [hoorcollegezaal op Willem de Kooning](https://drive.google.com/file/d/0B5e1IbSIYwivSmp0YjRJaW9Ecnc/view?usp=sharing) en de [tussenverdieping van de Wijnhaven](https://drive.google.com/file/d/0B5e1IbSIYwivckluS29VdEtBM1k/view?usp=sharing).  
-Ook hebben we gekeken naar welke aspecten we rekening mee moeten houden om de test geloofwaardig te maken.  
-Dit zijn: [validity](https://drive.google.com/file/d/0B5e1IbSIYwivVVhrdlpzY25LcTQ/view?usp=sharing), [bias](https://drive.google.com/file/d/0B5e1IbSIYwivT2stalA5Z1Rwd2c/view?usp=sharing) en [reliability](https://drive.google.com/file/d/0B5e1IbSIYwivdHdzRGh5LTFWV3c/view?usp=sharing).
-    
-
+Ook hebben we gekeken naar welke aspecten we rekening mee moeten houden om een gecontroleerd experiment uit te voeren. Dit zijn: [validity](https://drive.google.com/file/d/0B5e1IbSIYwivVVhrdlpzY25LcTQ/view?usp=sharing), [bias](https://drive.google.com/file/d/0B5e1IbSIYwivT2stalA5Z1Rwd2c/view?usp=sharing) en [reliability](https://drive.google.com/file/d/0B5e1IbSIYwivdHdzRGh5LTFWV3c/view?usp=sharing).  
+  
+We hebben visualisaties gemaakt van de gedragexperiment begrippen om inzichtelijk te maken waar we op moeten letten. Dit zijn: [reproduceerbaarheid](https://drive.google.com/file/d/0B93btzVX2V77SzFIb0hBYkdEbHM/view?usp=sharing), [nominale schaal vs. ordinale schaal](https://drive.google.com/file/d/0B93btzVX2V77eVNXS0xVSzhsdU0/view?usp=sharing), [interval vs. ratio](https://drive.google.com/file/d/0B93btzVX2V77a2ticzVkOXhpV00/view?usp=sharing).
+  
 ### Analyseren  
   
 ### Ontwerpen  
