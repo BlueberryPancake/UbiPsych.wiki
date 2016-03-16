@@ -64,6 +64,10 @@ Ladder of enchantment:
 
   
 ### Prototypen  
+In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?  
+
+Als je een bewegend object nodig hebt, kun je het beste voor een Q-Edison kiezen, omdat een Q-Edison zich dmv sensoren en wielen kan verplaatsen.  
+Wil je iets ingewikkelders uitvoeren met waarden meten bijvoorbeeld, dan kun je het beste kiezen voor een Arduino, omdat je aan een Arduino een grote verscheidenheid van sensoren kan koppelen.  
   
   
 ## Iteratie 3  
