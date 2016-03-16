@@ -1,73 +1,80 @@
-## Week 1  
+### Week 1  
 
-##### Testen  
+###### Testen  
 
-**9. Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  **
-De basiselementen van een gecontroleerd experiment zijn:
-Observatie
-_De Q Edison kan zelf rijden en van richting veranderen._
+9. Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
+De basiselementen van een gecontroleerd experiment zijn:  
+Observatie  
+_De Q Edison kan zelf rijden en van richting veranderen._  
 
-Hypothese testen:
-_Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting._
+Hypothese testen:  
+_Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting._  
 
-Experiment:
-_Proberen of de Q Edison zelfstandig een bocht door kan._
+Experiment:  
+_Proberen of de Q Edison zelfstandig een bocht door kan._  
 
-Resultaat:
-_Bij doorzichtige voorwerpen gaat het moeilijk. _
+Resultaat:  
+_Bij doorzichtige voorwerpen gaat het moeilijk. _  
 
-**10. Gecontroleerd experiment uitvoeren  **
+10. Gecontroleerd experiment uitvoeren  
+Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
+Uit de kennis die ik heb stel ik een hypothese op. _ik denk dat dit .. zo werkt_    
+Voor dat ik deze hypothese ga testen moet ik rekening houden met een aantal variabelen:    
+independent variables: ?  
+dependent variables: ?   
+constant varialbes: deze staan vast  
 
-##### Analyse  
+
+###### Analyse  
 
 7. Toepasselijkheid van menselijke maat op drones  
 8. Video van paradox: Toepasselijkheid van menselijke maat op drones  
 
-##### Ontwerpen  
+###### Ontwerpen  
 
 3. Ontwerpuitdagingen, vragen testontwerp  
 4. Algoritme voor testcase  
 
-##### Prototypen  
+###### Prototypen  
 
 5. Werken testen met Q Edison  
 6. Q Edison *and beyond*  
 
-## Week 2  
+### Week 2  
 
-##### Testen  
+###### Testen  
 
 16. YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop  
 17. RELIABILITY & VALIDITY That's the QUESTION  
 
-##### Analyse  
+###### Analyse  
 
 14. PERCEPTIE versus COGNITIE  
 15. STROOP EFFECT & LATERALISATIE van het BREIN  
 
-##### Ontwerpen  
+###### Ontwerpen  
 
 18. Probleem opdelen  
 19. Testontwerp  
 
-##### Prototypen  
+###### Prototypen  
 
 5. Werken testen met Q Edison  
 6. Q Edison *and beyond*  
 
-## Week 3   
+### Week 3   
 
-##### Testen  
+###### Testen  
 
 21. Uitvoer gecontroleerde test van het IoT apparaat en/of service  
 22. Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?    
 
-##### Analyse  
+###### Analyse  
 
 23. Communicatie als zuivere vorm van informatiedracht  
 24. De toekomst van Mens-Machine-Interactie Is brein-machine communicatie  
 
-##### Ontwerpen  
+###### Ontwerpen  
 
 25. Vul het vacuum  
 
@@ -80,9 +87,9 @@ Ons concept heeft natuurlijk heel veel te maken een werkplek: door het lang zitt
 
 26. Voorbij het vacuum  
 
-##### Prototypen  
+###### Prototypen  
 
 27. Sensor, open u!    
 28. Na input komt...   
 
-## Week 4
+### Week 5
