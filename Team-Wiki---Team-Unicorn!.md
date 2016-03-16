@@ -3,7 +3,7 @@
   
 ## Iteratie 1  
 
-### Test  
+### Testen  
 We hebben de Q-Edison ontvangen en hebben al spelenderwijs ontdekt hoe het werkt.  
 [Experiment Q-Edison](https://drive.google.com/file/d/0B93btzVX2V77NURJV0RWRFNlV28/view?usp=sharing)  
 // notities toevoegen (nu niet bij)  
@@ -11,7 +11,7 @@ We hebben de Q-Edison ontvangen en hebben al spelenderwijs ontdekt hoe het werkt
 [Experiment Q-Edison waaruit wij kunnen concluderen dat de Edison op basis van licht, objecten ziet.](https://drive.google.com/file/d/0B93btzVX2V77STlhOGxKSGg5VGM/view?usp=sharing)  
 
   
-### Analyse  
+### Analyseren  
 [De menselijke maat toegepast op drones](https://drive.google.com/file/d/0B93btzVX2V77WExGMTZ2OHVwRHc/view?usp=sharing)  
   
 De toepassingen waar wij mogelijke potentie in zien met betrekking tot drones zijn: sensorische input, registreren/meten van licht, samenwerken en doel bereiken.  
@@ -22,41 +22,42 @@ Een sensor reageert op een bepaald type input terwijl een mens alles tegelijkert
 [Q-Edison volgt licht](https://drive.google.com/file/d/0B93btzVX2V77ZDhkVzhoNzNWWWM/view?usp=sharing)  
   
   
-### Ontwerp  
+### Ontwerpen  
+Bij 
+[Ontwerpuitdagingen, vragen, testontwerp ](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Ontwerpen---ontwerpuitdagingen,-vragen,-testontwerp-%233)
   
   
-  
-### Prototype  
+### Prototypen  
   
   
 ## Iteratie 2  
   
-### Test  
+### Testen  
   
-### Analyse  
+### Analyseren  
   
-### Ontwerp  
+### Ontwerpen  
   
-### Prototype  
+### Prototypen  
   
   
 ## Iteratie 3  
   
-### Test  
+### Testen  
   
-### Analyse  
+### Analyseren  
   
-### Ontwerp  
+### Ontwerpen  
   
-### Prototype  
+### Prototypen  
   
   
 ## Iteratie 4  
   
-### Test  
+### Testen  
   
-### Analyse  
+### Analyseren  
   
-### Ontwerp  
+### Ontwerpen  
   
-### Prototype
+### Prototypen
