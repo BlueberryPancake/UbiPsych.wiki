@@ -59,36 +59,48 @@ De reden dat ik voor deze workshop heb gekozen is omdat ik dit nog nooit gedaan 
    
 RELIABILITY & VALIDITY That's the QUESTION  
 
+----------------------------------------------------------------------
+
 ###### Analyse  
 
-14. PERCEPTIE versus COGNITIE  
-15. STROOP EFFECT & LATERALISATIE van het BREIN  
+PERCEPTIE versus COGNITIE  
+STROOP EFFECT & LATERALISATIE van het BREIN  
+
+----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
-18. Probleem opdelen  
-19. Testontwerp  
+Probleem opdelen  
+Testontwerp  
+
+----------------------------------------------------------------------
 
 ###### Prototypen  
 
-5. Werken testen met Q Edison  
-6. Q Edison *and beyond*  
+Werken testen met Q Edison  
+Q Edison *and beyond*  
+
+----------------------------------------------------------------------
 
 ### Week 3   
 
 ###### Testen  
 
-21. Uitvoer gecontroleerde test van het IoT apparaat en/of service  
-22. Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?    
+Uitvoer gecontroleerde test van het IoT apparaat en/of service  
+Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?    
+
+----------------------------------------------------------------------
 
 ###### Analyse  
 
-23. Communicatie als zuivere vorm van informatiedracht  
-24. De toekomst van Mens-Machine-Interactie Is brein-machine communicatie  
+Communicatie als zuivere vorm van informatiedracht  
+De toekomst van Mens-Machine-Interactie Is brein-machine communicatie  
+
+----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
-25. Vul het vacuum  
+Vul het vacuum  
 
 **Smart Workspaces**
 
@@ -97,11 +109,15 @@ The Internet of Things is eigenlijk overal te bedenken. Sommige technologieen om
 Ons concept heeft natuurlijk heel veel te maken een werkplek: door het lang zitten voor (school)werk, zakt iemand op een gegeven moment in, waardoor de productiviteit waarschijnlijk lager wordt, maar er ook lichamelijke klachten het gevolg kunnnen zijn. Ons product zou een onderdeel kunnen zijn van een ecosysteem dat we in de toekomst een Smart Workspace noemen.
 
 
-26. Voorbij het vacuum  
+Voorbij het vacuum  
+
+----------------------------------------------------------------------
 
 ###### Prototypen  
 
-27. Sensor, open u!    
-28. Na input komt...   
+Sensor, open u!    
+Na input komt...   
+
+----------------------------------------------------------------------
 
 ### Week 5
