@@ -73,9 +73,10 @@ Wil je iets ingewikkelders uitvoeren met waarden meten bijvoorbeeld, dan kun je 
 ## Iteratie 3  
   
 ### Testen  
+![Facts and Hypothesis](https://drive.google.com/file/d/0B93btzVX2V77WHpTMkhlT3dIemc/view?usp=sharing)  
 ![]()  
-![]()  
-![Experiment](https://drive.google.com/file/d/0B93btzVX2V77WHpTMkhlT3dIemc/view?usp=sharing)
+![]()
+![]()
   
 ### Analyseren  
   
@@ -98,4 +99,4 @@ Wil je iets ingewikkelders uitvoeren met waarden meten bijvoorbeeld, dan kun je 
 Zo, nu is het tijd voor:  
 *drumroll*   
 !!!TAART!!!
-![Taart]()
+![Taart](https://scontent-ams3-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/10154157_697340660369396_3366552440041532334_n.jpg?oh=6d52d1f62558e483315a1751018a18a2&oe=5756226B)
