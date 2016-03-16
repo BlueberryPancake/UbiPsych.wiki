@@ -14,7 +14,7 @@ Experiment:
 _Proberen of de Q Edison zelfstandig een bocht door kan._  
 
 Resultaat:  
-_Bij doorzichtige voorwerpen gaat het moeilijk. _  
+_Bij doorzichtige voorwerpen gaat het moeilijk._  
 
 ----------------------------------------------------------------------
 
