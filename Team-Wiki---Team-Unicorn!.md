@@ -24,3 +24,40 @@ Een sensor reageert op een bepaald type input terwijl een mens alles tegelijkert
   
   
 ### Ontwerp  
+  
+  
+  
+### Prototype  
+  
+  
+## Iteratie 2  
+  
+### Test  
+  
+### Analyse  
+  
+### Ontwerp  
+  
+### Prototype  
+  
+  
+## Iteratie 3  
+  
+### Test  
+  
+### Analyse  
+  
+### Ontwerp  
+  
+### Prototype  
+  
+  
+## Iteratie 4  
+  
+### Test  
+  
+### Analyse  
+  
+### Ontwerp  
+  
+### Prototype
