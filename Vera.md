@@ -2,8 +2,21 @@
 
 ##### Testen  
 
-/9. Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
-10. Gecontroleerd experiment uitvoeren  
+**9. Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  **
+De basiselementen van een gecontroleerd experiment zijn:
+Observatie
+_De Q Edison kan zelf rijden en van richting veranderen._
+
+Hypothese testen:
+_Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting._
+
+Experiment:
+_Proberen of de Q Edison zelfstandig een bocht door kan._
+
+Resultaat:
+_Bij doorzichtige voorwerpen gaat het moeilijk. _
+
+**10. Gecontroleerd experiment uitvoeren  **
 
 ##### Analyse  
 
