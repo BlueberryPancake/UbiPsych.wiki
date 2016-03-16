@@ -69,18 +69,41 @@ In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerd
 Als je een bewegend object nodig hebt, kun je het beste voor een Q-Edison kiezen, omdat een Q-Edison zich dmv sensoren en wielen kan verplaatsen.  
 Wil je iets ingewikkelders uitvoeren met waarden meten bijvoorbeeld, dan kun je het beste kiezen voor een Arduino, omdat je aan een Arduino een grote verscheidenheid van sensoren kan koppelen.  
   
+Tijdens dit deel zijn we gaan brainstormen en hebben we de volgende concepten bedacht:  
+Concept 1:  
+Iets met yoga & gamification  
+  
+Concept 2:  
+Iets met -> doel bereikt = koffie  
+Verbonden aan Internet of Things  
+  
+Concept 3:  
+Actieve opdrachten & gamification  
+Beloningssysteem  
+  
+Concept 4:  
+Sensor in de stoel  
+Zorgt voor een trigger die resulteert in het verbeteren van de houding  
   
 ## Iteratie 3  
   
 ### Testen  
 ![Facts and Hypothesis](https://drive.google.com/file/d/0B93btzVX2V77WHpTMkhlT3dIemc/view?usp=sharing)  
-![]()  
-![]()
-![]()
+![Grafiek]()  
+Experiment:   
+![Experiment Jesse]()  
+![Experiment Vera]()  
+Ons experiment heeft onze hypothese bevestigd.  
+  
+//Lab Report nog te schrijven!!  
   
 ### Analyseren  
+//tekeningen zender-ontvanger model  
+//gestalt-aantekeningen  
   
 ### Ontwerpen  
+  
+  
   
 ### Prototypen  
   
