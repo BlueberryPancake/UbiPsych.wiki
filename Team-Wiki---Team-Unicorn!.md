@@ -43,12 +43,12 @@ Ook hebben we gekeken naar welke aspecten we rekening mee moeten houden om een g
 We hebben visualisaties gemaakt van de gedragexperiment begrippen om inzichtelijk te maken waar we op moeten letten. Dit zijn: [reproduceerbaarheid](https://drive.google.com/file/d/0B93btzVX2V77SzFIb0hBYkdEbHM/view?usp=sharing), [nominale schaal vs. ordinale schaal](https://drive.google.com/file/d/0B93btzVX2V77eVNXS0xVSzhsdU0/view?usp=sharing), [interval vs. ratio](https://drive.google.com/file/d/0B93btzVX2V77a2ticzVkOXhpV00/view?usp=sharing).
   
 ### Analyseren  
-We hebben het verschil tussen perceptie en cognitie inzichtelijk gemaakt met [deze afbeelding](https://drive.google.com/file/d/0B5e1IbSIYwivbFFScWF5WDRTNFU/view?usp=sharing). Gewaarwording/perceptie is hoe iets ervaren wordt door iemand. Cognitie is wat iemand aangeleerd heeft. 
+We hebben het verschil tussen perceptie en cognitie inzichtelijk gemaakt met [deze afbeelding](https://drive.google.com/file/d/0B5e1IbSIYwivbFFScWF5WDRTNFU/view?usp=sharing). Gewaarwording/perceptie is hoe iets ervaren wordt door iemand. Cognitie is wat iemand aangeleerd heeft.  
 [Mentaal model en Cognitief model](https://drive.google.com/file/d/0B93btzVX2V77NmVrdkVGMXA0dUk/view?usp=sharing)  
 [Affordance](https://drive.google.com/file/d/0B5e1IbSIYwivaW5EaUF4LXlCU2M/view?usp=sharing)  
 [Human centered, human factors, neuro-ethologie](https://drive.google.com/file/d/0B5e1IbSIYwivaFNoTHB2YmFTS0E/view?usp=sharing)  
   
-
+We hebben [hier](https://drive.google.com/file/d/0B93btzVX2V77VUdlcmVEOWtib0E/view?usp=sharing) geëxpirimenteerd met wat wel en niet werkt met betrekking op het Stroop Effect.
   
 ### Ontwerpen  
   
