@@ -32,6 +32,8 @@ constant variables: dit zijn variabelen die ik wel kan veranderen, maar waarvan 
 ###### Analyse  
 
 Toepasselijkheid van menselijke maat op drones  
+
+
 Video van paradox: Toepasselijkheid van menselijke maat op drones  
 
 ----------------------------------------------------------------------
