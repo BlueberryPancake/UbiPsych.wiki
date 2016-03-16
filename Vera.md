@@ -16,7 +16,6 @@ _Proberen of de Q Edison zelfstandig een bocht door kan._
 Resultaat:  
 _Bij doorzichtige voorwerpen gaat het moeilijk._  
 
-----------------------------------------------------------------------
 
 Gecontroleerd experiment uitvoeren  
 Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
@@ -26,16 +25,21 @@ independent variables: ?
 dependent variables: ?   
 constant varialbes: deze staan vast  
 
+----------------------------------------------------------------------
 
 ###### Analyse  
 
 7. Toepasselijkheid van menselijke maat op drones  
 8. Video van paradox: Toepasselijkheid van menselijke maat op drones  
 
+----------------------------------------------------------------------
+
 ###### Ontwerpen  
 
 3. Ontwerpuitdagingen, vragen testontwerp  
 4. Algoritme voor testcase  
+
+----------------------------------------------------------------------
 
 ###### Prototypen  
 
