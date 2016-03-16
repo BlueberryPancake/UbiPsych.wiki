@@ -52,6 +52,16 @@ We hebben [hier](https://drive.google.com/file/d/0B93btzVX2V77VUdlcmVEOWtib0E/vi
 [De test om de dominantie van de linker hersenhelft aan te tonen](https://drive.google.com/file/d/0B93btzVX2V77emFFN0FnNks4RWM/view?usp=sharing).
   
 ### Ontwerpen  
+Een probleem wat wij constateren is dat studenten die lang stil achter hun laptop moeten zitten, last van lichamelijke klachten krijgen. Onze beginsituaties is dus: *Lichamelijke klachten door lang stil zitten*  
+Het doel dat wij willen bereiken is: *Productief kunnen werken zonder lichamelijke klachten als gevolg*  
+  
+Ladder of enchantment:
+[Augmentation](https://drive.google.com/file/d/0B93btzVX2V77dV9IbkNLTGpLVzA/view?usp=sharing)  
+[Personalization](https://drive.google.com/file/d/0B93btzVX2V77b0lSVEh0bXBZcWs/view?usp=sharing)  
+[Socialization](https://drive.google.com/file/d/0B93btzVX2V77UFNOLVVHRU1yV2s/view?usp=sharing)  
+[Gamification](https://drive.google.com/file/d/0B93btzVX2V77eG1nYjdKZ19XWEE/view?usp=sharing)    
+[Story-fication](https://drive.google.com/file/d/0B93btzVX2V77ZzNSRktvSXNGYnM/view?usp=sharing)  
+
   
 ### Prototypen  
   
