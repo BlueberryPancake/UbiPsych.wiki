@@ -36,7 +36,12 @@ Bij Prototypen hebben we gekeken naar [wat de Q-Edison nou eigenlijk allemaal ka
 ## Iteratie 2  
   
 ### Testen  
-  
+We hebben bij testen gekeken naar in wat voor soort ruimtes we onze test kunnen uitvoeren.  
+Dit zijn de [hoorcollegezaal op Willem de Kooning](https://drive.google.com/file/d/0B5e1IbSIYwivSmp0YjRJaW9Ecnc/view?usp=sharing) en de [tussenverdieping van de Wijnhaven](https://drive.google.com/file/d/0B5e1IbSIYwivckluS29VdEtBM1k/view?usp=sharing).  
+Ook hebben we gekeken naar welke aspecten we rekening mee moeten houden om de test geloofwaardig te maken.  
+Dit zijn: [validity](https://drive.google.com/file/d/0B5e1IbSIYwivVVhrdlpzY25LcTQ/view?usp=sharing), [bias](https://drive.google.com/file/d/0B5e1IbSIYwivT2stalA5Z1Rwd2c/view?usp=sharing) en [reliability](https://drive.google.com/file/d/0B5e1IbSIYwivdHdzRGh5LTFWV3c/view?usp=sharing).
+    
+
 ### Analyseren  
   
 ### Ontwerpen  
