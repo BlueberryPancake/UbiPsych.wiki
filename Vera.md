@@ -23,9 +23,9 @@ Gecontroleerd experiment uitvoeren
 Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
 Uit de kennis die ik heb stel ik een hypothese op. _ik denk dat dit .. zo werkt_    
 Voor dat ik deze hypothese ga testen moet ik rekening houden met een aantal variabelen:    
-independent variables: ?  
-dependent variables: ?   
-constant varialbes: deze staan vast  
+independent variables: deze zijn manipuleerbaar. Dit zijn variabelen die ik met opzet kan inzetten. Het geen dat ik wil testen.   
+dependent variables: deze reageren op de independent variables. Het effect het geen dat ik heb aangepast.  
+constant variables: dit zijn variabelen die ik wel kan veranderen, maar waarvan ik dat niet wil, omdat ze invloed kunnen hebben op het experiment. Om een gecontroleerd experiment uit te kunnen voeren moeten deze constant zijn (bijvoorbeeld ik observeer alleen studenten, om de zelfde tijd, in dezelfde ruimte ... etc).  
 
 ----------------------------------------------------------------------
 
