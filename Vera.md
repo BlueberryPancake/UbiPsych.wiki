@@ -3,6 +3,7 @@
 ###### Testen  
 
 Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
+    
 De basiselementen van een gecontroleerd experiment zijn:  
 Observatie  
 _De Q Edison kan zelf rijden en van richting veranderen._  
@@ -18,6 +19,7 @@ _Bij doorzichtige voorwerpen gaat het moeilijk._
 
 
 Gecontroleerd experiment uitvoeren  
+  
 Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
 Uit de kennis die ik heb stel ik een hypothese op. _ik denk dat dit .. zo werkt_    
 Voor dat ik deze hypothese ga testen moet ik rekening houden met een aantal variabelen:    
@@ -29,29 +31,33 @@ constant varialbes: deze staan vast
 
 ###### Analyse  
 
-7. Toepasselijkheid van menselijke maat op drones  
-8. Video van paradox: Toepasselijkheid van menselijke maat op drones  
+Toepasselijkheid van menselijke maat op drones  
+Video van paradox: Toepasselijkheid van menselijke maat op drones  
 
 ----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
-3. Ontwerpuitdagingen, vragen testontwerp  
-4. Algoritme voor testcase  
+Ontwerpuitdagingen, vragen testontwerp  
+Algoritme voor testcase  
 
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
-5. Werken testen met Q Edison  
-6. Q Edison *and beyond*  
+Werken testen met Q Edison  
+Q Edison *and beyond*  
 
 ### Week 2  
 
 ###### Testen  
 
-16. YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop  
-17. RELIABILITY & VALIDITY That's the QUESTION  
+YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop  
+  
+Gekozen workshop: 3d printen  
+De reden dat ik voor deze workshop heb gekozen is omdat ik dit nog nooit gedaan heb,en ik ben wel nieuwsgierig naar hoe het werkt. Ik verwacht in ieder geval dat er wordt uitgelegd hoe we een ontwerp (idee, papieren schets) om kunnen zetten tot een schema dat het apparaat kan lezen en hoe dit allemaal in zijn werk gaat. Ik denk niet dat er ruimte is voor iedereen om iets te maken, maar misschien wel per groep zodat we er in ieder geval mee bezig zijn geweest naast.  
+   
+RELIABILITY & VALIDITY That's the QUESTION  
 
 ###### Analyse  
 
