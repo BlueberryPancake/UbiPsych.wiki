@@ -1,5 +1,4 @@
-# Team Wiki  
-## Team Unicorn!  
+# Team Wiki - Team Unicorn!  
   
   
 ## Iteratie 1  
