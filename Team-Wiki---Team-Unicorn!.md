@@ -24,10 +24,13 @@ Een sensor reageert op een bepaald type input terwijl een mens alles tegelijkert
   
 ### Ontwerpen  
 Bij 
-[Ontwerpuitdagingen, vragen, testontwerp ](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Ontwerpen---ontwerpuitdagingen,-vragen,-testontwerp-%233)
+[Ontwerpuitdagingen, vragen, testontwerp](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Ontwerpen---ontwerpuitdagingen,-vragen,-testontwerp-%233) hebben we gekeken naar de problematiek onder studenten en de onderwerpen die we kunnen aanpakken.  
+  
+Vervolgens hebben we ieder [fill in blanks](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Ontwerpen---algorithme-voor-testcase-%234) een aantal flows bedacht om tests uit te kunnen voeren.
   
   
 ### Prototypen  
+Bij Prototypen hebben we gekeken naar [wat de Q-Edison nou eigenlijk allemaal kan](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Prototype---Verken-testen-met-Q-Edison-%235).
   
   
 ## Iteratie 2  
