@@ -102,19 +102,30 @@ Ons experiment heeft onze hypothese bevestigd.
 //gestalt-aantekeningen  
   
 ### Ontwerpen  
+//IoT product op persoonlijke blog  
   
+//Extrapoleer een product, is individueel  
   
+In deze les hebben we mindmaps gemaakt van de ladder of enchantment
+//mindmaps invoegen.  
   
 ### Prototypen  
+// sensor is individueel  
   
+// iets anders aansturen met arduino... ook individueel 
   
+In dit onderdeel hebben we geëxperimenteerd met de Arduino kits om te kijken of we iets konden maken om ons concept te testen.  
+
 ## Iteratie 4  
   
 ### Testen  
+//Tweede experiment, moeten we nog uitvoeren.  
   
 ### Analyseren  
+
   
 ### Ontwerpen  
+
   
 ### Prototypen  
   
