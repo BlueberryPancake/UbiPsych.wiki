@@ -48,7 +48,7 @@ We hebben het verschil tussen perceptie en cognitie inzichtelijk gemaakt met [de
 [Affordance](https://drive.google.com/file/d/0B5e1IbSIYwivaW5EaUF4LXlCU2M/view?usp=sharing)  
 [Human centered, human factors, neuro-ethologie](https://drive.google.com/file/d/0B5e1IbSIYwivaFNoTHB2YmFTS0E/view?usp=sharing)  
   
-We hebben [hier](https://drive.google.com/file/d/0B93btzVX2V77VUdlcmVEOWtib0E/view?usp=sharing) geëxpirimenteerd met wat wel en niet werkt met betrekking op het Stroop Effect.  
+We hebben [hier](https://drive.google.com/file/d/0B93btzVX2V77VUdlcmVEOWtib0E/view?usp=sharing) geëxperimenteerd met wat wel en niet werkt met betrekking op het Stroop Effect.  
 [De test om de dominantie van de linker hersenhelft aan te tonen](https://drive.google.com/file/d/0B93btzVX2V77emFFN0FnNks4RWM/view?usp=sharing).
   
 ### Ontwerpen  
