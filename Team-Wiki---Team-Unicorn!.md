@@ -162,6 +162,7 @@ Je kunt het product customizen door zelf een gewenste vorm uit te kiezen.
 Het product meet jouw beweging en de druk op het zitvlak. Ook meet het tijd, want als je even opstaat is het niet nodig dat de lamp geactiveerd wordt.  
 - Personalisation  
 Het zal een persoonlijk product worden dat te gebruiken is door één persoon. Je kan je eigen vooruitgang betreft je houding bijhouden.  
+  
 
 ### Prototypen  
   
