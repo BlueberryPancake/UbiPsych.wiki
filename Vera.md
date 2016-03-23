@@ -17,7 +17,8 @@ _Proberen of de Q Edison zelfstandig een bocht door kan._
 **Resultaat:**    
 _Bij doorzichtige voorwerpen gaat het moeilijk._  
 
-
+  
+  
 **Gecontroleerd experiment uitvoeren**  
 Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
   
@@ -35,33 +36,33 @@ Deze opdracht hebben we gezamenlijk gedaan. Er zijn daarom geen inzichten per st
    
 Toepasselijkheid van menselijke maat op drones  
 1. Niet van toepassing op drones  
-1. Geluid selecteren  
-1. Gevoelens interpreteren  
-1. Referentiekader  
-1. Warmte gewaarwording  
-1. Ruimte gewaarwording  
-1. Empathie  
-1. Intuitief handelen  
-1. Organiseren  
-1. Zelf denkend  
-1. mening uitten  
-1. gevoelens uitten  
-1. uitputting  
-1. gemoedstoestand  
-1. tijdsbesef  
-1. kennis overbrengen  
+2. Geluid selecteren  
+3. Gevoelens interpreteren  
+4. Referentiekader  
+5. Warmte gewaarwording  
+6. Ruimte gewaarwording  
+7. Empathie  
+8. Intuitief handelen  
+9. Organiseren  
+10. Zelf denkend  
+11. mening uitten  
+12. gevoelens uitten  
+13. uitputting  
+14. gemoedstoestand  
+15. tijdsbesef  
+16. kennis overbrengen  
 
 Wel van toepassing op drones:  
 1. Sensorische input  
-1. Registreren/meten van licht  
-1. Registreren/meten van geluid  
-1. Richting kiezen  
-1. Opdrachten uitvoeren  
-1. Samenwerken  
-1. Doel bereiken  
-1. Intensiteit van prikkels waarnemen  
-1. Rationeel  
-1. Afstand bestuurbaar  
+2. Registreren/meten van licht  
+3. Registreren/meten van geluid  
+4. Richting kiezen  
+5. Opdrachten uitvoeren  
+6. Samenwerken  
+7. Doel bereiken  
+8. Intensiteit van prikkels waarnemen  
+9. Rationeel  
+10. Afstand bestuurbaar  
 
 Het verschil tussen perceptie en gewaarwoording  
 //  
