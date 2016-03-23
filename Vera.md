@@ -5,13 +5,13 @@
 Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
     
 De basiselementen van een gecontroleerd experiment zijn:  
-**Observatie  **
+**Observatie**
 _De Q Edison kan zelf rijden en van richting veranderen._  
 
 **Hypothese testen:**  
 _Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting._  
 
-**Experiment: ** 
+**Experiment** 
 _Proberen of de Q Edison zelfstandig een bocht door kan._  
 
 **Resultaat:**  
@@ -31,36 +31,37 @@ constant variables: dit zijn variabelen die ik wel kan veranderen, maar waarvan 
 
 ###### Analyse  
 
-Deze opdracht hebben we gezamenlijk gedaan. Er zijn daarom geen inzichten per student  
+Deze opdracht hebben we gezamenlijk gedaan. Er zijn daarom geen inzichten per student 
+   
 Toepasselijkheid van menselijke maat op drones  
-Niet van toepassing op drones  
-Geluid selecteren  
-Gevoelens interpreteren  
-Referentiekader  
-Warmte gewaarwording  
-Ruimte gewaarwording  
-Empathie  
-Intuitief handelen  
-Organiseren  
-Zelf denkend  
-mening uitten  
-gevoelens uitten  
-uitputting  
-gemoedstoestand  
-tijdsbesef  
-kennis overbrengen  
+1. Niet van toepassing op drones  
+1. Geluid selecteren  
+1. Gevoelens interpreteren  
+1. Referentiekader  
+1. Warmte gewaarwording  
+1. Ruimte gewaarwording  
+1. Empathie  
+1. Intuitief handelen  
+1. Organiseren  
+1. Zelf denkend  
+1. mening uitten  
+1. gevoelens uitten  
+1. uitputting  
+1. gemoedstoestand  
+1. tijdsbesef  
+1. kennis overbrengen  
 
 Wel van toepassing op drones:  
-Sensorische input  
-Registreren/meten van licht  
-Registreren/meten van geluid  
-Richting kiezen  
-Opdrachten uitvoeren  
-Samenwerken  
-Doel bereiken  
-Intensiteit van prikkels waarnemen  
-Rationeel  
-Afstand bestuurbaar  
+1. Sensorische input  
+1. Registreren/meten van licht  
+1. Registreren/meten van geluid  
+1. Richting kiezen  
+1. Opdrachten uitvoeren  
+1. Samenwerken  
+1. Doel bereiken  
+1. Intensiteit van prikkels waarnemen  
+1. Rationeel  
+1. Afstand bestuurbaar  
 
 Het verschil tussen perceptie en gewaarwoording  
 //  
