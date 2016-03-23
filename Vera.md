@@ -126,7 +126,6 @@ Ga in de klas zitten en observeer de les.
 Kijk wat opvalt (raken mensen afgeleid, verzitten ze vaak? willen ze pauze?)  
 Naderhand vragen stellen  
 
-
 **2. Twee testgroepen**  
 Verdeel de testgroep in 2en.    
 Groep 1 krijgt les in een oncomfortabele omgeving. Ook krijgen ze maar 1 keer pauze.    
@@ -142,7 +141,6 @@ Wanneer een student antwoord geeft, vraag zoveel mogelijk door op wat hij zegt, 
 Schrijf het hele interview uit.  
 Analyseer.  
 
-
 **4.  Probe**  
 Zoek een groep studenten om een probe bij uit te zetten.  
 De probe wordt een boekje waar verschillende opdrachten en vragen in staan, omdat het dan makkelijk mee in de tas kan.   
@@ -151,15 +149,30 @@ In het onderdeel 'tijdens' staan soms opdrachtjes om de student op te laten staa
 Vragen volgen naar aanleiding van de opdrachtjes.  
 
 
-
-
-
-
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
-Werken testen met Q Edison  
+**Werken testen met Q Edison**  
+**Inputs**  
+- Registratie van objecten door middel van lichtinval in de sensoren.  
+
+**Outputs**
+- Beweegt
+- Verandert van richting 
+- Wielen kunnen afzonderlijk van elkaar rijden
+- Geeft geluid 
+- Kan verschillende tonen geluid geven
+- Geeft licht 
+- Kan lijnen volgen
+- Reageert op geluid
+- Reageert op infrarood (afstandsbediening)
+- Regeert op licht
+- Kan aftellen
+
+**Programmeren**
+Met het programma Edison EdWare. Je programmeert de Edison door middel van geluid dat wordt omgezet naar infrarood  
+   
 Q Edison *and beyond*  
 
 ### Week 2  
