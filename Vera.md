@@ -5,16 +5,16 @@
 Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
     
 De basiselementen van een gecontroleerd experiment zijn:  
-Observatie  
+**Observatie  **
 _De Q Edison kan zelf rijden en van richting veranderen._  
 
-Hypothese testen:  
+**Hypothese testen:**  
 _Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting._  
 
-Experiment:  
+**Experiment: ** 
 _Proberen of de Q Edison zelfstandig een bocht door kan._  
 
-Resultaat:  
+**Resultaat:**  
 _Bij doorzichtige voorwerpen gaat het moeilijk._  
 
 
@@ -31,10 +31,44 @@ constant variables: dit zijn variabelen die ik wel kan veranderen, maar waarvan 
 
 ###### Analyse  
 
+Deze opdracht hebben we gezamenlijk gedaan. Er zijn daarom geen inzichten per student  
 Toepasselijkheid van menselijke maat op drones  
+Niet van toepassing op drones  
+Geluid selecteren  
+Gevoelens interpreteren  
+Referentiekader  
+Warmte gewaarwording  
+Ruimte gewaarwording  
+Empathie  
+Intuitief handelen  
+Organiseren  
+Zelf denkend  
+mening uitten  
+gevoelens uitten  
+uitputting  
+gemoedstoestand  
+tijdsbesef  
+kennis overbrengen  
 
+Wel van toepassing op drones:  
+Sensorische input  
+Registreren/meten van licht  
+Registreren/meten van geluid  
+Richting kiezen  
+Opdrachten uitvoeren  
+Samenwerken  
+Doel bereiken  
+Intensiteit van prikkels waarnemen  
+Rationeel  
+Afstand bestuurbaar  
 
-Video van paradox: Toepasselijkheid van menselijke maat op drones  
+Het verschil tussen perceptie en gewaarwoording  
+//  
+
+De menselijke maat is van toepassing op drones omdat
+Net als de mens kan een drone objecten 'registreren' en er op reageren.  
+Mensen zien iets met hun ogen, en lopen er om heen.  
+Een drone krijgt een impuls binnen via zijn sensor, waardoor hij weet dat er iets staat. Hij rijdt vervolgens de andere kant op.    
 
 ----------------------------------------------------------------------
 
