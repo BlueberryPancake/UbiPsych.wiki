@@ -153,50 +153,50 @@ Vragen volgen naar aanleiding van de opdrachtjes.
 
 ###### Prototypen  
 
-Gezamenlijke opdracht, zoals ook in de Teamwiki staat:  
-_**Werken testen met Q Edison**  _
-_**Inputs**  _
-_- Registratie van objecten door middel van lichtinval in de sensoren.  _
+Gezamenlijke opdracht, zoals ook in de Teamwiki staat:    
+**Werken testen met Q Edison**    
+**Inputs**  
+Registratie van objecten door middel van lichtinval in de sensoren.   
 
-_**Outputs**_
-_- Beweegt_
-_- Verandert van richting _
-_- Wielen kunnen afzonderlijk van elkaar rijden_
-_- Geeft geluid _
-_- Kan verschillende tonen geluid geven_
-_- Geeft licht _
-_- Kan lijnen volgen_
-_- Reageert op geluid_
-_- Reageert op infrarood (afstandsbediening)_
-_- Regeert op licht_
-_- Kan aftellen_
+**Outputs**  
+Beweegt  
+Verandert van richting   
+Wielen kunnen afzonderlijk van elkaar rijden    
+Geeft geluid  
+Kan verschillende tonen geluid geven  
+Geeft licht  
+Kan lijnen volgen  
+Reageert op geluid  
+Reageert op infrarood (afstandsbediening)  
+Regeert op licht  
+Kan aftellen  
 
-_**Programmeren**_
-_Met het programma Edison EdWare. Je programmeert de Edison door middel van geluid dat wordt omgezet naar infrarood.  _
+**Programmeren**  
+Met het programma Edison EdWare. Je programmeert de Edison door middel van geluid dat wordt omgezet naar infrarood.  
 
-_**Bouwstenen voor flows met parameters**  _
-_**Event wait**  _
-_Seconds pass  _
-_Event happens  _
+**Bouwstenen voor flows met parameters**  
+**Event wait**  
+Seconds pass  
+Event happens  
 
-_**Loop start - end**  _
-_Loop forever  _
-_Test passes  _
-_Event happens  _
+**Loop start - end**  
+Loop forever  
+Test passes  
+Event happens  
 
-_**If - Else**  _
-_Test passes  _
-_Event happens  _
+**If - Else**  
+Test passes  
+Event happens   
 
-_**Start event**   _
-_Event happens  _
+**Start event**   
+Event happens  
   
-_**Voorbeeld cases** _
-_1. De Edison een programma van piepjes laten horen. 1 Piepje, springen. 2 Piepjes, draai een rondje etc. terwijl je er achter aan loopt.  _
-_2. Na een bepaalde tijd komt de Edison voorbij gereden die je er aan herinnert om pauze te nemen.  _
-_3. Geluid laten maken en weg laten rijden. Heel irritant dus moet je wel opstaan om het uit te zetten.  _
-_4. Edison zorgt voor het deactiveren van iets waardoor je verplicht pauze moet nemen. (bijvoorbeeld Wi-fi)    _
-_5. Vier Edisons onder je laptop plaatsen die na een uur gaan rijden. Verplicht even weg van je scherm.  _
+**Voorbeeld cases**  
+1. De Edison een programma van piepjes laten horen. 1 Piepje, springen. 2 Piepjes, draai een rondje etc. terwijl je er achter aan loopt.  
+2. Na een bepaalde tijd komt de Edison voorbij gereden die je er aan herinnert om pauze te nemen.  
+3. Geluid laten maken en weg laten rijden. Heel irritant dus moet je wel opstaan om het uit te zetten.  
+4. Edison zorgt voor het deactiveren van iets waardoor je verplicht pauze moet nemen. (bijvoorbeeld Wi-fi)    
+5. Vier Edisons onder je laptop plaatsen die na een uur gaan rijden. Verplicht even weg van je scherm.  
    
 Q Edison *and beyond*  
 
