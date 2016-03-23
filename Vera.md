@@ -75,7 +75,49 @@ Een drone krijgt een impuls binnen via zijn sensor, waardoor hij weet dat er iet
 
 ###### Ontwerpen  
 
-Ontwerpuitdagingen, vragen testontwerp  
+Ontwerpuitdagingen  
+1. lekker in bed - moeten op staan voor school
+2. thuis komen - eten op tafel
+3. chaos - orde
+4. onduidelijkheid - weten wat er gedaan moet worden
+5. trek op school - lekker broodje
+6. slechte wifi - ongestoord doorwerken
+7. opstartproblemen - motivatie om te werken
+8. moe op school - kunnen werken
+9. reizen naar huis - lekker warm thuis
+10. koud op RDM - warm
+11. brainstormideeen - veel ideeen
+12. ziek thuis - gezond
+13. wat moet ik eten - nieuw recept proberen
+14. githubaccount maken - weten hoe het werkt
+15. zin in koffie - lekker warm kopje koffie
+16. vies van de regen - schoon gedouched
+17. niet kunnen tekenen - goed kunnen uitbeelden
+18. verlegen - een goede presentatie geven
+19. nieuw groepje - goed kunnen samenwerken
+20. CMD'er - professional zijn  
+
+**Gekozen onderwerp -> Lang stil zitten - Je fit voelen**  
+
+Vragen voor de doelgroep  
+1.   Hoelang zit je gemiddeld per dag stil?  
+2.   Waar komt dat door?  
+3.   Om hoeveel dagen per week gaat het?  
+4.   Welke gevolgen heeft dit voor je werkflow?  
+5.   Wat zou je anders willen?  
+6.   Op wat voor stoelen zit je gedurende de dag?  
+7.   Hoevaak neem je pauzes tussen door?  
+8.   Hoelang neem je pauze?  
+9.   Wat doe je tijdens je pauzes?  
+10.  Hoevaak sta je even op tussen het werk door?  
+11.  Ga je ook wel eens een rondje lopen?  
+12.  Hoe ervaar je het om lang achter elkaar te zitten?  
+13.  Waar heb je last van?  
+14.  Heb je ook last van lichamelijke klachten?  
+15.  Doe je aan activiteiten naast school/werk?  
+16.  Welke zijn dit?  
+17.  Wat vind je hier wel of niet fijn aan?  
+
 Algoritme voor testcase  
 
 ----------------------------------------------------------------------
