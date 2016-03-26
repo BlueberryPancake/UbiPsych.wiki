@@ -1,13 +1,13 @@
-## Iteratie 1  
+# Iteratie 1  
   
-### Test  
+## Test  
   
 Met het vak UbiPsych ben ik met mijn groepje het proces begonnen bij het onderdeel testen. In het begin leek dat wat raar omdat je testen meestal op het einde doet van een iteratie. Tijdens deze les hebben we de Q Edison uitgereikt gekregen en zijn we gaan experimenteren met wat dit apparaat allemaal kan. Hiervoor hebben we een gecontroleerd experiment uitgevoerd. Toen we er eenmaal achter kwamen dat het apparaat sensoren heeft die objecten kan registreren zijn we een baan gaan maken die de Q Edison moet afleggen. Tijdens deze test zijn we er achter gekomen dat de sensoren licht meten. Hierdoor kon hij het doorzichtige plastic bakje niet goed zien en reed er vol tegenaan totdat hij de barrière had verbroken.  
 [Via deze link is ons experiment te zien door middel van een filmpje.](https://www.youtube.com/watch?v=FWNyynIRu98)  
   
 #10 backbone, appendix c modulewijzer klopt niet??
   
-### Analyse  
+## Analyse  
   
 Bij analyse hebben we ons op de menselijke maat gericht en hoe die toepasselijk is op drones.   
 Aspecten waarbij de menselijke maat niet van toepassing is op drones:  
@@ -30,7 +30,7 @@ Gewaarwording is het _moment_ waarop je iets waarneemt. Perceptie is het _result
 In [dit filmpje](https://www.youtube.com/watch?v=1ZRsmkOtDLg) hebben we aangetoond dat de menselijke maat van toepassing is op drones. In het filmpje zie je dat de drone een object registreert (gewaarwording). Daar reageert hij op door van richting te veranderen (perceptie).   
 Ik vond het bijzonder om vanuit een ander oogpunt te kijken naar de functies van een drone en deze te vergelijken met mensen. Een drone wordt al snel als een levenloos iets gezien maar er zijn wel degelijk acties die overeenkomen tussen de mens en een drone. De hiervoor benoemde acties laten zien dat de drone acties kan ondernemen waar de mens ook toe in staat is.  
      
-### Ontwerp  
+## Ontwerp  
   
 Tijdens deze fase zijn we ons gaan richten op het bedenken van situaties die we willen aanpakken met ons toekomstige product. Hiervoor hebben we allemaal 20 problematische overgangen bedacht.   
 Mijn 20 bedachte problematische overgangen:  
@@ -102,40 +102,46 @@ Vraagstelling bepalen > respondenten zoeken > materialen verzamelen > respondent
   
 Vragen bedenken > vragen rangschikken op prioriteit > respondenten zoeken > opname apparatuur regelen > respondent inlichten > interview afnemen > beginnen met prioriteitsvragen > doorvragen > op antwoorden inspelen > interview analyseren > conclusie schrijven per interview > vergelijken > conclusie trekken.  
   
-### Prototype  
+# Prototype  
   
   
   
-### Reflectie 1e iteratie  
+## Reflectie 1e iteratie  
   
 
-## Iteratie 2  
+# Iteratie 2  
     
-### Test  
+## Test  
   
-### Analyse  
+## Analyse  
   
-### Ontwerp  
+## Ontwerp  
   
-### Prototype  
+## Prototype  
   
-## Iteratie 3
+# Iteratie 3
   
-###Test  
+## Test  
   
-### Analyse  
+## Analyse  
   
-### Ontwerp  
+## Ontwerp  
   
-### Prototype  
+## Prototype  
   
-## Iteratie 4
+# Iteratie 4
   
-### Test  
+## Test  
   
-### Analyse  
+## Analyse  
   
-### Ontwerp  
+## Ontwerp  
   
-### Prototype  
+## Prototype  
+  
+#Expo  
+  
+## Reflectie Expo  
+  
+## Reflectie hele proces  
   
