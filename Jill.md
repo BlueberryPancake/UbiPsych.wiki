@@ -158,7 +158,7 @@ belangrijkheid m.b.t. CMD? B.v.
 6. Initiatief nemen  
 7. Intelligentie  
   
-####4. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
+#####4. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
 Bij Product Design houd je rekening met het leervermogen van een gebruiker. Het product is hierbij geheel aangepast aan de gebruiker en het correct werkende aspect van het product is belangrijker dan het uiterlijk. Dat komt later wel. Zolang het product maar goed op de mens is afgesteld en makkelijk te gebruiken is.  
   
 ####5. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
