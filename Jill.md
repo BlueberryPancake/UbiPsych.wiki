@@ -102,13 +102,30 @@ Vraagstelling bepalen > respondenten zoeken > materialen verzamelen > respondent
   
 Vragen bedenken > vragen rangschikken op prioriteit > respondenten zoeken > opname apparatuur regelen > respondent inlichten > interview afnemen > beginnen met prioriteitsvragen > doorvragen > op antwoorden inspelen > interview analyseren > conclusie schrijven per interview > vergelijken > conclusie trekken.  
   
-# Prototype  
+Tijdens deze fase heb ik pas het gevoel gehad dat we naar een doel toe werken. De eerste dag waarbij ik de fasen testen en analyse doorliep snapte ik nog niet goed wat we met het vak gingen doen. Bij ontwerpen kreeg ik een beter idee waar we de komende weken mee aan de slag gaan.  
   
+## Prototype  
   
+In deze fase hebben we onderzocht wat de Q Edison allemaal aan inputs en outputs heeft. Deze staan beschreven op de team wiki. Vervolgens ben ik gaan nadenken welke waarneembare gedragingen ik bij de doelgroep kan opwekken met de Q Edison.  
+1. De student kan verrast worden door de Q Edison.  
+2. Doordat de Q Edison met bijvoorbeeld een lekker gebakje voorbij komt rijden kan de student in beweging komen vanwege het verlangen naar het gebakje. Deze actie heeft er voor gezorgd dat je van je stoel af komt en even loopt.    
+3. Geluid laten maken en weg laten rijden. Heel irritant dus moet je wel opstaan om het uit te zetten.  
+4. Edison zorgt voor het deactiveren van iets waardoor je verplicht pauze moet nemen. (bijvoorbeeld Wi-fi)  
+5. Vier Edisons onder je laptop plaatsen die na een uur gaan rijden. Verplicht even weg van je scherm.  
+  
+Uiteraard moet je ook weten wat je beperkingen zijn als je de Q Edison gebruikt. Ik heb er een paar op een rij gezet die toch wel belangrijk zijn als je een wat groter project wilt uitvoeren.  
+1. Je bent beperkt in het gebruik van sensoren. De Q Edison kan enkel licht, objecten, een lijn en geluid registreren.  
+2. De reactie van een waargenomen aspect kan maar één uitvoering zijn. Meerdere acties tegelijk is niet mogelijk.  
+3. Je hebt alleen de functie aan of uit. Bij bijvoorbeeld een Arduino kun je instellen dat als een sensor iets meet dat er dan een actie wordt ondernomen. Dit is niet mogelijk bij de Q Edison.
+4. De Q Edison kan geen afstand meten. Hij zal dus oneindig doorgaan tot je de drone uit zet.
+5. De Q Edison kan niet op andere apparaten aangesloten worden die onderdeel worden van een circuit. Denk hierbij aan bijvoorbeeld een lamp die aan moet gaan.
+  
+Het is waardevol om te beseffen dat een Q Edison dan wel gemakkelijk te programmeren is maar het legt veel beperkingen op als je een drone meerdere acties wilt laten uitvoeren. Daarvoor is de Q Edison niet geschikt en kun je beter voor een Arduino kiezen. Hiermee heb je meer kansen en kun je meer complexe systemen bouwen. 
   
 ## Reflectie 1e iteratie  
   
-
+Deze week heb ik veel informatie over me heen gekregen. Ik weet nog niet goed wat nu precies de bedoeling van dit vak is. Aangezien dit wel vaker het geval is geweest met eerdere vakken heb ik besloten het nog even aan te kijken hoe alles gaat lopen. Wie weet valt het in de volgende iteratie meer op zijn plek. De probleemstelling die we met het team gaan aanpakken vind ik zeer interessant en ik ben dan ook benieuwd wat voor product we gaan bedenken.  
+  
 # Iteratie 2  
     
 ## Test  
