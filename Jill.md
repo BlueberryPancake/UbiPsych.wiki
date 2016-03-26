@@ -141,13 +141,13 @@ In deze fase heb ik meer geleerd over de invloeden waar je op moet letten bij he
 ## Analyse  
   
 Deze fase heb ik me bezig gehouden met perceptie versus cognitie. Hiervoor heb ik me in de volgende vragen verdiept:
-####1. Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+#####1. Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
 Zodra je weet hoe de mens informatie verwerkt en welke functies daarvoor gebruikt worden kun je daar op inspelen met het ontwerpen van een product. Door dit te doen zal het voor de mens gemakkelijk worden om het product te adopteren dankzij hun leervermogen.  
   
-####2. Is er een analogie met User Interface Design?  
+#####2. Is er een analogie met User Interface Design?  
 Er is wel degelijk een overeenkomst met User Interface Design. Ten slotte heeft de mens door de jaren heen geleerd hoe je een product gebruikt. Wanneer zij niet precies weten hoe het werkt zijn ze in staat om aanwijzingen te zoeken die hun daarbij kan helpen.  
   
-####3. Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+#####3. Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
 belangrijkheid m.b.t. CMD? B.v.  
   
 1. Denkvermogen  
@@ -161,14 +161,14 @@ belangrijkheid m.b.t. CMD? B.v.
 #####4. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
 Bij Product Design houd je rekening met het leervermogen van een gebruiker. Het product is hierbij geheel aangepast aan de gebruiker en het correct werkende aspect van het product is belangrijker dan het uiterlijk. Dat komt later wel. Zolang het product maar goed op de mens is afgesteld en makkelijk te gebruiken is.  
   
-####5. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+#####5. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
 Het mentale model speelt zich af in de hersenen van de gebruiker. Het conceptueel model is het product dat de designer heeft gemaakt. Het is als CMD'er belangrijk dat je inspeelt op het mentale model van de gebruiker. Wanneer je dit niet doet wordt het voor de gebruiker moeilijk om jouw ontwerp te begrijpen en te gebruiken. Dan kun je nog zo'n mooie applicatie maken, als het niet werkt wordt het niet gebruikt.  
   
-####6. Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+#####6. Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?  
 Niet alles wat er te leren valt zal iemand weten. Daarvoor is er te veel kennis op de wereld en het leven te kort. Het mooie van cognitie is dat je van andere mensen kunt leren. Niemand beschikt over alle informatie maar samen komen we heel ver.
   
 
-####7. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+#####7. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
 Er bestaan applicaties in grote getallen waarbij je spelenderwijs leert. Zo kun je bijvoorbeeld je kennis testen tegenover andere mensen in de vorm van een quiz. Onderbewust doe je zelfs meer kennis op zonder dat je per se het antwoord goed hebt.  
   
 Test hersenhelft  
