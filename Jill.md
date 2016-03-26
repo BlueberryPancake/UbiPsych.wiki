@@ -131,7 +131,46 @@ Deze week heb ik veel informatie over me heen gekregen. Ik weet nog niet goed wa
     
 ## Test  
   
+Deze les kregen we de mogelijkheid om jezelf in te schrijven voor een workshop. Ik heb er voor gekozen om mij aan te melden voor de workshop 3D printen. Ik zie veel mogelijkheden in deze techniek en ik wil graag leren hoe ik dit kan gebruiken. In mijn eerste leerjaar van de opleiding heb ik het keuzevak Fablab gedaan. Daar heb ik al wel gebruik gemaakt van 3D printen. Echter werd hier niet veel van verwacht en was er weinig tijd om te leren hoe het ontwerpprogramma hiervoor werkt. Dit hoop ik in de workshop beter onder de knie te krijgen zodat ik ook echt mooie voorwerpen kan gaan maken.  
+  
+Bij een gedragsexperiment zijn een aantal basis elementen waarmee je rekening moet houden. Dit is de betrouwbaarheid, validiteit en het moet vrij zijn van vooroordelen. Als de uitkomst van de test betrouwbaar is heb je te maken met kwalitatieve data. Bij validiteit gaat het niet zozeer om één goede test. Er wordt veel kwantitatieve data verzameld zodat je kunt vergelijken welke uitkomsten valide zijn. Boven alles moet de test vrij zijn van vooroordelen. Wanneer je de test op vooroordelen baseert heb je de kans dat de uitkomsten niet betrouwbaar zijn. Je hebt immers niet alle aspecten onderzocht.  
+  
+In deze fase heb ik meer geleerd over de invloeden waar je op moet letten bij het uitzetten van een gedragsexperiment. Je kunt namelijk de omstandigheden aanpassen maar niet de mens. Doe je dit wel door een testpersoon te beïnvloeden heb je geen betrouwbare resultaten.   
+  
+  
 ## Analyse  
+  
+Deze fase heb ik me bezig gehouden met perceptie versus cognitie. Hiervoor heb ik me in de volgende vragen verdiept:
+####1. Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+Zodra je weet hoe de mens informatie verwerkt en welke functies daarvoor gebruikt worden kun je daar op inspelen met het ontwerpen van een product. Door dit te doen zal het voor de mens gemakkelijk worden om het product te adopteren dankzij hun leervermogen.  
+  
+####2. Is er een analogie met User Interface Design?  
+Er is wel degelijk een overeenkomst met User Interface Design. Ten slotte heeft de mens door de jaren heen geleerd hoe je een product gebruikt. Wanneer zij niet precies weten hoe het werkt zijn ze in staat om aanwijzingen te zoeken die hun daarbij kan helpen.  
+  
+####3. Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.  
+  
+1. Denkvermogen  
+2. Het vermogen om dingen te leren  
+3. Het vermogen om kennis te verwerken  
+4. Herinneringen opslaan en kunnen oproepen  
+5. Handelen uit ervaring  
+6. Initiatief nemen  
+7. Intelligentie  
+  
+####4. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
+Bij Product Design houd je rekening met het leervermogen van een gebruiker. Het product is hierbij geheel aangepast aan de gebruiker en het correct werkende aspect van het product is belangrijker dan het uiterlijk. Dat komt later wel. Zolang het product maar goed op de mens is afgesteld en makkelijk te gebruiken is.  
+  
+####5. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+Het mentale model speelt zich af in de hersenen van de gebruiker. Het conceptueel model is het product dat de designer heeft gemaakt. Het is als CMD'er belangrijk dat je inspeelt op het mentale model van de gebruiker. Wanneer je dit niet doet wordt het voor de gebruiker moeilijk om jouw ontwerp te begrijpen en te gebruiken. Dan kun je nog zo'n mooie applicatie maken, als het niet werkt wordt het niet gebruikt.  
+  
+####6. Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+Niet alles wat er te leren valt zal iemand weten. Daarvoor is er te veel kennis op de wereld en het leven te kort. Het mooie van cognitie is dat je van andere mensen kunt leren. Niemand beschikt over alle informatie maar samen komen we heel ver.
+  
+
+####7. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+Er bestaan applicaties in grote getallen waarbij je spelenderwijs leert. Zo kun je bijvoorbeeld je kennis testen tegenover andere mensen in de vorm van een quiz. Onderbewust doe je zelfs meer kennis op zonder dat je per se het antwoord goed hebt.  
+  
   
 ## Ontwerp  
   
