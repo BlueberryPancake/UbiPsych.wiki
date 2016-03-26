@@ -81,6 +81,7 @@ Vragen die ik aan de doelgroep zou stellen:
 19. Waar zou je bereid toe zijn om te doen om fit te zijn?  
 20. Als je dit al doet, helpt het? Waarom?  
   
+  
 Vervolgens heb ik een aantal flows bedacht voor de testcase
 ####Fly on the wall  
   
@@ -122,8 +123,8 @@ Uiteraard moet je ook weten wat je beperkingen zijn als je de Q Edison gebruikt.
   
 Het is waardevol om te beseffen dat een Q Edison dan wel gemakkelijk te programmeren is maar het legt veel beperkingen op als je een drone meerdere acties wilt laten uitvoeren. Daarvoor is de Q Edison niet geschikt en kun je beter voor een Arduino kiezen. Hiermee heb je meer kansen en kun je meer complexe systemen bouwen. 
   
-## Reflectie 1e iteratie  
   
+## Reflectie 1e iteratie  
 Deze week heb ik veel informatie over me heen gekregen. Ik weet nog niet goed wat nu precies de bedoeling van dit vak is. Aangezien dit wel vaker het geval is geweest met eerdere vakken heb ik besloten het nog even aan te kijken hoe alles gaat lopen. Wie weet valt het in de volgende iteratie meer op zijn plek. De probleemstelling die we met het team gaan aanpakken vind ik zeer interessant en ik ben dan ook benieuwd wat voor product we gaan bedenken.  
   
 # Iteratie 2  
