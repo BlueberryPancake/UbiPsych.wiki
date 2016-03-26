@@ -171,7 +171,15 @@ Niet alles wat er te leren valt zal iemand weten. Daarvoor is er te veel kennis 
 ####7. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
 Er bestaan applicaties in grote getallen waarbij je spelenderwijs leert. Zo kun je bijvoorbeeld je kennis testen tegenover andere mensen in de vorm van een quiz. Onderbewust doe je zelfs meer kennis op zonder dat je per se het antwoord goed hebt.  
   
+Test hersenhelft  
   
+  
+Tijdens het bedenken van een stroop-taak experiment ben ik er achter gekomen dat het moeilijk is om zelf zo'n experiment te bedenken als je niet over alle kennis beschikt. We hebben meerdere tests gedaan door vormen te veranderen in combinatie met woorden. Echter heeft de test die in de les is gedemonstreerd het grootste effect. Hierbij moest je woorden lezen die in een bepaalde kleur was geschreven. De vraag was, welke kleur zijn de letters? Wanneer er ROOD geschreven stond in gele letters merkte je toch dat je in eerste instantie aan rood denkt. Dit bewijst dat je eerder informatie opdoet uit woorden dan kleur.  
+
+
+Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.
+Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?  
+    
 ## Ontwerp  
   
 ## Prototype  
