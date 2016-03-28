@@ -172,7 +172,14 @@ Het product meet jouw beweging en de druk op het zitvlak. Ook meet het tijd, wan
 - Personalisation  
 Het zal een persoonlijk product worden dat te gebruiken is door één persoon. Je kan je eigen vooruitgang betreft je houding bijhouden.  
   
+Ons product zou ook in de gezondheidszorg gebruikt kunnen worden voor mensen die langdurig in een ziekenhuisbed liggen. In dat geval geeft het product een waarschuwing als je te lang stil ligt. Hierdoor kun je decubitus voorkomen.  
+  
+Voor kleine kinderen kan het als nachtlampje gebruikt worden. Hiervoor zijn andere sensoren nodig die beweging meten. Zodra zij in slaap zijn gevallen gaat het lampje uit.  
+  
+Vrachtwagenchauffeurs die een lange afstand moeten rijden kunnen ook profijt hebben van ons product. Zodra zij lang aan het rijden zijn gaat het lampje aan om een extra energie boost te geven zodat de chauffeur weer goed oplet.
 
+
+  
 ### Prototypen  
   
   
