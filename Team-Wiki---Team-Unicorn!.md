@@ -136,7 +136,16 @@ In dit onderdeel hebben we geëxperimenteerd met de Arduino kits om te kijken of
 
 ## Iteratie 4  
   
-### Testen  
+### Testen
+Plan van aanpak week 6 t/m 8  
+week 6:     
+Dinsdag 22 maart: Gezamenlijk afspreken op locatie de Wijnhaven van 10.00-14.00    
+week 7:  
+Maandag 28 maart: Afspreken op skype om de laatste gezamenlijke opdrachten te bespreken.    
+Individuele opdrachten kunnen dan op eigen gelegenheid worden gemaakt.  
+Week 8:  
+Dinsdag 5 april: Ubipsych EXPO  
+  
 //Tweede experiment, moeten we nog uitvoeren.  
   
 ### Analyseren  
