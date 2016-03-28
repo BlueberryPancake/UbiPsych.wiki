@@ -23,6 +23,8 @@ Een sensor reageert op een bepaald type input terwijl een mens alles tegelijkert
   
   
 ### Ontwerpen  
+Bij deze opdracht gaan we ons richten op de studenten van CMI van Hogeschool Rotterdam omdat deze bij onze probleemstelling past zoals hier onder omschreven.
+ 
 Bij 
 [Ontwerpuitdagingen, vragen, testontwerp](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Ontwerpen---ontwerpuitdagingen,-vragen,-testontwerp-%233) hebben we gekeken naar de problematiek onder studenten en de onderwerpen die we kunnen aanpakken.  
   
@@ -149,7 +151,7 @@ Dinsdag 5 april: Ubipsych EXPO
 //Tweede experiment, moeten we nog uitvoeren.  
   
 ### Analyseren  
-
+Deze fase was een individueel onderdeel.
   
 ### Ontwerpen  
 - Glanceability  
@@ -172,18 +174,21 @@ Het product meet jouw beweging en de druk op het zitvlak. Ook meet het tijd, wan
 - Personalisation  
 Het zal een persoonlijk product worden dat te gebruiken is door één persoon. Je kan je eigen vooruitgang betreft je houding bijhouden.  
   
+Vrachtwagenchauffeurs die een lange afstand moeten rijden kunnen ook profijt hebben van ons product. Zodra zij lang aan het rijden zijn gaat het lampje aan om een extra energie boost te geven zodat de chauffeur weer goed oplet.  
+  
 Ons product zou ook in de gezondheidszorg gebruikt kunnen worden voor mensen die langdurig in een ziekenhuisbed liggen. In dat geval geeft het product een waarschuwing als je te lang stil ligt. Hierdoor kun je decubitus voorkomen.  
   
 Voor kleine kinderen kan het als nachtlampje gebruikt worden. Hiervoor zijn andere sensoren nodig die beweging meten. Zodra zij in slaap zijn gevallen gaat het lampje uit.  
   
-Vrachtwagenchauffeurs die een lange afstand moeten rijden kunnen ook profijt hebben van ons product. Zodra zij lang aan het rijden zijn gaat het lampje aan om een extra energie boost te geven zodat de chauffeur weer goed oplet.
-
-
-  
+ 
 ### Prototypen  
-  
+Bij dit onderdeel vonden we het belangrijk om ons te richten op het prototype dat we moeten maken voor de expo. We hebben onderzocht in hoeverre we het product kunnen uitvoeren. Echter bleek dat we binnen deze korte tijd niet kunnen realiseren wat we wilden omdat er te weinig tijd is om alle nodige technieken te onderzoeken.    
   
 Zo, nu is het tijd voor:  
 *drumroll*   
 !!!TAART!!!
-![Taart](https://scontent-ams3-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/10154157_697340660369396_3366552440041532334_n.jpg?oh=6d52d1f62558e483315a1751018a18a2&oe=5756226B)
+![Taart](https://scontent-ams3-1.xx.fbcdn.net/hphotos-xtp1/v/t1.0-9/10154157_697340660369396_3366552440041532334_n.jpg?oh=6d52d1f62558e483315a1751018a18a2&oe=5756226B)  
+  
+  
+##Expo  
+  
