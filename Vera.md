@@ -67,7 +67,7 @@ Wel van toepassing op drones:
 
 **#8 Video in paradox: toepasselijkheid van de menselijke maat op drones**  
 Het verschil tussen perceptie en gewaarwoording  
-//  
+//////////////  
 
 Het verschil in omgang met sensorische informatie  
 De menselijke maat is van toepassing op drones omdat
@@ -173,31 +173,57 @@ Een andere beperking is dat de Q Edison niet uitbreidbaar is voor andere doelein
 ###### Testen  
 
 **#16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop**    
+
+Deze opdracht ging over het inrichten van een testruimte en het inzichtelijk maken van de basiselementen voor ons experiment. Deze zijn te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+
 Gekozen workshop: 3d printen  
-De reden dat ik voor deze workshop heb gekozen is omdat ik dit nog nooit gedaan heb,en ik ben wel nieuwsgierig naar hoe het werkt. Ik verwacht in ieder geval dat er wordt uitgelegd hoe we een ontwerp (idee, papieren schets) om kunnen zetten tot een schema dat het apparaat kan lezen en hoe dit allemaal in zijn werk gaat. Ik denk niet dat er ruimte is voor iedereen om iets te maken, maar misschien wel per groep zodat we er in ieder geval mee bezig zijn geweest naast.  
+De reden dat ik voor deze workshop heb gekozen is omdat ik dit nog nooit gedaan heb, en ik ben wel nieuwsgierig naar hoe het precies werkt. Ik weet er het een en ander van, maar heb hier zelf nog nooit iets mee gedaan. Ik verwacht in ieder geval dat er wordt uitgelegd hoe we een ontwerp (idee, papieren schets) om kunnen zetten tot een schema dat het apparaat kan lezen en hoe dit allemaal in zijn werk gaat. Ik denk niet dat er ruimte is voor iedereen om iets te maken, maar misschien wel per groep zodat we er in ieder geval mee bezig zijn geweest naast.  
+
+Reflectie workshop  
+Ik hoorde van sommige docenten dat de workshops nieuw waren in het programma, en dat er weinig bekend was over de inhoud en de kwaliteit van de workshops vanuit het RDM. Daarom hierbij enige reflectie:  
+De workshop vond ik enigszins tegenvallen. De uitleg over hoe 3d-printen precies werkt en wat er om die reden wel of niet te printen valt was zeer helder. Echter was het "work"shop gedeelte vrij matig. We werden gevraagd een account aan te maken op Tinkercad. Een (online)softwareprogramma waar in je met behulp van al bestaande elementen een ontwerp kan maken. Hier mochten we even in rommelen. Wanneer iedereen zo'n beetje klaar was, bespraken we met de groep per persoon of het ontwerp wel of niet geprint kon worden. Tot slot werden de instellingen (dit was een printscreen) toegelicht voor wanneer we zelf aan de slag wilden met een 3d-printer. Dit is ook erg nuttig, het is iets dat je even moet weten.  
+
+Enige invullingen voor de workshop zouden wat mij betreft kunnen zijn; in ieder geval eens echt naar zo'n printer zelf gaan kijken en uitleggen wat die op dat moment aan het doen is. Ze stonden er nu wel, maar er werd niet naar gekeken. Ik had zelf graag willen weten op welke manieren, in welke programma's, je allemaal ontwerpen kan maken om te printen, wat daar allemaal bij komt kijken, en hoe je deze naar de printer stuurt met bij behorende instellingen. Als dit echt niet ingewikkeld is, voeg het dan zeker toe. Op deze manier heb je het toch allemaal een keertje gezien. Nu heb ik het idee dat er nog het een en ander ontbreekt vooraf gaande aan het ontwerp maken en tussen Tinkercad en het aansturen van de 3d-printer.  
+
    
 **#17 RELIABILITY & VALIDITY That's the QUESTION**    
+Voor deze opdracht hebben we een aantal begrippen, zoals benoemd, visueel in kaart gebracht. Zie hiervoor de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!).  
+
+Basiselementen van een gedragsexperiment  
+///////////// Doe dit aan de hand van een eigen gekozen concreet voorbeeld (vergelijkbaar met hoe dit is gedaan in de bestudeerde video’s). Geef tenslotte aan hoe je een gedragsexperiment kunt valideren (betrouwbare
+kwalitatieve data & Kwantitatieve data).  
 
 ----------------------------------------------------------------------
 
 ###### Analyse  
 
-**#14 PERCEPTIE versus COGNITIE**    
+**#14 PERCEPTIE versus COGNITIE**   
+In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hiervan zijn schetsen en beschrijvingen te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+
+Reflecteer individueel op de volgende vragen:    
+1. Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+1. Is er een analogie met User Interface Design?  
+1. Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
+1. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+1. Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).  
+1. Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+1. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+   
 **#15 STROOP EFFECT & LATERALISATIE van het BREIN**    
 
 ----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
-**18 Probleem opdelen**    
-**19 Testontwerp**  
+**#18 Probleem opdelen**    
+**#19 Testontwerp**  
 
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
-**12 Arduino vs Q Edison**      
-**13 Arduino; can you feel me?**      
+**#12 Arduino vs Q Edison**      
+**#13 Arduino; can you feel me?**      
 
 ----------------------------------------------------------------------
 
