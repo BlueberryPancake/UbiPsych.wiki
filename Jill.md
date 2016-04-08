@@ -181,9 +181,38 @@ De lateralisatie die op jonge leeftijd zich voordoet in het brein is iets om als
   
 ## Ontwerp  
   
+![Stroomdiagram](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/DSC_0683-1.jpg)  
+In dit diagram ga ik er van uit dat studenten direct een oplossing zoeken voor een probleem zoals last van je rug vanwege het lange stilzitten. Door middel van interviews zal ik er achter komen dat er veel studenten zijn die geen oplossing zoeken maar simpelweg het feit accepteren. "Dat is nou eenmaal zo..., dat hoort erbij".  Een andere aanname is het eerste punt dat in mijn stroomdiagram staat na de probleemstelling. Hierin geef ik aan dat de gebruiker het probleem detecteert wanneer het zich voordoet. Dit kun je testen door een testopstelling te maken waarin je kunt meten of de gebruiker zijn/haar houding aanpast na een lange tijd stil zitten. 
 
+Variabelen  
+Afhankelijk van de testpersoon zijn/haar gedrag kun je je hypothese testen. Je kunt door middel van sensoren en zintuigen de test waarnemen en gegevens verzamelen. Echter heb je niet in de hand wat de uitkomsten zijn.  
+  
+Valkuilen  
+Je kunt te snel conclusies gaan trekken als je gedrag ziet wat je al voorspeld had. Tevens kun je meer zien in een gebeurtenis dan dat er werkelijk is. Door alle resultaten aandachtig te bestuderen kun je een valide conclusie trekken.  
+  
+Testopstelling 1  
+Bij deze testopstelling wordt er vooral gericht op het meten van beweging. De vraag die hier wordt gesteld is, zit een mens echt stil terwijl ze met een laptop bezig zijn.  
+Dit wordt gemeten door druksensoren die de beweging registeren tussen de mens en de stoel.  
+  
+Testopstelling 2  
+Bij het lange stilzitten zullen veel emoties voorbij komen. Deze kun je meten door de gezichtsuitdrukking te observeren van de testpersoon. Wanneer je deze test herhaaldelijk uitvoert kun je patronen ontdekken en vaststellen wat de testpersoon ervaart en op welk moment.  
+  
+Testopstelling 3  
+Bij deze test kun je er achter komen hoe lang een persoon stil kan zitten. Door middel van bewegingssensoren kun je vaststellen hoe lang het gemiddeld duurt tot de testpersoon gaat verzitten. Door dit te meten kun je in je product rekening houden met de timing wanneer het in actie komt.  
+  
+Testopstelling 4  
+Een manier om te testen of iemand last van zijn/haar lijf krijgt kun je meten hoe vaak iemand gaat verzitten. Dit kan door middel van sensoren maar ook door te observeren.   
+  
+Testopstelling 5  
+Het is interessant om te ontdekken wat er tegen dan stilzitten gedaan kan worden. Om die reden zal er in deze test gekeken worden of de persoon zich bewust is van het lange stilzitten of dat daar een trigger voor nodig is. Stel dat er een trigger, bijvoorbeeld geluid, zou worden gebruikt. Dan is de vraag, hoe reageert de testpersoon daar op?  
+  
+Testopstelling 6  
+Deze test is bedoeld om er achter te komen wat er omgaat in het hoofd van de testpersoon. De persoon wordt gevraagd om deel te nemen op een stoel en na een tijdje wanneer die het beu is hardop te gaan praten. Waar heb je last van en hoe komt dat denk je? Dit zal getest worden met verschillende soorten stoelen.  
+  
   
 ## Prototype  
+  
+  
   
 # Iteratie 3
   
