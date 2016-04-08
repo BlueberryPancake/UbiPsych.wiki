@@ -200,29 +200,59 @@ kwalitatieve data & Kwantitatieve data).
 **#14 PERCEPTIE versus COGNITIE**   
 In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hiervan zijn schetsen en beschrijvingen te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
 
-Reflecteer individueel op de volgende vragen:    
-1. Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
-1. Is er een analogie met User Interface Design?  
-1. Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
-1. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
-1. Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).  
-1. Geldt een dergelijk probleem ook voor onze cognitieve functies?  
-1. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+//////////Reflecteer individueel op de volgende vragen:    
+* Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+* Is er een analogie met User Interface Design?  
+* Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
+* Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+* Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).  
+* Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+* Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
    
 **#15 STROOP EFFECT & LATERALISATIE van het BREIN**    
+Test jezelf: [Which side of your brain is more dominant?](http://braintest.sommer-sommer.com/en/) 
+
+![http://veraandrea.tumblr.com/post/142456201045](Equally!)
+
+//////////// Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.  
+
+Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers? ////////////////
 
 ----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
-**#18 Probleem opdelen**    
+**#18 Probleem opdelen** 
+Heldere begin en eindsituatie = ontwerpopdracht.  
+Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
+
+/////// hier tekening //////
+   
 **#19 Testontwerp**  
+Een zeer professionele testopstelling  
+* beschrijf de variabelen  
+* beschrijf manieren waarop het fout kan gaan  
+* beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt    
+* bedenk zelf een (binnen je team) unieke manier om je testontwerp nog te verfijnen/professionaliseren.  
+
 
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
-**#12 Arduino vs Q Edison**      
+**#12 Arduino vs Q Edison**  
+Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.  
+*  laat bij beiden de LED snel knipperen  
+*  laat bij beiden de LED een morse-code bericht uitzenden    
+
+Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing  
+Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.  
+Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?  
+
+Definition of Done  
+code voor het knipperen van de LED in de Arduino, met commentaar  
+individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom  
+      
 **#13 Arduino; can you feel me?**      
 
 ----------------------------------------------------------------------
