@@ -247,7 +247,7 @@ Deze sensor kan de beweging van de gebruiker meten. Dit kan vervolgens een trigg
 typenummer en fabrikant: ISL29125, Intersil   
 prijs: $7.95
 soort sensor: Licht sensor   
-moeilijkheidsgraad:  
+moeilijkheidsgraad:  2
 grenswaarden en nauwkeurigheid:  
 Two optical sensitivity ranges
 - Range 0 = 5.7m lux to 375 lux
@@ -259,36 +259,44 @@ Licht kan invloed hebben op de gemoedstoestand van de mens. Wanneer er te weinig
   
 
 ### Sensor 3
-typenummer en fabrikant:   
-prijs:   
-soort sensor:   
-moeilijkheidsgraad:  
-grenswaarden en nauwkeurigheid:  
+typenummer en fabrikant:   SEN-09375, Interlink
+prijs:   $6.95
+soort sensor:   Force Sensitive Resistor 0.5
+moeilijkheidsgraad:  1
+grenswaarden en nauwkeurigheid:  100g-10kg
 mogelijkheden binnen het concept:   
-  
+De druksensor kan de gewichtsverdeling van de persoon meten en daaraan uitmaken of de zithouding verkeerd is.
  
 ### Sensor 4
-typenummer en fabrikant:   
-prijs:   
-soort sensor:   
-moeilijkheidsgraad:  
-grenswaarden en nauwkeurigheid:  
+typenummer en fabrikant:   SEN-10289
+prijs:   $1.95
+soort sensor:   Tilt sensor
+moeilijkheidsgraad:  1
+grenswaarden en nauwkeurigheid:  <6mA 24VDC
 mogelijkheden binnen het concept:    
+De tilt sensor kan inzien of je anders gaat zitten of dat je bent opgestaan. Dit is relevant voor het activeren van een ander apparaat.
   
   
 ### Sensor 5
-typenummer en fabrikant:   
-prijs:   
-soort sensor:   
-moeilijkheidsgraad:  
+typenummer en fabrikant:   SEN-10988, Analog Devices
+prijs:   $1.50
+soort sensor:   Temperatuur sensor
+moeilijkheidsgraad: 1 
 grenswaarden en nauwkeurigheid:  
+Voltage Input: 2.7 V to 5.5 VDC  
+10 mV/°C scale factor  
+±2°C accuracy over temperature  
+±0.5°C linearity  
+Operating Range: −40°C to +125°C  
+
 mogelijkheden binnen het concept:    
-  
+Temperatuur kan ook effect hebben op je gemoedstoestand tijdens het werken. Hier kun je weer op inspelen met het product.    
   
   
 # Iteratie 3
   
 ## Test  
+  
   
 ## Analyse  
   
