@@ -2,24 +2,24 @@
 
 ###### Testen  
 
-Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren  
-    
+**#9 Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren**  
 De basiselementen van een gecontroleerd experiment zijn:  
-**Observatie**  
+
+-Observatie    
 _De Q Edison kan zelf rijden en van richting veranderen._  
 
-**Hypothese testen:**    
+-Hypothese testen:    
 _Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting._  
 
-**Experiment**   
+-Experiment   
 _Proberen of de Q Edison zelfstandig een bocht door kan._  
 
-**Resultaat:**    
+-Resultaat:      
 _Bij doorzichtige voorwerpen gaat het moeilijk._  
 
   
   
-**Gecontroleerd experiment uitvoeren**  
+**#10 Gecontroleerd experiment uitvoeren**  
 Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
   
 Uit de kennis die ik heb stel ik een hypothese op. _ik denk dat dit .. zo werkt_    
@@ -32,6 +32,7 @@ constant variables: dit zijn variabelen die ik wel kan veranderen, maar waarvan 
 
 ###### Analyse  
 
+**#7 De toepasselijkheid van de menselijke maat op drones**  
 Deze opdracht hebben we gezamenlijk gedaan. Er zijn daarom geen inzichten per student 
    
 Toepasselijkheid van menselijke maat op drones  
@@ -64,9 +65,11 @@ Wel van toepassing op drones:
 9. Rationeel  
 10. Afstand bestuurbaar  
 
+**#8 Video in paradox: toepasselijkheid van de menselijke maat op drones**  
 Het verschil tussen perceptie en gewaarwoording  
 //  
 
+Het verschil in omgang met sensorische informatie  
 De menselijke maat is van toepassing op drones omdat
 Net als de mens kan een drone objecten 'registreren' en er op reageren.  
 Mensen zien iets met hun ogen, en lopen er om heen.  
@@ -76,6 +79,7 @@ Een drone krijgt een impuls binnen via zijn sensor, waardoor hij weet dat er iet
 
 ###### Ontwerpen  
 
+**#3 Ontwerpuitdagingen, vragen, testontwerp**  
 Ontwerpuitdagingen  
 1.  lekker in bed - moeten op staan voor school  
 2.  thuis komen - eten op tafel  
@@ -98,7 +102,7 @@ Ontwerpuitdagingen
 19. nieuw groepje - goed kunnen samenwerken  
 20. CMD'er - professional zijn  
 
-**Gekozen onderwerp -> Lang stil zitten - Je fit voelen**  
+Gekozen onderwerp -> Lang stil zitten - Je fit voelen    
 
 Vragen voor de doelgroep  
 1.   Hoelang zit je gemiddeld per dag stil?  
@@ -119,7 +123,7 @@ Vragen voor de doelgroep
 16.  Welke zijn dit?  
 17.  Wat vind je hier wel of niet fijn aan?  
 
-Algoritme voor testcase  
+**#4 Algoritme voor testcase**  
 **1. Observeren**   
 Een klas uitkiezen waar je mag testen.  
 Ga in de klas zitten en observeer de les.  
@@ -153,84 +157,47 @@ Vragen volgen naar aanleiding van de opdrachtjes.
 
 ###### Prototypen  
 
-Gezamenlijke opdracht, zoals ook in de Teamwiki staat:    
-**Werken testen met Q Edison**    
-**Inputs**  
-Registratie van objecten door middel van lichtinval in de sensoren.   
+**#5 Verken testen met de Q edison**    
+_Gezamenlijke opdracht, zoals ook in de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!) staat_        
 
-**Outputs**  
-Beweegt  
-Verandert van richting   
-Wielen kunnen afzonderlijk van elkaar rijden    
-Geeft geluid  
-Kan verschillende tonen geluid geven  
-Geeft licht  
-Kan lijnen volgen  
-Reageert op geluid  
-Reageert op infrarood (afstandsbediening)  
-Regeert op licht  
-Kan aftellen  
+**#6 Q Edison *and beyond***    
+_Wat zijn beperkingen van de Q Edison?_  
+Er is bijvoorbeeld maar lage mate van interactie mogelijk. De Q Edison kan een aantal dingen, zoals benoemd in de vorige opdracht. Maar een doelgroep kan daar enkel op reageren, voor welk doeleind dan ook. Vervolgens kan hij niks met de Q Edison zelf doen. Er is geen sprake van wederzijdse interactie.  
 
-**Programmeren**  
-Met het programma Edison EdWare. Je programmeert de Edison door middel van geluid dat wordt omgezet naar infrarood.  
+Een andere beperking is dat de Q Edison niet uitbreidbaar is voor andere doeleinden. De sensoren en functies die het bevat zijn hetgeen waar je het mee moet doen. Wil je iets doen met druk, licht, warmte bijvoorbeeld, zul je daar andere sensoren voor nodig hebben.   
 
-**Bouwstenen voor flows met parameters**  
-**Event wait**  
-Seconds pass  
-Event happens  
-
-**Loop start - end**  
-Loop forever  
-Test passes  
-Event happens  
-
-**If - Else**  
-Test passes  
-Event happens   
-
-**Start event**   
-Event happens  
-  
-**Voorbeeld cases**  
-1. De Edison een programma van piepjes laten horen. 1 Piepje, springen. 2 Piepjes, draai een rondje etc. terwijl je er achter aan loopt.  
-2. Na een bepaalde tijd komt de Edison voorbij gereden die je er aan herinnert om pauze te nemen.  
-3. Geluid laten maken en weg laten rijden. Heel irritant dus moet je wel opstaan om het uit te zetten.  
-4. Edison zorgt voor het deactiveren van iets waardoor je verplicht pauze moet nemen. (bijvoorbeeld Wi-fi)    
-5. Vier Edisons onder je laptop plaatsen die na een uur gaan rijden. Verplicht even weg van je scherm.  
-   
-Q Edison *and beyond*  
+----------------------------------------------------------------------
 
 ### Week 2  
 
 ###### Testen  
 
-YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop  
-  
+**#16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop**    
 Gekozen workshop: 3d printen  
 De reden dat ik voor deze workshop heb gekozen is omdat ik dit nog nooit gedaan heb,en ik ben wel nieuwsgierig naar hoe het werkt. Ik verwacht in ieder geval dat er wordt uitgelegd hoe we een ontwerp (idee, papieren schets) om kunnen zetten tot een schema dat het apparaat kan lezen en hoe dit allemaal in zijn werk gaat. Ik denk niet dat er ruimte is voor iedereen om iets te maken, maar misschien wel per groep zodat we er in ieder geval mee bezig zijn geweest naast.  
    
-RELIABILITY & VALIDITY That's the QUESTION  
+**#17 RELIABILITY & VALIDITY That's the QUESTION**    
 
 ----------------------------------------------------------------------
 
 ###### Analyse  
 
-PERCEPTIE versus COGNITIE  
-STROOP EFFECT & LATERALISATIE van het BREIN  
+**#14 PERCEPTIE versus COGNITIE**    
+**#15 STROOP EFFECT & LATERALISATIE van het BREIN**    
 
 ----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
-Probleem opdelen  
-Testontwerp  
+**18 Probleem opdelen**    
+**19 Testontwerp**  
 
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
-Werken testen met Q Edison  
-Q Edison *and beyond*  
+**12 Arduino vs Q Edison**      
+**13 Arduino; can you feel me?**      
 
 ----------------------------------------------------------------------
 
