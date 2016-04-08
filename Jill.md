@@ -335,17 +335,23 @@ Tijdens deze fase heb ik me verdiept in het Internet of Things en de middelen di
 Toon is een slimme thermostaat waarmee je de temperatuur in huis regelt en inzicht krijgt in je energieverbruik. Voor Toon heb je slechts een wifi-verbinding, stroom en/of gasmeter en cv-ketel binnenshuis nodig.
 Er zijn speciale stekkers waar je je apparaten op kunt aansluiten. Zo kan je bij Toon inzien welke apparaten de meeste energie slurpen en als je iets vergeten bent kun je het via je telefoon uitzetten zonder dat je thuis bent. _Slimme Stekkers zijn vormgegeven met de nieuwste technieken. Zo geeft de LED-ring aan hoeveel stroom er verbruikt wordt: stijgt uw verbruik, dan verandert de kleur. En bij overschrijding van de maximale belasting (2,5 kW) gaat het licht knipperen._
 
-Toon registreert jouw ritme en kiest de juiste momenten om de wasmachine aan te zetten. Een ander handige toepassing is is dat er een speciale rookmelder op aangesloten kan worden. Wanneer die afgaat en je bent niet thuis krijg je een melding. Wanneer de batterij leeg is geeft Toon dat aan op je telefoon. Je kunt zelf onderling met anderen vergelijken die ook Toon gebruiken en samen een zuinige manier van leven ontdekken.
+Toon registreert jouw ritme en kiest de juiste momenten om de wasmachine aan te zetten. Een ander handige toepassing is dat er een speciale rookmelder op aangesloten kan worden. Wanneer die afgaat en je bent niet thuis krijg je een melding. Wanneer de batterij leeg is geeft Toon dat aan op je telefoon. Je kunt zelf onderling met anderen vergelijken die ook Toon gebruiken en samen een zuinige manier van leven ontdekken.
   
 Bron: https://www.eneco.nl/toon-thermostaat/  
   
 Het product wat wij willen maken is een IoT product. Wanneer ons product op Toon aangesloten zou worden kunnen andere factoren in het huis tevens aangepast worden naar jouw behoeven. Zo kun je een optimale werksituatie creëren.  
-  
-#Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? Welk nieuws moet je in de gaten gaan houden? ----> whuu?  
+    
 Wanneer ik toekomstgericht ga kijken naar ons product zijn er een aantal eigenschappen waarvan ik denk waar we rekening mee moeten houden:  
 Combineren van meerdere condities in je omgeving (Smart Home), techniek energy light verbeteren, compatible maken, product zo handzaam maken dat je in het dagelijks leven op elk moment het tevoorschijn kan halen om even een "licht" boost te krijgen.  
   
 ## Prototype  
+In deze fase ga ik testen of ik een druksensor aan de praat krijg. Aangezien ik niet beschik over deze sensor heb ik een simulatie gemaakt op ...................
+
+Voor dit experiment heb ik een Arduino nodig, een druksensor, gewicht om op de sensor te drukken, 
+wat heb je nodig om de sensor te laten werken?
+hoe weet je dat je sensor werkt?
+beschrijf de technische eigenschappen van deze sensor
+wat is een alternatief, als je het niet aan de praat krijgt?  
   
 # Iteratie 4
   
