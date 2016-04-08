@@ -296,11 +296,54 @@ Temperatuur kan ook effect hebben op je gemoedstoestand tijdens het werken. Hier
 # Iteratie 3
   
 ## Test  
-  
+#-----------later maken  
   
 ## Analyse  
+#####1. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  
+Ik ben van mening dat vrijwel elk vakgebied in aanraking komt met menselijke communicatie. De kennis doe je gedurende je levensjaren op. Je leert bijvoorbeeld welke emoties mensen vertonen en hoe empathie werkt.   
+Communicatie is erg belangrijk bij het ontwerpen van een product. Als de communicatie van het product niet duidelijk is zal het niet worden begrepen.  
+  
+#####2. Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?  
+Het zender-ontvanger model gaat over het uitten en ontvangen van een boodschap. Wanneer de manier waarom de boodschap wordt geuit (het signaal) onduidelijk is zal het niet begrepen worden door de ontvanger (de ruis). Het is dus belangrijk dat de zender op een duidelijke manier het signaal moet uitgeven zodat de ontvanger begrijpt wat hij moet doen.  
+  
+#####3. Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?  
+Ruis is iets waar je op kunt inspelen. Wanneer je er voor zorgt dat er zo min mogelijk ruis voorkomt in de interactie met bijvoorbeeld een applicatie zal die als prettig ervaren worden. Omdat de ruis niet zo aanwezig is zal het product succesvol zijn.    
+  
+#####4. Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.  
+######Sensory Gap  
+Het verschil tussen een object en de informatie die die afgeeft in dat moment.   
+###### Semantic Gap  
+Het verschil tussen de informatie die je uit visuele data kunt halen en de interpretatie van die gegevens afhankelijk van de situatie.   
+Het gaat bij deze begrippen om de context waarin het product zich voordoet. Multimedia is tegenwoordig overal om je heen. Het is dan ook belangrijk dat je hier rekening mee houd bij het ontwerpen en hoe je de boodschap wilt communiceren met je publiek.  
+  
+#####1. Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?
+De zender kan het signaal uitbrengen op een manier waarbij de achterliggende bedoeling wellicht duidelijk is maar niet wordt uitgesproken. Wanneer de ontvanger het signaal niet begrijpt of twijfelt of het letterlijk of figuurlijk wordt bedoeld kan er ruis ontstaan. Er is dan sprake van een misverstand.  
+  
+#####2. Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?  
+Je handelt naar wat jij denkt dat er bedoeld wordt. Als het niet 100% duidelijk is wat de intentie op dat moment is van de zender kan het zijn dat de ontvanger afwijkend reageert. Het signaal is dus niet sterk genoeg en er ontstaat ruis. Als CMD professional kun je onderscheid maken door er voor te zorgen dat het signaal zodanig sterk is dat er vrijwel geen ruis ontstaat.  
+  
+#####3. Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?  
+Er wordt vaak een andere uitspraak gebruikt voor een bepaald doel. Beide partijen vermoeden wel van de ander dat ze begrijpen waarover het werkelijk gaat maar zeker weten doen ze het niet. Wanneer je op zo'n moment afgewezen wordt ga je soepel over op een ander onderwerp. Wanneer het letterlijk benoemd wordt kun je niet meer terug en zal er een ongemakkelijke sfeer ontstaan wanneer er wordt afgewezen. Door dit fenomeen dekken ze zichzelf in en passen ze zich aan aan de wereld om hun heen. Ze houden rekening met anderen.  
+  
+#####4. Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?
+Op sociale media wordt altijd in het extreme omschreven. Je kunt via sociale media namelijk niet goed de persoon peilen die deze boodschap uitzend. Door het aan te dikken is het in ieder geval duidelijk welke emotie de boodschapper wilt overbrengen.    
   
 ## Ontwerp  
+Tijdens deze fase heb ik me verdiept in het Internet of Things en de middelen die er momenteel bestaan die daarmee werken. Ik heb een IoT systeem verder onderzocht om te ontdekken wat die allemaal kan.
+
+#####Toon
+Toon is een slimme thermostaat waarmee je de temperatuur in huis regelt en inzicht krijgt in je energieverbruik. Voor Toon heb je slechts een wifi-verbinding, stroom en/of gasmeter en cv-ketel binnenshuis nodig.
+Er zijn speciale stekkers waar je je apparaten op kunt aansluiten. Zo kan je bij Toon inzien welke apparaten de meeste energie slurpen en als je iets vergeten bent kun je het via je telefoon uitzetten zonder dat je thuis bent. _Slimme Stekkers zijn vormgegeven met de nieuwste technieken. Zo geeft de LED-ring aan hoeveel stroom er verbruikt wordt: stijgt uw verbruik, dan verandert de kleur. En bij overschrijding van de maximale belasting (2,5 kW) gaat het licht knipperen._
+
+Toon registreert jouw ritme en kiest de juiste momenten om de wasmachine aan te zetten. Een ander handige toepassing is is dat er een speciale rookmelder op aangesloten kan worden. Wanneer die afgaat en je bent niet thuis krijg je een melding. Wanneer de batterij leeg is geeft Toon dat aan op je telefoon. Je kunt zelf onderling met anderen vergelijken die ook Toon gebruiken en samen een zuinige manier van leven ontdekken.
+  
+Bron: https://www.eneco.nl/toon-thermostaat/  
+  
+Het product wat wij willen maken is een IoT product. Wanneer ons product op Toon aangesloten zou worden kunnen andere factoren in het huis tevens aangepast worden naar jouw behoeven. Zo kun je een optimale werksituatie creëren.  
+  
+#Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? Welk nieuws moet je in de gaten gaan houden? ----> whuu?  
+Wanneer ik toekomstgericht ga kijken naar ons product zijn er een aantal eigenschappen waarvan ik denk waar we rekening mee moeten houden:  
+Combineren van meerdere condities in je omgeving (Smart Home), techniek energy light verbeteren, compatible maken, product zo handzaam maken dat je in het dagelijks leven op elk moment het tevoorschijn kan halen om even een "licht" boost te krijgen.  
   
 ## Prototype  
   
