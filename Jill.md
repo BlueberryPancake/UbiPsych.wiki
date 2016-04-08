@@ -190,27 +190,99 @@ Afhankelijk van de testpersoon zijn/haar gedrag kun je je hypothese testen. Je k
 Valkuilen  
 Je kunt te snel conclusies gaan trekken als je gedrag ziet wat je al voorspeld had. Tevens kun je meer zien in een gebeurtenis dan dat er werkelijk is. Door alle resultaten aandachtig te bestuderen kun je een valide conclusie trekken.  
   
-Testopstelling 1  
+###Testopstelling 1  
 Bij deze testopstelling wordt er vooral gericht op het meten van beweging. De vraag die hier wordt gesteld is, zit een mens echt stil terwijl ze met een laptop bezig zijn.  
 Dit wordt gemeten door druksensoren die de beweging registeren tussen de mens en de stoel.  
   
-Testopstelling 2  
+###Testopstelling 2  
 Bij het lange stilzitten zullen veel emoties voorbij komen. Deze kun je meten door de gezichtsuitdrukking te observeren van de testpersoon. Wanneer je deze test herhaaldelijk uitvoert kun je patronen ontdekken en vaststellen wat de testpersoon ervaart en op welk moment.  
   
-Testopstelling 3  
+###Testopstelling 3  
 Bij deze test kun je er achter komen hoe lang een persoon stil kan zitten. Door middel van bewegingssensoren kun je vaststellen hoe lang het gemiddeld duurt tot de testpersoon gaat verzitten. Door dit te meten kun je in je product rekening houden met de timing wanneer het in actie komt.  
   
-Testopstelling 4  
+###Testopstelling 4  
 Een manier om te testen of iemand last van zijn/haar lijf krijgt kun je meten hoe vaak iemand gaat verzitten. Dit kan door middel van sensoren maar ook door te observeren.   
   
-Testopstelling 5  
+###Testopstelling 5  
 Het is interessant om te ontdekken wat er tegen dan stilzitten gedaan kan worden. Om die reden zal er in deze test gekeken worden of de persoon zich bewust is van het lange stilzitten of dat daar een trigger voor nodig is. Stel dat er een trigger, bijvoorbeeld geluid, zou worden gebruikt. Dan is de vraag, hoe reageert de testpersoon daar op?  
   
-Testopstelling 6  
+###Testopstelling 6  
 Deze test is bedoeld om er achter te komen wat er omgaat in het hoofd van de testpersoon. De persoon wordt gevraagd om deel te nemen op een stoel en na een tijdje wanneer die het beu is hardop te gaan praten. Waar heb je last van en hoe komt dat denk je? Dit zal getest worden met verschillende soorten stoelen.  
   
   
 ## Prototype  
+In deze fase ben ik gaan experimenteren met Arduino. Onderstaande code stuurt de Arduino aan om een led te laten knipperen.  
+
+// Pin 13 verbind je met het LED lampje.
+int led = 13;
+
+// De code wordt eerst helemaal gelezen voor het in zijn werk gaat.
+void setup() {                
+  // initialiseer de LED als OUTPUT.
+  pinMode(led, OUTPUT);     
+}
+
+// de loop zorgt ervoor dat het programma zich eindeloos herhaalt. 
+void loop() {
+  digitalWrite(led, HIGH);   // LED aan (HIGH)
+  delay(1000);               // wacht een seconde
+  digitalWrite(led, LOW);    // LED uit (LOW)
+  delay(1000);               // wacht een seconde
+}
+  
+De Q Edison is een prima middel om te gebruiken als er maar één actie vereist wordt. Zodra er een complexer systeem verwacht wordt kies je voor de Arduino. De Arduino kan namelijk meerdere acties uitvoeren en kun je tevens meerdere soorten sensoren aansluiten.  
+  
+### Sensor 1
+typenummer en fabrikant: GP2Y0A41SK0F, SHARP  
+prijs: $13.95  
+soort sensor: infrarood afstand sensor  
+moeilijkheidsgraad: 2  
+grenswaarden en nauwkeurigheid:  
+4 to 30 cm,  
+4.5 to 5.5 V  
+mogelijkheden binnen het concept:  
+Deze sensor kan de beweging van de gebruiker meten. Dit kan vervolgens een trigger zijn die een ander apparaat aan het werk zet.  
+  
+### Sensor 2
+typenummer en fabrikant: ISL29125, Intersil   
+prijs: $7.95
+soort sensor: Licht sensor   
+moeilijkheidsgraad:  
+grenswaarden en nauwkeurigheid:  
+Two optical sensitivity ranges
+- Range 0 = 5.7m lux to 375 lux
+- Range 1 = 0.152 lux to 10,000 lux  
+
+mogelijkheden binnen het concept:    
+Licht kan invloed hebben op de gemoedstoestand van de mens. Wanneer er te weinig licht gemeten wordt kan de sensor een trigger geven aan een ander apparaat wat dan in werking moet komen.
+  
+  
+
+### Sensor 3
+typenummer en fabrikant:   
+prijs:   
+soort sensor:   
+moeilijkheidsgraad:  
+grenswaarden en nauwkeurigheid:  
+mogelijkheden binnen het concept:   
+  
+ 
+### Sensor 4
+typenummer en fabrikant:   
+prijs:   
+soort sensor:   
+moeilijkheidsgraad:  
+grenswaarden en nauwkeurigheid:  
+mogelijkheden binnen het concept:    
+  
+  
+### Sensor 5
+typenummer en fabrikant:   
+prijs:   
+soort sensor:   
+moeilijkheidsgraad:  
+grenswaarden en nauwkeurigheid:  
+mogelijkheden binnen het concept:    
   
   
   
