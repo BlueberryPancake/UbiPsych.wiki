@@ -87,6 +87,8 @@ Concept 4:
 Sensor in de stoel  
 Zorgt voor een trigger die resulteert in het verbeteren van de houding  
   
+// gekozen concept en waarom  
+  
 ## Iteratie 3  
   
 ### Testen  
@@ -135,6 +137,8 @@ In deze les hebben we mindmaps gemaakt van de ladder of enchantment
 // iets anders aansturen met arduino... ook individueel 
   
 In dit onderdeel hebben we geëxperimenteerd met de Arduino kits om te kijken of we iets konden maken om ons concept te testen.  
+  
+
 
 ## Iteratie 4  
   
