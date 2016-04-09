@@ -306,12 +306,6 @@ Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunne
 * Moeilijkheidsgraad * 
 * Diep. Je kan met dit apparaat ook nagaan in hoeverre je geconcentreerd of relaxed bent. Zou de lamp hier niet op kunnen reageren? In plaats van op je houding in je stoel. Wel jammer dat er een extra wearable bij komt die je op je hoofd moet zetten. Niet ideaal om allemaal mee naar school te nemen.  
 
-  
-
-
- 
-
-
 ----------------------------------------------------------------------
 
 ### Week 3   
@@ -319,14 +313,41 @@ Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunne
 ###### Testen  
 
 **#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service**    
+Bij dit experiment hebben we nog een keer gekeken naar de houding van studenten. Bij een onderuit gezakte houding is te zien dat de rug helemaal krom loopt, en de student niet optimaal en lekker kan werken. De student die een actievere houding aan neemt, en recht zit, lijkt geconcentreerder te kunnen werken en dit langer vol te houden.  
+
 **#22 Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
+//////////////////////////////////
 
 ----------------------------------------------------------------------
 
 ###### Analyse  
 
 **#23 Communicatie als zuivere vorm van informatiedracht**  
+* Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  
+Ik denk dat in ieder vak waar je te maken hebt met mensen, of het nu klanten, clienten of consumenten zijn, te maken gaat hebben met wat er voor hen belangrijk is. Wanneer je ontwerpt voor een gebruiker bijvoorbeeld, is het van belang dat je weet hoe gebruikers communiceren, met elkaar, of met apparaten.  
+
+* Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?  
+Als we spreken over welke vorm van communiceren dan ook, spreken we altijd over een zender en een ontvanger. De zender is bijvoorbeeld iemand die een verhaal verteld (bijvoorbeeld een docent). De ontvanger is iemand die naar het verhaal luisterd, of het verhaal leest (bijvoorbeeld een student).  
+De zender zendt bij het vertellen van zijn verhaal signalen uit. Bijvoorbeeld een gesproken uitleg, of een geschreven document. Ruis is alles in de omgeving dat het signaal kan verstoren. Bijvoorbeeld, als er in het lokaal naast ons harde muziek wordt gedraaid, is de docent slechter te verstaan.   
+  
+* Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?  
+Wanneer we dit terugbrengen naar waar we ons met deze module bezig houden; wanneer iemand een apparaat niet goed begrijpt, bijvoorbeeld omdat het hem niet bekend is, of omdat het niet intuitief genoeg werkt, noemen we dat ook ruis. De signalen worden wel gegeven, maar door ontbreken van kennis of het niet intuitief genoeg werken van het apparaat, komen deze niet (goed) aan bij de ontvanger.
+  
+* Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA?  
+/////////////////////////////////
+
 **#24 De toekomst van Mens-Machine-Interactie Is brein-machine communicatie**    
+* Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?  
+Ja, de twee modellen zijn altijd van toepassing. In het voorbeeld van het eerste filmpje, waarbij er iets gezegd wordt, maar er eigenlijk iets anders wordt bedoeld, is deze ook van toepassing. De zender zegt iets, maar bedoeld iets anders. Voor de meesten is dit vaak te begrijpen. Wanneer dit niet zo is, is er ook sprake van ruis. De ontvanger weet niet wat er bedoeld wordt, en snapt niet er wordt gezegd, of vat dit verkeerd op.
+
+* Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?  
+Als CMD'er wil je dat er geen ruis ontstaat; je wilt dat de gebruiker jou product of dienst zodanig kan gebruiken dat hij zich er geen vragen bij stelt. Wanneer het niet helemaal duidelijk is wat er wordt bedoeld, ontstaat er ruis. De gebruiker weet bijvoorbeeld niet goed wat hij met het product moet. Wanneer andere mensen dit zelfde probleem ervaren, en dit van elkaar ook weten, verspreid dit zich. 
+
+* Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?  
+///////////////////////
+
+* Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?  
+//////////////////////
 
 ----------------------------------------------------------------------
 
@@ -340,13 +361,19 @@ Ons concept heeft natuurlijk heel veel te maken een werkplek: door het lang zitt
 
 
 **#26 Voorbij het vacuum**  
+Als The Internet Of Things meer en meer in ons dagelijks leven voorkomt, dan zal alles in onze omgeving continue met ons mee leven en met elkaar samenwerken. De hele dag houden al je apparaten alles over je bij en vertellen ons wanneer we iets moeten eten, even moeten lopen, aan het werk moeten, of juist even pauze moeten nemen en onstpannen. Ons product zal daar ook mee verbonden moeten worden. Iemand kan onderuitgezakt aan het werk gaan, maar misschien heeft diegene wel echt een rotdag gehad. Anticipeer!  
+
+The Internet of Things zal zich zodanig uitbreiden, dat het niet alleen anticipeerd op jou dagelijkse leven, maar staat ook in verbinding met al je vrienden en kenissen. Is iedereen aan het feesten of aan het relaxen en bij jij nog met moeite aan het werk? Dit product kan je helpen om hier beter in te worden.  
 
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
 **#27 Sensor, open u!**  
-**#28 Na input komt...**     
+/////////////////// Uitproberen van een sensor ///////////////////
+  
+**#28 Na input komt...**  
+///////////////// Hoe kan een bestaand product nuttig worden ingezet en hoe wordt deze bestuurd /////////////// 
 
 ----------------------------------------------------------------------
 
@@ -354,29 +381,62 @@ Ons concept heeft natuurlijk heel veel te maken een werkplek: door het lang zitt
 
 ###### Testen  
 
-**#31 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service**    
+**#31 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service**  
+Week 5 van Ubipsych. Nog steeds geen druksensor. Deze hadden we kunnen kopen, maar dan nog zou er voor ons product een hoop meer bij komen kijken. We hebben bijvoorbeeld nodig; een lamp met een dimmer, een druksensor (die veel gewicht aan kan), maar voornamelijk zal het om de kennis gaan om deze twee samen te laten werken.  
+Om die reden hebben we gekeken naar alternatieven. Kunnen we wel iets maken, in het superklein, waarmee we in iedergeval ons concept duidelijk kunnen uitleggen? Om die reden hebben we eerst gekeken hoe we met een dimknopje, een lampje feller of zachter kunnen laten branden. Het idee is dat de dimknop in dit geval de druksensor vervangt. Hoe meer druk; hoe meer licht. Hoe verder je de dimknop aandraait (ja dit moet dan met de hand, maar goed, het is een prototype), hoe feller het licht.  
+    
 **#22 2de iteratie Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
+//////////////////// Reflecteer op test /////////////
 
 ----------------------------------------------------------------------
 
 ###### Analyse  
 
 **#29 Theory of Mind & Sociale Intelligentie**  
-**#30 Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)**    
+* Waarom is het van belang om kennis te hebben over ToM?  
+* Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?  
+* Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?  
+* Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?  
+////////////////////////////////////////////////////////////////////////
+  
+**#30 Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)**     
+* Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?  
+* Welke methoden ken je waarmee je op ToM kunt testen bij babies?  
+* Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?  
+* Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?  
+////////////////////////////////////////////////////////////////////////
 
 ----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
 **#33 stip aan de horizon 1**  
+Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+
 **#34 stip aan de horizon 2: pivot voorbereiden**    
+Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+
+//////// nog iets toe te voegen? ///////////////////////////
 
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
 **#35 Arduino - PC interface**     
+///// Ehm. //////
 
 ----------------------------------------------------------------------
 
 ### EXPO  
+
+**Vertel wat we op de expo hebben gedaan**   
+//// prototype en waarom ///  
+//// laat foto's zien ///  
+//// laat foto's test zien ///  
+//// reflecteer over de test ///  
+
+**Reflecteer op de expo**  
+/// gebruik feedback ///  
+/// algemene indruk / eigen ervaring / mening ///  
+
+**Reflecteer over het vak**  
