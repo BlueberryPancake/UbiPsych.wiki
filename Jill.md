@@ -364,7 +364,19 @@ grenswaarden:  100g-10kg
 
   
 # Iteratie 4
+
+## Het concept
+#### Het probleem
+Studenten moeten op school vaak langdurig op een onprettige stoel achter hun laptop werken. Vaak gaan ze hierdoor achterover zitten waardoor de werkhouding niet meer optimaal is, en lichamelijke klachten, zoals rugklachten, kunnen ontstaan.    
   
+#### Hoe licht hierbij kan helpen     
+  
+  
+#### Onze oplossing  
+Wij willen een product maken die door middel van IoT reageert op jouw behoeftes. Wanneer iemand lang op een stoel zit en steeds gaat verzitten omdat hij last krijgt van zijn lijf eindig hij vaak in een slechte houding. Door ons onderzoek naar de rol die licht kan spelen in je gemoedstoestand hebben wij een oplossing gevonden. 
+In de stoel bevinden zich druksensoren die jouw houding meten. Wanneer je lang stil zit en gaat verzitten veranderd de druk op de sensoren. Deze sensoren geven een signaal door die de Energy Light in werking zetten. De Energy Light zorgt ervoor dat je weer een boost krijgt door de Lux die je ongemerkt binnenkrijgt. Door deze boost pas je automatisch je houding aan waardoor je beter zit. Doordat de sensoren jouw patroon leert kennen kan hij gaandeweg zich beter aanpassen aan jouw behoeftes. Wanneer het product regelmatig gebruikt wordt zul je opmerken dat je minder rugklachten vertoont en je fitter voelt. Dit kun je tevens in de data terug vinden die wordt verzameld.  
+  
+   
 ## Test  
 #------later maken  
   
@@ -423,9 +435,18 @@ Ons product zou ook in de gezondheidszorg gebruikt kunnen worden voor mensen die
   
 Voor kleine kinderen kan het als nachtlampje gebruikt worden. Hiervoor zijn andere sensoren nodig die beweging meten. Zodra zij in slaap zijn gevallen gaat het lampje uit.  
   
+Ik vond het erg lastig om pivots te bedenken omdat je zo'n duidelijk doel voor ogen hebt. Wel is het een eyeopener geweest dat je in je ontwerp al rekening kunt houden met andere elementen zodat het voor meerdere doeleinden gebruikt kan worden.  
+  
+  
 ## Prototype  
+Tijdens deze laatste fase voor de Expo vonden we het belangrijk om ons te richten op het prototype voor de expo. We wilden een opstelling maken waarin de druksensor reageert en een impuls geeft naar een lamp om die feller te gaan schijnen. Echter hadden wij hier de middelen noch kennis voor om in deze korte tijd dit waar te kunnen maken. Wel hebben we onderzocht hoe het in elkaar gezet zou moeten worden.  
+  
+  
+  
+Om toch een idee te kunnen geven hebben we de druksensor vervangen door een draaiknop en de lamp voor een LED. De draaiknop kan net als de druksensor verschillende waarden meten en het lampje feller of minder fel laten branden. De lamp hebben we vervangen voor de LED omdat het aansluiten en werkend maken van een lamp met een Arduino buiten onze kennis ging. Hiervoor moet je tevens over meer middelen beschikken om het experiment te kunnen uitvoeren.  
   
 #Expo  
+Bij de expo hebben we ons prototype laten zien en ons concept uitgelegd aan de hand van posters en ons verhaal. De mensen die we hebben gesproken vonden het vrijwel allemaal een goed idee. Uiteraard bleef de vraag of zo'n Energy Light van Philips werkelijk effect heeft maar het onderzoek wat we daar voor hebben gedaan vonden ze wel overtuigend.   
   
 ## Reflectie Expo  
   
