@@ -213,23 +213,23 @@ Deze test is bedoeld om er achter te komen wat er omgaat in het hoofd van de tes
 ## Prototype  
 In deze fase ben ik gaan experimenteren met Arduino. Onderstaande code stuurt de Arduino aan om een led te laten knipperen.  
 
-// Pin 13 verbind je met het LED lampje.
-int led = 13;
-
-// De code wordt eerst helemaal gelezen voor het in zijn werk gaat.
-void setup() {                
-  // initialiseer de LED als OUTPUT.
-  pinMode(led, OUTPUT);     
-}
-
-// de loop zorgt ervoor dat het programma zich eindeloos herhaalt. 
-void loop() {
-  digitalWrite(led, HIGH);   // LED aan (HIGH)
-  delay(1000);               // wacht een seconde
-  digitalWrite(led, LOW);    // LED uit (LOW)
-  delay(1000);               // wacht een seconde
-}
+// Pin 13 verbind je met het LED lampje.  
+int led = 13;  
   
+// De code wordt eerst helemaal gelezen voor het in zijn werk gaat.  
+void setup() {                
+  // initialiseer de LED als OUTPUT.  
+  pinMode(led, OUTPUT);      
+}  
+  
+// de loop zorgt ervoor dat het programma zich eindeloos herhaalt.   
+void loop() {  
+  digitalWrite(led, HIGH);   // LED aan (HIGH)  
+  delay(1000);               // wacht een seconde  
+  digitalWrite(led, LOW);    // LED uit (LOW)  
+  delay(1000);               // wacht een seconde  
+}  
+   
 De Q Edison is een prima middel om te gebruiken als er maar één actie vereist wordt. Zodra er een complexer systeem verwacht wordt kies je voor de Arduino. De Arduino kan namelijk meerdere acties uitvoeren en kun je tevens meerdere soorten sensoren aansluiten.  
    
 ### Sensor 1  
@@ -444,6 +444,15 @@ Tijdens deze laatste fase voor de Expo vonden we het belangrijk om ons te richte
   
   
 Om toch een idee te kunnen geven hebben we de druksensor vervangen door een draaiknop en de lamp voor een LED. De draaiknop kan net als de druksensor verschillende waarden meten en het lampje feller of minder fel laten branden. De lamp hebben we vervangen voor de LED omdat het aansluiten en werkend maken van een lamp met een Arduino buiten onze kennis ging. Hiervoor moet je tevens over meer middelen beschikken om het experiment te kunnen uitvoeren.  
+  
+#Workshop 3D printen  
+Bij de Makerspace op RDM heb ik een workshop over 3D printen gevolgd. Ik had al wat ervaring met 3D printen maar wilde het beter gaan begrijpen met betrekking tot het instellen van de machine en het programma waarmee je het ontwerp maakt.   
+  
+In de workshop werd er veel verteld over de materialen die tegenwoordig geprint kunnen worden. Dit vond ik zeker interessant omdat er tegenwoordig ook met metalen geprint kan worden. Dat wist ik nog niet. Vervolgens werd er verteld over hoe je een ontwerp maakt en welke aspecten je op moet letten voor het printen. Zo moet je rekening houden met het materiaal waarmee geprint wordt en de vorm van het object. Je kunt namelijk niet in de lucht printen, dan valt het materiaal naar beneden. Mocht het echt nodig zijn kan de printer een 'support' printen die het zwevende onderdeel ondersteund. Echter blijf je dit altijd wel zien als je het wegwerkt. Daarnaast moet je oppassen met hele smalle punten die geprint moeten worden zoals bij het steeltje van een wijnglas. Omdat er op een klein oppervlak geprint wordt kan het zo zijn dat de kunststof nog niet uitgehard is voor de volgende laag. In dat geval zal het kunstwerk in elkaar zakken. Een simpele oplossing hiervoor kan zijn dat je twee exemplaren tegelijk print. Tegen de tijd dat de printer bij het tweede exemplaar klaar is met de laag is de vorige laag van het eerste exemplaar genoeg afgekoeld.  
+  
+Tot slot mochten we nog wat experimenteren met het ontwerpprogramma Tinkercad. Vervolgens zijn we iedereen af gegaan om te kijken of hetgeen dat gemaakt is ook geprint kan worden zonder problemen.  
+  
+Ik heb weer wat opgestoken van de workshop maar het heeft niet aan mijn verwachtingen voldaan. Ik ging er toch wel van uit dat we ook echt iets gingen printen al is het maar iets kleins. Over het programma werd ook niet veel uitgelegd. Je hebt veel standaard objecten maar hoe je die kunt aanpassen naar iets unieks werd niet verteld. Dat vond ik erg teleurstellend omdat je zonder die kennis niet ver komt met het printen van jouw idee.  
   
 #Expo  
 Bij de expo hebben we ons prototype laten zien en ons concept uitgelegd aan de hand van posters en ons verhaal. De mensen die we hebben gesproken vonden het vrijwel allemaal een goed idee. Uiteraard bleef de vraag of zo'n Energy Light van Philips werkelijk effect heeft maar het onderzoek wat we daar voor hebben gedaan vonden ze wel overtuigend.   
