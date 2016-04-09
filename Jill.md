@@ -370,7 +370,7 @@ grenswaarden:  100g-10kg
 Studenten moeten op school vaak langdurig op een onprettige stoel achter hun laptop werken. Vaak gaan ze hierdoor achterover zitten waardoor de werkhouding niet meer optimaal is, en lichamelijke klachten, zoals rugklachten, kunnen ontstaan.    
   
 #### Hoe licht hierbij kan helpen     
-  
+
   
 #### Onze oplossing  
 Wij willen een product maken die door middel van IoT reageert op jouw behoeftes. Wanneer iemand lang op een stoel zit en steeds gaat verzitten omdat hij last krijgt van zijn lijf eindig hij vaak in een slechte houding. Door ons onderzoek naar de rol die licht kan spelen in je gemoedstoestand hebben wij een oplossing gevonden. 
