@@ -66,14 +66,14 @@ Wel van toepassing op drones:
 10. Afstand bestuurbaar  
 
 **#8 Video in paradox: toepasselijkheid van de menselijke maat op drones**  
-Het verschil tussen perceptie en gewaarwoording  
-//////////////  
+Het verschil tussen perceptie en gewaarwoording    
+Gewaarwoording is het opvangen van informatie middels onze zintuigen. Perceptie gaat over hoe we waarnemen. Het verschil hier in zit hem dat perceptie of waarneming gaat over hoe we de opgevangen informatie _interpreteren._
 
 Het verschil in omgang met sensorische informatie  
 De menselijke maat is van toepassing op drones omdat
-Net als de mens kan een drone objecten 'registreren' en er op reageren.  
-Mensen zien iets met hun ogen, en lopen er om heen.  
-Een drone krijgt een impuls binnen via zijn sensor, waardoor hij weet dat er iets staat. Hij rijdt vervolgens de andere kant op.    
+* Net als de mens kan een drone objecten 'registreren' en er op reageren.  
+* Mensen zien iets met hun ogen, en lopen er om heen.  
+* Een drone krijgt een impuls binnen via zijn sensor, waardoor hij weet dat er iets staat. Hij rijdt vervolgens de andere kant op.    
 
 ----------------------------------------------------------------------
 
@@ -261,38 +261,65 @@ individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen e
 
 ###### Testen  
 
-Uitvoer gecontroleerde test van het IoT apparaat en/of service  
-Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?    
+**#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service**    
+**#22 Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
 
 ----------------------------------------------------------------------
 
 ###### Analyse  
 
-Communicatie als zuivere vorm van informatiedracht  
-De toekomst van Mens-Machine-Interactie Is brein-machine communicatie  
+**#23 Communicatie als zuivere vorm van informatiedracht**  
+**#24 De toekomst van Mens-Machine-Interactie Is brein-machine communicatie**    
 
 ----------------------------------------------------------------------
 
 ###### Ontwerpen  
 
-Vul het vacuum  
-
-**Smart Workspaces**
-
+**#25 Vul het vacuum**  
+Smart Workspaces
 The Internet of Things is eigenlijk overal te bedenken. Sommige technologieen om onze omgeving prettiger te maken zonder dat we daar zelf veel moeite voor hoeven, bestaan al. Zoals de slimme thermostaat. En google die bijhoudt dat ik elke dag naar mijn werk ga, laat mij op een dag weten hoe laat ik van huis moet vertrekken en welke bus ik moet nemen. In de toekomst zullen er nog veel meer apparaten of wel bij ons thuis, of wel op de werkplek, met elkaar samen werken. De lampen gaan uit wanneer je je huis verlaat. De printer bestelt zelf alvast nieuwe inkt als deze bijna op is. Smart Workspaces zullen werkplekken zijn waar verschillende apparaten op zo'n manier samen werken, dat het de planning in het bedrijf makkelijker maakt, de productiviteit van werknemers verhoogt,en ze tijd bespaard.
 
 Ons concept heeft natuurlijk heel veel te maken een werkplek: door het lang zitten voor (school)werk, zakt iemand op een gegeven moment in, waardoor de productiviteit waarschijnlijk lager wordt, maar er ook lichamelijke klachten het gevolg kunnnen zijn. Ons product zou een onderdeel kunnen zijn van een ecosysteem dat we in de toekomst een Smart Workspace noemen.
 
 
-Voorbij het vacuum  
+**#26 Voorbij het vacuum**  
 
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
-Sensor, open u!    
-Na input komt...   
+**#27 Sensor, open u!**  
+**#28 Na input komt...**     
 
 ----------------------------------------------------------------------
 
-### Week 5
+### Week 5  
+
+###### Testen  
+
+**#31 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service**    
+**#22 2de iteratie Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
+
+----------------------------------------------------------------------
+
+###### Analyse  
+
+**#29 Theory of Mind & Sociale Intelligentie**  
+**#30 Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)**    
+
+----------------------------------------------------------------------
+
+###### Ontwerpen  
+
+**#33 stip aan de horizon 1**  
+**#34 stip aan de horizon 2: pivot voorbereiden**    
+
+----------------------------------------------------------------------
+
+###### Prototypen  
+
+**#35 Arduino - PC interface**     
+
+----------------------------------------------------------------------
+
+### EXPO  
