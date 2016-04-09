@@ -241,19 +241,59 @@ Een zeer professionele testopstelling
 ###### Prototypen  
 
 **#12 Arduino vs Q Edison**  
-Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.  
-*  laat bij beiden de LED snel knipperen  
-*  laat bij beiden de LED een morse-code bericht uitzenden    
+Deze code voor het knipperen van de LED in de Arduino komt gewoon uit de bibliotheek van het Arduino softwareprogramma. Het doet precies wat we willen: het laat het LED'je dat op de Arduino zelf zit, steeds 1 seconde aan gaan, en dan weer 1 seconde uit.  
 
-Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing  
-Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.  
-Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?  
+void setup() {
+  // Het LED'je op het board zit aangesloten op pin 13. Dus, deze moeten we aanspreken.
+  pinMode(13, OUTPUT);
+}
 
-Definition of Done  
-code voor het knipperen van de LED in de Arduino, met commentaar  
+// De loop functie zorgt er voor dat het proces blijft herhalen.
+void loop() {
+  digitalWrite(13, HIGH);   // bij een hoog voltagelevel gaat de LED aan
+  delay(1000);              // wacht 1 seconde, voor de volgende taak begint
+  digitalWrite(13, LOW);    // bij een laag voltagelevel gaat de LED weer uit
+  delay(1000);              // wacht weer 1 seconde
+}
+
 individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom  
       
-**#13 Arduino; can you feel me?**      
+**#13 Arduino; can you feel me?**  
+Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunnen voor je concept.  
+
+1 Force Sensitive Resistor - Square    
+*SEN-09376 ROHS    
+*$7,95  
+*Druk gevoelige weerstand    
+*moeilijkheidsgraad * / * *  
+*Kan verschillen in druk meten voor voorwerpen tussen 0,1-10kg.  
+*Bij geen enkele druk is de weerstand 1 Ohm. Hoe meer druk, hoe meer weerstand.  
+*Een soort gelijke sensor is precies wat wij voor ons concept zoeken. Wanneer er meer druk wordt gemeten op de stoel, zal de lamp gelijdelijk aan meer licht geven. Het enige nadeel is dat we op zoek zijn naar een oplossing dat het gewicht van een persoon aankan. Deze sensor kan maar druk meten tot een gewicht van 10kg.  
+
+2 Fingerprint Scanner - TTL (GT-511C3)  
+*SEN-11792  
+*$49,95  
+*Vingerafdruksensor  
+*Moeilijkheidsgraad * *  
+*Maakt een soort "foto" van je vingerafdruk en slaat deze op.  
+*Door het opslaan van deze foto als data kan het samenwerken met meerdere modellen.   
+*Kan tot 20 personen onthouden.  
+*Kan leuk zijn om het concept te personaliseren. Wie is er op dit moment aan het werk? Scan je vinger en de lamp en sensor weten dat jij het bent. Omdat jij misschien meer of minder weegt dan degene met wie je het product deelt, en misschien wel een ander ritme of andere houding prefereerd, anticipeert het product hier op.  
+
+3 EasyVR Shield 3.0 - Voice Recognition Shield  
+*COM-13316 ROHS   
+*$49,95  
+*Stemherkenning
+*Moeilijkheidsgraad * * *   
+*Herkent 26 standaard commando's die niet stemgebonden zijn, iedereen kan ze besturen.  
+*Herkent 32 stemgebonden commando's.  
+*Als we dan toch bezig zijn met personaliseren. Waarom dat niet met spraakherkenning? Wanneer je apparaat je stem herkend, kan het, behalve weten dat jij het bent, ook simpele commando's uitvoeren! Toch te veel licht? Even een pauze? Vertel het hem.  
+
+4 
+
+
+ 
+
 
 ----------------------------------------------------------------------
 
