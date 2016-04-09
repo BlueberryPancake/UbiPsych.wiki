@@ -264,32 +264,49 @@ Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunne
 1 Force Sensitive Resistor - Square    
 *SEN-09376 ROHS    
 *$7,95  
-*Druk gevoelige weerstand    
-*moeilijkheidsgraad * / * *  
-*Kan verschillen in druk meten voor voorwerpen tussen 0,1-10kg.  
-*Bij geen enkele druk is de weerstand 1 Ohm. Hoe meer druk, hoe meer weerstand.  
-*Een soort gelijke sensor is precies wat wij voor ons concept zoeken. Wanneer er meer druk wordt gemeten op de stoel, zal de lamp gelijdelijk aan meer licht geven. Het enige nadeel is dat we op zoek zijn naar een oplossing dat het gewicht van een persoon aankan. Deze sensor kan maar druk meten tot een gewicht van 10kg.  
+* Druk gevoelige weerstand    
+* Moeilijkheidsgraad * / * *  
+* Kan verschillen in druk meten voor voorwerpen tussen 0,1-10kg.  
+* Bij geen enkele druk is de weerstand 1 Ohm. Hoe meer druk, hoe meer weerstand.  
+* Een soort gelijke sensor is precies wat wij voor ons concept zoeken. Wanneer er meer druk wordt gemeten op de stoel, zal de lamp gelijdelijk aan meer licht geven. Het enige nadeel is dat we op zoek zijn naar een oplossing dat het gewicht van een persoon aankan. Deze sensor kan maar druk meten tot een gewicht van 10kg.  
 
 2 Fingerprint Scanner - TTL (GT-511C3)  
-*SEN-11792  
-*$49,95  
-*Vingerafdruksensor  
-*Moeilijkheidsgraad * *  
-*Maakt een soort "foto" van je vingerafdruk en slaat deze op.  
-*Door het opslaan van deze foto als data kan het samenwerken met meerdere modellen.   
-*Kan tot 20 personen onthouden.  
-*Kan leuk zijn om het concept te personaliseren. Wie is er op dit moment aan het werk? Scan je vinger en de lamp en sensor weten dat jij het bent. Omdat jij misschien meer of minder weegt dan degene met wie je het product deelt, en misschien wel een ander ritme of andere houding prefereerd, anticipeert het product hier op.  
+* SEN-11792  
+* $49,95  
+* Vingerafdruksensor  
+* Moeilijkheidsgraad * *  
+* Maakt een soort "foto" van je vingerafdruk en slaat deze op.  
+* Door het opslaan van deze foto als data kan het samenwerken met meerdere modellen.   
+* Kan tot 20 personen onthouden.  
+* Kan leuk zijn om het concept te personaliseren. Wie is er op dit moment aan het werk? Scan je vinger en de lamp en sensor weten dat jij het bent. Omdat jij misschien meer of minder weegt dan degene met wie je het product deelt, en misschien wel een ander ritme of andere houding prefereerd, anticipeert het product hier op.  
 
 3 EasyVR Shield 3.0 - Voice Recognition Shield  
-*COM-13316 ROHS   
-*$49,95  
-*Stemherkenning
-*Moeilijkheidsgraad * * *   
-*Herkent 26 standaard commando's die niet stemgebonden zijn, iedereen kan ze besturen.  
-*Herkent 32 stemgebonden commando's.  
-*Als we dan toch bezig zijn met personaliseren. Waarom dat niet met spraakherkenning? Wanneer je apparaat je stem herkend, kan het, behalve weten dat jij het bent, ook simpele commando's uitvoeren! Toch te veel licht? Even een pauze? Vertel het hem.  
+* COM-13316 ROHS   
+* $49,95  
+* Stemherkenning
+* Moeilijkheidsgraad * * *   
+* Herkent 26 standaard commando's die niet stemgebonden zijn, iedereen kan ze besturen.  
+* Herkent 32 stemgebonden commando's.  
+* Als we dan toch bezig zijn met personaliseren. Waarom dat niet met spraakherkenning? Wanneer je apparaat je stem herkend, kan het, behalve weten dat jij het bent, ook simpele commando's uitvoeren! Toch te veel licht? Even een pauze? Vertel het hem.  
 
-4 
+4 ZX Distance and Gesture Sensor  
+* SEN-12780 ROHS Open Source Hardware   
+* $24,95  
+* Afstand en gebaren  
+* Moeilijkheidsgraad *   
+* Herkent de afstand van objecten op de X-as (van links naar rechts) en de Z-as (van beneden naar boven)  
+* Tot 25 centimeter van de sensor af (Z-as)  
+* Tot 15 centimeter naar de zijkanten (X-as)  
+* Voor ons concept: zou je hier met een beetje puzzelen en onderzoek iets met houdingen kunnen doen? Misschien kunnen meerdere modellen samenwerken om je houding te detecteren? In dat geval: moeilijkheidsgraad * * * * * Want daar komt nog veel meer bij kijken dan een type sensor.  
+
+5 NeuroSky Mindwave Mobile  
+* SEN-12805  
+* $109.95
+* "meet" je hersengolven  
+* Moeilijkheidsgraad * 
+* Diep. Je kan met dit apparaat ook nagaan in hoeverre je geconcentreerd of relaxed bent. Zou de lamp hier niet op kunnen reageren? In plaats van op je houding in je stoel. Wel jammer dat er een extra wearable bij komt die je op je hoofd moet zetten. Niet ideaal om allemaal mee naar school te nemen.  
+
+  
 
 
  
