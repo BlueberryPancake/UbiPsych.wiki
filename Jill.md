@@ -392,6 +392,34 @@ Het is niet duidelijk of ToM helemaal niet voorkomt bij Chimpanzees, simpelweg o
 Als er een test ontwikkelt wordt waarin dat gemeten wordt geloof ik best dat iedereen wel iets van Autisme en/of Schizofrenie in zich heeft. Bij de ene mens is het alleen meer aanwezig dan bij de ander. Multimedia kan hier op in spelen door ontwerpen begrijpelijk te maken voor ieder mens. De wellicht non-verbale boodschap die de zender wilt overbrengen mag dan geen ruis bevatten, ongeacht of Autisme en/of Schizofrenie bij de ontvanger sterk aanwezig is of niet.
     
 ## Ontwerp  
+Deze fase hebben we ons bezig gehouden met de zeven abilities van een enchanted object. Ik vond dat het bespreken van de abilities ons beter hielp om alle punten aan te tikken die met ons product te maken hebben. Zo vul je de gaten op waar je door alle drukte niet aan hebt gedacht.
+
+Onze zeven abilities van een enchanted object:  
+- Glanceability  
+De verandering vindt plaats omdat je je houding aanpast. Doordat de lamp feller gaat branden, pas je onbewust je houding aan.  
+- Gesturability  
+Je kan zelf de positionering van het product bepalen.  
+- Affordability  
+Het product heeft één doel, je houding verbeteren terwijl je werkt.  
+- Wearability  
+Het product is handzaam en is mee te nemen naar school en werk.  
+- Indestructability  
+Het product is stevig en compact waardoor het makkelijk te vervoeren is en niet snel stuk gaat.  
+- Usability  
+Het product heeft geen scherm en maar weinig functies. Je hoeft hem maar een keer in te stellen. Je stelt je gewicht in en verbind hem met je sensor. Dan is hij klaar voor gebruik.  
+- Loveability  
+Je kunt het product customizen door zelf een gewenste vorm uit te kiezen.  
+  
+- Augmentation  
+Het product meet jouw beweging en de druk op het zitvlak. Ook meet het tijd, want als je even opstaat is het niet nodig dat de lamp geactiveerd wordt.  
+- Personalisation  
+Het zal een persoonlijk product worden dat te gebruiken is door één persoon. Je kan je eigen vooruitgang betreft je houding bijhouden.  
+  
+Vrachtwagenchauffeurs die een lange afstand moeten rijden kunnen ook profijt hebben van ons product. Zodra zij lang aan het rijden zijn gaat het lampje aan om een extra energie boost te geven zodat de chauffeur weer goed oplet.  
+  
+Ons product zou ook in de gezondheidszorg gebruikt kunnen worden voor mensen die langdurig in een ziekenhuisbed liggen. In dat geval geeft het product een waarschuwing als je te lang stil ligt. Hierdoor kun je decubitus voorkomen.  
+  
+Voor kleine kinderen kan het als nachtlampje gebruikt worden. Hiervoor zijn andere sensoren nodig die beweging meten. Zodra zij in slaap zijn gevallen gaat het lampje uit.  
   
 ## Prototype  
   
