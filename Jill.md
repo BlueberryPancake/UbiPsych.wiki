@@ -231,8 +231,8 @@ void loop() {
 }
   
 De Q Edison is een prima middel om te gebruiken als er maar één actie vereist wordt. Zodra er een complexer systeem verwacht wordt kies je voor de Arduino. De Arduino kan namelijk meerdere acties uitvoeren en kun je tevens meerdere soorten sensoren aansluiten.  
-  
-### Sensor 1
+   
+### Sensor 1  
 typenummer en fabrikant: GP2Y0A41SK0F, SHARP  
 prijs: $13.95  
 soort sensor: infrarood afstand sensor  
@@ -242,49 +242,49 @@ grenswaarden en nauwkeurigheid:
 4.5 to 5.5 V  
 mogelijkheden binnen het concept:  
 Deze sensor kan de beweging van de gebruiker meten. Dit kan vervolgens een trigger zijn die een ander apparaat aan het werk zet.  
-  
-### Sensor 2
-typenummer en fabrikant: ISL29125, Intersil   
-prijs: $7.95
-soort sensor: Licht sensor   
-moeilijkheidsgraad:  2
-grenswaarden en nauwkeurigheid:  
-Two optical sensitivity ranges
-- Range 0 = 5.7m lux to 375 lux
+   
+### Sensor 2  
+typenummer en fabrikant: ISL29125, Intersil    
+prijs: $7.95  
+soort sensor: Licht sensor    
+moeilijkheidsgraad:  2  
+grenswaarden en nauwkeurigheid:    
+Two optical sensitivity ranges  
+- Range 0 = 5.7m lux to 375 lux  
 - Range 1 = 0.152 lux to 10,000 lux  
 
-mogelijkheden binnen het concept:    
-Licht kan invloed hebben op de gemoedstoestand van de mens. Wanneer er te weinig licht gemeten wordt kan de sensor een trigger geven aan een ander apparaat wat dan in werking moet komen.
+mogelijkheden binnen het concept:     
+Licht kan invloed hebben op de gemoedstoestand van de mens. Wanneer er te weinig licht gemeten wordt kan de sensor een trigger geven aan een ander apparaat wat dan in werking moet komen.  
   
   
 
-### Sensor 3
-typenummer en fabrikant:   SEN-09375, Interlink
-prijs:   $6.95
-soort sensor:   Force Sensitive Resistor 0.5
-moeilijkheidsgraad:  1
-grenswaarden en nauwkeurigheid:  100g-10kg
+### Sensor 3  
+typenummer en fabrikant:   SEN-09375, Interlink  
+prijs:   $6.95  
+soort sensor:   Force Sensitive Resistor 0.5  
+moeilijkheidsgraad:  1  
+grenswaarden en nauwkeurigheid:  100g-10kg  
 mogelijkheden binnen het concept:   
-De druksensor kan de gewichtsverdeling van de persoon meten en daaraan uitmaken of de zithouding verkeerd is.
- 
-### Sensor 4
-typenummer en fabrikant:   SEN-10289
-prijs:   $1.95
-soort sensor:   Tilt sensor
-moeilijkheidsgraad:  1
-grenswaarden en nauwkeurigheid:  <6mA 24VDC
+De druksensor kan de gewichtsverdeling van de persoon meten en daaraan uitmaken of de zithouding verkeerd is.  
+  
+### Sensor 4  
+typenummer en fabrikant:   SEN-10289  
+prijs:   $1.95  
+soort sensor:   Tilt sensor  
+moeilijkheidsgraad:  1  
+grenswaarden en nauwkeurigheid:  <6mA 24VDC  
 mogelijkheden binnen het concept:    
-De tilt sensor kan inzien of je anders gaat zitten of dat je bent opgestaan. Dit is relevant voor het activeren van een ander apparaat.
+De tilt sensor kan inzien of je anders gaat zitten of dat je bent opgestaan. Dit is relevant voor het activeren van een ander apparaat.  
+   
   
-  
-### Sensor 5
-typenummer en fabrikant:   SEN-10988, Analog Devices
-prijs:   $1.50
-soort sensor:   Temperatuur sensor
-moeilijkheidsgraad: 1 
-grenswaarden en nauwkeurigheid:  
+### Sensor 5  
+typenummer en fabrikant:   SEN-10988, Analog Devices  
+prijs:   $1.50  
+soort sensor:   Temperatuur sensor  
+moeilijkheidsgraad: 1   
+grenswaarden en nauwkeurigheid:    
 Voltage Input: 2.7 V to 5.5 VDC  
-10 mV/°C scale factor  
+10 mV/°C scale factor   
 ±2°C accuracy over temperature  
 ±0.5°C linearity  
 Operating Range: −40°C to +125°C  
@@ -292,7 +292,9 @@ Operating Range: −40°C to +125°C
 mogelijkheden binnen het concept:    
 Temperatuur kan ook effect hebben op je gemoedstoestand tijdens het werken. Hier kun je weer op inspelen met het product.    
   
-  
+## Reflectie 2e iteratie  
+#-----------------------------------------nog typen  
+    
 # Iteratie 3
   
 ## Test  
@@ -345,20 +347,50 @@ Wanneer ik toekomstgericht ga kijken naar ons product zijn er een aantal eigensc
 Combineren van meerdere condities in je omgeving (Smart Home), techniek energy light verbeteren, compatible maken, product zo handzaam maken dat je in het dagelijks leven op elk moment het tevoorschijn kan halen om even een "licht" boost te krijgen.  
   
 ## Prototype  
-In deze fase ga ik testen of ik een druksensor aan de praat krijg. Aangezien ik niet beschik over deze sensor heb ik een simulatie gemaakt op ...................
+In deze fase ga ik testen of ik een druksensor aan de praat krijg. Aangezien ik niet beschik over deze sensor heb ik een simulatie gemaakt op https://123d.circuits.io/  
+  
+Voor dit experiment heb ik een Arduino nodig, een druksensor, gewicht om op de sensor te drukken, draadjes om alles te verbinden met elkaar, breadboard, weerstand 10 KOhm (2x), LED en een laptop met de software voor het aansturen van de Arduino.  
 
-Voor dit experiment heb ik een Arduino nodig, een druksensor, gewicht om op de sensor te drukken, 
-wat heb je nodig om de sensor te laten werken?
-hoe weet je dat je sensor werkt?
-beschrijf de technische eigenschappen van deze sensor
-wat is een alternatief, als je het niet aan de praat krijgt?  
+In deze opstelling weet je dat de sensor werkt wanneer het LED lampje gaat branden. Wanneer het niet lukt om dit aan de praat te krijgen kun je ook het zelfde idee met een knop maken.  
+  
+Technische eigenschappen van de sensor:  
+typenummer en fabrikant:   SEN-09375, Interlink  
+prijs:   $6.95  
+soort sensor:   Force Sensitive Resistor 0.5  
+moeilijkheidsgraad:  1  
+grenswaarden:  100g-10kg  
+  
+# Later opdracht 28 uitzoeken  
+
   
 # Iteratie 4
   
 ## Test  
+#------later maken  
   
 ## Analyse  
+#####1. Waarom is het van belang om kennis te hebben over ToM?  
+Het empatisch vermogen is iets wat je aanleert en gebruikt om te reageren op situaties. Wanneer je je kunt verplaatsen in een ander kun je als CMD'er een beter ontwerp maken die bij de doelgroep past.  
+#####2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?  
+Bij kinderen wordt ToM getest met de SallyAnne methode.
+Voor jongvolwassenen zijn er meerdere methodes namelijk, ToM Stories, Heider-Simmel (like) animations, Mind in Eye (Interpretation) Tasks, Faux pas en False-belief-tasks.  
+#####3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?  
+De kijkrichting is voor een mens belangrijk om zijn/haar omgeving te kunnen waarnemen. De mens kijkt veel meer om zich heen dan een chimpansee. Dit komt omdat wij mensen in een wereld vol bedrog leven en behoefte hebben om dit tijdig te signaleren.   
+#####4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?    
+Dieren zijn wel degelijk sociaal intelligent. Dat wij dieren niet begrijpen en zij wellicht ons niet betekend niet zat zij niet intelligent zijn. Ze hebben hun eigen manier van communiceren (bijvoorbeeld geluid of geur) met andere dieren.  
   
+#####1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?  
+Zoals ik al eerder heb benoemd in vraag 1 van het bovenstaande blok is het belangrijk om als CMD'er kennis te hebben over ToM. Je kunt dit toepassen in het gehele ontwerpproces. Bij het onderzoeken van je doelgroep probeer je je namelijk te verplaatsen in de toekomstige gebruiker. Als je een product ontwikkeld waarbij mensen interactie voeren met het product en elkaar is het belangrijk dat er een mate van ToM aanwezig is. Om een voorbeeld hierbij te noemen:  
+Denk eens aan Whatsapp, al zo lang als dat er via de digitale weg wordt gecommuniceerd proberen mensen hun emotie over te brengen in tekst. Dit gaat vaak erg moeilijk en opmerkingen kunnen verkeerd opgevat worden omdat je niet de gezichtsuitdrukking van die persoon ziet en de stem hoort. Hier zijn chat programma's al zo lang als dat ze bestaan mee bezig. Een oplossing die hiervoor bedacht is is het gebruik van emoticons. WhatsApp heeft hier goed op ingespeeld door een groot scala aan emoticons beschikbaar te maken. Je kunt zelfs spraakberichten sturen. 
+  
+Wanneer jij empatisch gericht bezig bent als ontwerper kun je echt een eigen signatuur ontwikkelen. Wanneer je je werk goed doet zal het product enthousiast ontvangen worden door de doelgroep.  
+#####2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?  
+Een baby leert binnen een jaar welke gezichtsuitdrukkingen bij het geluid van een stem hoort. Dit leert de baby door zijn/haar ouders en anderen te observeren en na te doen. Wanneer ouders het gedrag benoemen ("Dat vind ze grappig") leert de baby sneller zijn/haar ToM te ontwikkelen. Dit kun je testen door emoties en gezichtsuitdrukkingen door elkaar te gooien. Ze zullen dan niet begrijpen wat voor reactie van hun kant verwacht wordt.
+#####3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?  
+Het is niet duidelijk of ToM helemaal niet voorkomt bij Chimpanzees, simpelweg omdat wij hun mate van intelligentie niet begrijpen als mens zijnde. Zij communiceren meer via geluiden en geur. De mens kan dit niet waarnemen, laat staan begrijpen. De mens heeft dus een andere manier van communiceren gevonden, de menselijke taal.
+#####4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?  
+Als er een test ontwikkelt wordt waarin dat gemeten wordt geloof ik best dat iedereen wel iets van Autisme en/of Schizofrenie in zich heeft. Bij de ene mens is het alleen meer aanwezig dan bij de ander. Multimedia kan hier op in spelen door ontwerpen begrijpelijk te maken voor ieder mens. De wellicht non-verbale boodschap die de zender wilt overbrengen mag dan geen ruis bevatten, ongeacht of Autisme en/of Schizofrenie bij de ontvanger sterk aanwezig is of niet.
+    
 ## Ontwerp  
   
 ## Prototype  
