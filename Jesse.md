@@ -109,7 +109,39 @@ Vervolgens ben ik zelf op zoek gegaan naar een paar gedragingen die je niet kunt
   
 # Iteratie 2  
 ## Test  
+Iedere student heeft zich tijdens deze sessie ingeschreven voor een workshop.  
+Ik heb gekozen om naar de workshop 3D printen te gaan, omdat ik het een interessant onderwerp vind.  
+Tegenwoordig hoor je steeds meer over 3D geprinte dingen en wordt het steeds normaler. Vandaar, mogelijk om een beetje mee te gaan met de hype, wil ik graag weten hoe het moet en hoe het werkt. Ik ben een groot fan van het verbreden van mijn ontwikkeling en specialisaties. Ik zou mij graag willen verdiepen in 3D modelling en printen om mijn kennis te verbreden en zodat ik dit mogelijk kan gebruiken in mijn eigen ontwerpen en prototypes.  
+  
+De basiselementen van een gedragsexperiment.  
+Dit zijn betrouwbaarheid, validiteit en niet bevooroordelend.  
+Voor een betrouwbare uitkomst heb je kwalitatieve data nodig.  
+Voor een valide uitkomst gaat het om kwantitatieve data, waarmee je kunt vergelijken welke uitkomsten er valide zijn.  
+Maar het belangrijkste is dat een experiment niet bevooroordeelt is. Een test gebaseert op vooroordelen is vaak niet betrouwbaar, omdat je niet alle aspecten hebt onderzocht maar van tevoren al aannames hebt gemaakt.
+  
 ## Analyse  
+
+1. Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+Zodat je hier rekening mee kunt houden en hierop kan inspelen bij het bedenken van een experiment of product.  
+2. Is er een analogie met User Interface Design?  
+Ja die zijn er zeker. De mens heeft door de jaren heen ontdekt hoe men producten moet maken en gebruiken, en wanneer men het niet precies weet, weten ze wel waar ze de oplossing kunnen zoeken.  
+3.    Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
+Leervermogen  
+Denkvermogen  
+Kennisverwerking  
+Het kunnen handelen vanuit eerdere ervaring  
+Het nemen van initiatieven   
+  
+Cognitie verhoudt zich tot Product Design door rekening te houden met het denk en leervermogen van de mens. De mens moet makkelijk kunnen leren hoe een product in elkaar zit. Door soortgelijke producten al eerder gezien en gebruikt te hebben weet de mens dankzij kennisverwerking en denkvermogen hoe het nieuwe product 'waarschijnlijk' werkt.  
+4. Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+Het mentaal model is wat de gebruiker kan en weet. Het conceptueel model is wat de maker denkt dat de gebruiker kan en weet. Het is belangrijk dat je als CMD'er met het conceptueel model goed inspeelt op het mentaal model van de gebruiker.   
+5. Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+Het is bijvoorbeeld niet mogelijk om alle muziek die op dit moment bestaat zelf geluisterd te hebben. Daarvoor is er simpelweg teveel muziek gemaakt/geschreven en leeft een mens niet lang genoeg.  
+6. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+Er zijn vele apps en spelletjes gemaakt die hiermee werken. Eentje die mij nu te binnen schiet is Brain Trainer voor de Nintendo DS.  
+
+
+
 ## Ontwerp  
 ## Prototype    
   
