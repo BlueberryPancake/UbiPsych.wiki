@@ -236,7 +236,7 @@ De Q Edison is een prima middel om te gebruiken als er maar één actie vereist 
 typenummer en fabrikant: GP2Y0A41SK0F, SHARP  
 prijs: $13.95  
 soort sensor: infrarood afstand sensor  
-moeilijkheidsgraad: 2  
+moeilijkheidsgraad: **  
 grenswaarden en nauwkeurigheid:  
 4 to 30 cm,  
 4.5 to 5.5 V  
@@ -247,7 +247,7 @@ Deze sensor kan de beweging van de gebruiker meten. Dit kan vervolgens een trigg
 typenummer en fabrikant: ISL29125, Intersil    
 prijs: $7.95  
 soort sensor: Licht sensor    
-moeilijkheidsgraad:  2  
+moeilijkheidsgraad:  **  
 grenswaarden en nauwkeurigheid:    
 Two optical sensitivity ranges  
 - Range 0 = 5.7m lux to 375 lux  
@@ -262,7 +262,7 @@ Licht kan invloed hebben op de gemoedstoestand van de mens. Wanneer er te weinig
 typenummer en fabrikant:   SEN-09375, Interlink  
 prijs:   $6.95  
 soort sensor:   Force Sensitive Resistor 0.5  
-moeilijkheidsgraad:  1  
+moeilijkheidsgraad:  **  
 grenswaarden en nauwkeurigheid:  100g-10kg  
 mogelijkheden binnen het concept:   
 De druksensor kan de gewichtsverdeling van de persoon meten en daaraan uitmaken of de zithouding verkeerd is.  
@@ -271,7 +271,7 @@ De druksensor kan de gewichtsverdeling van de persoon meten en daaraan uitmaken 
 typenummer en fabrikant:   SEN-10289  
 prijs:   $1.95  
 soort sensor:   Tilt sensor  
-moeilijkheidsgraad:  1  
+moeilijkheidsgraad:  *  
 grenswaarden en nauwkeurigheid:  <6mA 24VDC  
 mogelijkheden binnen het concept:    
 De tilt sensor kan inzien of je anders gaat zitten of dat je bent opgestaan. Dit is relevant voor het activeren van een ander apparaat.  
@@ -281,7 +281,7 @@ De tilt sensor kan inzien of je anders gaat zitten of dat je bent opgestaan. Dit
 typenummer en fabrikant:   SEN-10988, Analog Devices  
 prijs:   $1.50  
 soort sensor:   Temperatuur sensor  
-moeilijkheidsgraad: 1   
+moeilijkheidsgraad: *   
 grenswaarden en nauwkeurigheid:    
 Voltage Input: 2.7 V to 5.5 VDC  
 10 mV/°C scale factor   
@@ -293,12 +293,43 @@ mogelijkheden binnen het concept:
 Temperatuur kan ook effect hebben op je gemoedstoestand tijdens het werken. Hier kun je weer op inspelen met het product.    
   
 ## Reflectie 2e iteratie  
-#-----------------------------------------nog typen  
+Deze week viel het al iets meer op zijn plaats waar we met dit vak heen gaan. De probleemstelling die we hebben gekozen vind ik interessant omdat ik zelf ook vaak tegen het probleem aanloop. Rugklachten door lang stilzitten is heel vervelend en ik ben benieuwd wat we allemaal aan oplossingen gaan verzinnen. 
     
 # Iteratie 3
   
 ## Test  
-#-----------later maken  
+#####Het probleem  
+Studenten moeten op school vaak langdurig op een onprettige stoel achter hun laptop werken. Vaak gaan ze hierdoor achterover zitten waardoor de werkhouding niet meer optimaal is, en lichamelijke klachten, zoals rugklachten, kunnen ontstaan.  
+  
+#####De variabelen  
+De constante variabelen zijn in dit geval de schoolomgeving, de stoelen, en het feit dat studenten voor een bepaalde tijd achtereenvolgend aan het werk zijn.  
+  
+#####De hypothese  
+Wij denken dat wanneer de student zijn houding weer aanpast, hij minder lichamelijke klachten zal hebben.  
+
+#####De procedure  
+We gaan testen met welke houding de student beter kan werken. We vragen de eerste persoon om rechtop te zitten achter zijn/haar laptop en vervolgens onderuit gezakt. De tweede testpersoon begint eerst onderuit gezakt en vervolgens rechtop. Naderhand vragen we de testpersonen hun mening te delen in welke houding ze beter kunnen werken.  
+  
+#####Benodigd materiaal  
+Benodigde materialen zijn een tafel, laptop, stoel en testpersonen  
+  
+#####Reflectie  
+Ik verwachtte dat wanneer de persoon eerst onderuit gezakt had gezeten dat het veel verschil uitmaakte als je weer rechtop ging zitten.   
+
+De uitkomst van de test bleek mijn voorspelling niet te ondersteunen. Wanneer je al te lang verkeerd zit kun je op geen manier meer lekker zitten en ook nog een goede houding aannemen.   
+  
+Dit experiment heeft mijn hypothese het tegendeel bewezen. De mening van de testpersoon was duidelijk omdat die niet lang hoefde na te denken over het antwoord. Er waren zelfs testpersonen die toen ze van houding veranderde al meteen aangaven dat ze niet lekker zaten.    
+**Sterke punten van de gebruikte methoden waren:**  
+-	Observeren zorgt ervoor dat je meteen resultaat ziet  
+-	Je vraagt naar iemand zijn mening  
+-	De test was niet ingewikkeld voor de persoon om uit te voeren  
+**Minder sterke punten waren:**  
+-	We hebben de test maar op kleine schaal uitgevoerd  
+-	Het leek wat onwennig voor de testpersoon omdat het wellicht te simpel was  
+Als ik dit zelfde probleem nog een keer zou testen zou ik wellicht een andere methode gebruiken. Dan zou ik meer uitdenken hoe ik de resultaten vast zou kunnen leggen en wat dat dan zegt over de hypothese. Het is uiteraard mogelijk dat iemand gewoon altijd last van zijn rug heeft.  
+  
+Tijdens het observeren van deze test is er een nieuwe vraag in mij opgekomen. Ik vraag me af of een trigger die voor de mens waarneembaar is zou helpen in het automatisch aanpassen van de houding. En wanneer is het beste moment om die in te zetten? Dit wil ik gaan testen door een lamp te gebruiken als trigger. Wanneer iemand onderuit gezakt gaat zitten en een lamp aangaat, wat is dan de reactie? Past de persoon werkelijk zijn houding aan?  
+  
   
 ## Analyse  
 #####1. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  
