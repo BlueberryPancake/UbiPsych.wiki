@@ -455,7 +455,18 @@ In dit onderdeel hebben we geëxperimenteerd met de Arduino kits om te kijken of
 
 
 ## Iteratie 4  
+### Het concept  
+#### Het probleem  
+Studenten moeten op school vaak langdurig op een onprettige stoel achter hun laptop werken. Vaak gaan ze hierdoor achterover zitten waardoor de werkhouding niet meer optimaal is, en lichamelijke klachten, zoals rugklachten, kunnen ontstaan.    
   
+#### Hoe licht hierbij kan helpen     
+Na wat zoekwerk verricht te hebben kwam ik uit bij Philips. Dit bedrijf heeft een Energy Light ontwikkeld die voor extra energie zorgt gedurende dag als je veel binnen moet zitten (bijvoorbeeld op kantoor). [Deze animatie van Philips](https://www.youtube.com/watch?v=Bzd3a-ZZOOQ) legt heel goed uit hoe het zit met het aantal lux aan licht dat je op een dag nodig hebt om goed te kunnen functioneren. Om een beeld te geven. Buiten op een zonnige dag krijg je 100.000 lux binnen. Op kantoor is dit zo'n 500 lux. Dit grote verschil zorgt ervoor dat je lichaam futloos wordt en je humeur beïnvloed. Wanneer je de Energy Light gebruikt krijg je "blauw licht" binnen wat voor je hersenen een impuls is voor energie. Het verbetert je concentratie en je humeur.  
+   
+#### Onze oplossing  
+Wij willen een product maken die door middel van IoT reageert op jouw behoeftes. Wanneer iemand lang op een stoel zit en steeds gaat verzitten omdat hij last krijgt van zijn lijf eindig hij vaak in een slechte houding. Door ons onderzoek naar de rol die licht kan spelen in je gemoedstoestand hebben wij een oplossing gevonden.  
+  
+In de stoel bevinden zich druksensoren die jouw houding meten. Wanneer je lang stil zit en gaat verzitten veranderd de druk op de sensoren. Deze sensoren geven een signaal door die de Energy Light in werking zetten. De Energy Light zorgt ervoor dat je weer een boost krijgt door de lux die je ongemerkt binnenkrijgt. Door deze boost pas je automatisch je houding aan waardoor je beter zit. Doordat de sensoren jouw patroon leert kennen kan hij gaandeweg zich beter aanpassen aan jouw behoeftes. Wanneer het product regelmatig gebruikt wordt zul je opmerken dat je minder rugklachten vertoont en je fitter voelt. Dit kun je tevens in de data terug vinden die wordt verzameld.  
+    
 ### Testen
 Plan van aanpak week 6 t/m 8  
 week 6:     
