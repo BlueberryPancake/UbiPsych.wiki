@@ -13,6 +13,7 @@ We hebben de Q-Edison ontvangen en hebben al spelenderwijs ontdekt hoe het werkt
   
 ### Analyseren  
 [De menselijke maat toegepast op drones](https://drive.google.com/file/d/0B93btzVX2V77WExGMTZ2OHVwRHc/view?usp=sharing)  
+![Menselijke maat op drones](http://s21.postimg.org/ke7pkkl9j/DSC_0673.jpg)  
   
 De toepassingen waar wij mogelijke potentie in zien met betrekking tot drones zijn: sensorische input, registreren/meten van licht, samenwerken en doel bereiken.  
 Wij willen deze gebruiken omdat we er invloed op kunnen uitoefenen en dat we met deze toepassingen iets haalbaars kunnen maken.  
@@ -39,8 +40,16 @@ Bij Prototypen hebben we gekeken naar [wat de Q-Edison nou eigenlijk allemaal ka
   
 ### Testen  
 We hebben bij testen gekeken naar in wat voor soort ruimtes we onze test kunnen uitvoeren.  
-Dit zijn de [hoorcollegezaal op Willem de Kooning](https://drive.google.com/file/d/0B5e1IbSIYwivSmp0YjRJaW9Ecnc/view?usp=sharing) en de [tussenverdieping van de Wijnhaven](https://drive.google.com/file/d/0B5e1IbSIYwivckluS29VdEtBM1k/view?usp=sharing).  
-Ook hebben we gekeken naar welke aspecten we rekening mee moeten houden om een gecontroleerd experiment uit te voeren. Dit zijn: [validity](https://drive.google.com/file/d/0B5e1IbSIYwivVVhrdlpzY25LcTQ/view?usp=sharing), [bias](https://drive.google.com/file/d/0B5e1IbSIYwivT2stalA5Z1Rwd2c/view?usp=sharing) en [reliability](https://drive.google.com/file/d/0B5e1IbSIYwivdHdzRGh5LTFWV3c/view?usp=sharing).  
+Dit zijn de hoorcollegezaal op Willem de Kooning ![](http://s9.postimg.org/81mhi35bz/IMG_20160216_111532.jpg)    
+en de tussenverdieping van de Wijnhaven ![](http://s27.postimg.org/omj1d0z83/IMG_20160216_111543.jpg).  
+  
+Ook hebben we gekeken naar welke aspecten we rekening mee moeten houden om een gecontroleerd experiment uit te voeren. Dit zijn:  
+Validity  
+![Validity](http://s27.postimg.org/5y0zpp8b7/IMG_20160216_111454.jpg),  
+Bias  
+![Bias](http://s27.postimg.org/uoqo3ino3/IMG_20160216_111502.jpg)  
+en Realiability  
+![Reliability](http://s27.postimg.org/m7r5sliz7/IMG_20160216_111514.jpg).  
   
 We hebben visualisaties gemaakt van de gedragexperiment begrippen om inzichtelijk te maken waar we op moeten letten. Dit zijn: [reproduceerbaarheid](https://drive.google.com/file/d/0B93btzVX2V77SzFIb0hBYkdEbHM/view?usp=sharing), [nominale schaal vs. ordinale schaal](https://drive.google.com/file/d/0B93btzVX2V77eVNXS0xVSzhsdU0/view?usp=sharing), [interval vs. ratio](https://drive.google.com/file/d/0B93btzVX2V77a2ticzVkOXhpV00/view?usp=sharing).
   
