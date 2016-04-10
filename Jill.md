@@ -497,7 +497,7 @@ Tijdens deze laatste fase voor de Expo vonden we het belangrijk om ons te richte
   
   
   
-Om toch een idee te kunnen geven hebben we de druksensor vervangen door een draaiknop en de lamp voor een LED. De draaiknop kan net als de druksensor verschillende waarden meten en het lampje feller of minder fel laten branden. De lamp hebben we vervangen voor de LED omdat het aansluiten en werkend maken van een lamp met een Arduino buiten onze kennis ging. Hiervoor moet je tevens over meer middelen beschikken om het experiment te kunnen uitvoeren.  
+Om toch een idee te kunnen geven hebben we de druksensor vervangen door een draaiknop en de lamp voor een LED. De draaiknop kan net als de druksensor verschillende waarden meten en het lampje feller of minder fel laten branden. De lamp hebben we vervangen voor de LED omdat het aansluiten en werkend maken van een lamp met een Arduino buiten onze kennis ging. Hiervoor moet je tevens over meer middelen beschikken om het experiment te kunnen uitvoeren.  (Geraadpleegd op: http://www.instructables.com/id/Controlling-AC-light-using-Arduino-with-relay-modu/?ALLSTEPS)
   
 #Workshop 3D printen  
 Bij de Makerspace op RDM heb ik een workshop over 3D printen gevolgd. Ik had al wat ervaring met 3D printen maar wilde het beter gaan begrijpen met betrekking tot het instellen van de machine en het programma waarmee je het ontwerp maakt.   
