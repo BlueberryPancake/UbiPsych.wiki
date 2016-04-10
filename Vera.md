@@ -3,28 +3,28 @@
 ###### Testen  
 
 **#9 Hervertel in je eigen woorden het verhaal van gecontroleerd experimenteren**  
-De basiselementen van een gecontroleerd experiment zijn:  
+_De basiselementen van een gecontroleerd experiment zijn:_  
 
--Observatie    
-_De Q Edison kan zelf rijden en van richting veranderen._  
+Observatie    
+De Q Edison kan zelf rijden en van richting veranderen.  
 
--Hypothese testen:    
-_Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting._  
+Hypothese testen:    
+Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting.  
 
--Experiment   
-_Proberen of de Q Edison zelfstandig een bocht door kan._  
+Experiment   
+Proberen of de Q Edison zelfstandig een bocht door kan.  
 
--Resultaat:      
-_Bij doorzichtige voorwerpen gaat het moeilijk._  
+Resultaat:      
+Bij doorzichtige voorwerpen gaat het moeilijk.  
  
 **#10 Gecontroleerd experiment uitvoeren**  
-Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
+_Back-bone voor een gecontroleerd experiment. Wat ik moet weten als ik een gecontroleerd experiment uitvoer:_  
   
-Uit de kennis die ik heb stel ik een hypothese op. _ik denk dat dit .. zo werkt_    
-Voor dat ik deze hypothese ga testen moet ik rekening houden met een aantal variabelen:    
-independent variables: deze zijn manipuleerbaar. Dit zijn variabelen die ik met opzet kan inzetten. Het geen dat ik wil testen.   
-dependent variables: deze reageren op de independent variables. Het effect het geen dat ik heb aangepast.  
-constant variables: dit zijn variabelen die ik wel kan veranderen, maar waarvan ik dat niet wil, omdat ze invloed kunnen hebben op het experiment. Om een gecontroleerd experiment uit te kunnen voeren moeten deze constant zijn (bijvoorbeeld ik observeer alleen studenten, om de zelfde tijd, in dezelfde ruimte ... etc).  
+Uit de kennis die ik heb stel ik een _**hypothese**_ op: _ik denk dat dit .. zo werkt_  
+Voordat ik deze hypothese ga _**testen**_ moet ik rekening houden met een aantal variabelen:    
+_**Independent variables:**_ deze zijn manipuleerbaar. Dit zijn variabelen die ik met opzet kan inzetten. Het geen dat ik wil testen.   
+_**Dependent variables:**_ deze reageren op de independent variables. Het effect het geen dat ik heb aangepast.  
+_**Constant variables:**_ dit zijn variabelen die ik wel kan veranderen, maar waarvan ik dat niet wil, omdat ze invloed kunnen hebben op het experiment. Om een gecontroleerd experiment uit te kunnen voeren moeten deze constant zijn (bijvoorbeeld ik observeer alleen studenten, om de zelfde tijd, in dezelfde ruimte ... etc).  
 
 ----------------------------------------------------------------------
 
@@ -202,33 +202,33 @@ Validity gaat over of mijn experiment wel valide is. Wanneer ik van twee verschi
 _In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hiervan zijn schetsen en beschrijvingen te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)_   
 
 _Reflecteer individueel op de volgende vragen:_    
-* Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+* _Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?_  
 Wanneer je weet over welke cognitieve functies je doelgroep beschikt, kan je hier op inspelen. Een simpel voorbeeld is voor bijvoorbeeld dieren; honden kan je over het algemeen beter conditioneren of trucjes leren dan katten. Hetzelfde geldt eigenlijk ook voor mensen als je kijkt naar de verschillende ontwikkelingen per leeftijd. Een kind is zich in de vroege jaren nog heel erg aan het ontwikkelen, en kan nog niet alles. Zowel motorisch als cognitief. Van volwassen mensen weten we dat ze het vermogen hebben om te leren en om uit ervaring te handelen. Maar ook dat ze je iets kunnen vertellen wat niet waar is, misschien omdat ze zich ergens voor schamen. Als ontwerper, maar ook in vele andere vakgebieden, is het van belang om met dit soort kennis rekening te houden.  
 
-* Is er een analogie met User Interface Design?  
+* _Is er een analogie met User Interface Design?_  
 De mens zal altijd handelen vanuit het geen dat hij al weet. Sommige dingen zijn compleet nieuw voor hem, sommigen heeft hij al eens gezien of heeft hij zelfs al ervaring mee. Een voorbeeld is een touchscreen. Iemand die hier bijna mee op is gegroeid vind het de normaalste zaak van de wereld. Hij zal er vanuit gaan dat een nieuwe app zo werkt als dat hij uit eerdere ervaringen, verwacht. Maar voor iemand die hier nog geen kennis van heeft, zal het waarschijnlijk even zoeken zijn.  
 
-* Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design. 
+* _Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design._ 
  Het vermogen om te leren  
  Het vermogen om te handelen uit ervaring   
  Het vermogen om te argumenteren en keuzes te overwegen    
  Het vermogen om Logisch te redeneren  
  Het vermogen om te liegen   
 
-* Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+* _Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?_  
 Het Mentale model is wat mensen zich in hun hoofd voor zich zien van een bepaalde dienst of product. Wanneer een product compleet nieuw voor je is, beeld je je hier iets van in; hoe het zal werken of hoe het eruit ziet, wat het kan .. Het mentale model kan dus voor iedereen verschillen. Maar ook wanneer je al wel bekend bent met een product heb je hier een beeld bij; dit het mentale model.  
 Het Conceptuele model is het product zoals het werkelijk is. Het mentale model van iemand kan dus heel goed veranderen nadat hij een product voor het eerst gebruikt heeft. Bijvoorbeeld omdat hij er van te voren andere verwachtingen van had.  
 Als CMD'er wil je dat het mentale model en het conceptuele model zoveel mogelijk overeenkomen. Je wilt dat je product of dienst werkt naar verwachtingen van de gebruiker. Is dat niet zo, dan kan dat nog wel eens botsen. Het product wordt bijvoorbeeld niet begrepen, of het wordt te moeilijk.  
 
-* Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+* _Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?_  
 Ja, het feit dat de mens het vermogen heeft om te kunnen leren betekent niet dat iedereen alles kan leren. De een is beter is rekenen, de ander in koken.  
   
-* Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+* _Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?_  
 Bij games wordt gebruik gemaakt van het feit dat mensen in staat zijn om zich te verplaatsen in een personage.
 Bij iedere nieuwe technologie wordt gebruik gemaakt van de wetenschap dat mensen handelen uit wat ze al weten. Elementen die al bekend zijn, blijven aanwezig zodat gebruikers hier makkelijk hun weg in vinden, ook al is de applicatie, het apparaat of de techniek nieuw. Een voorbeeld is dat er bij de Google Cardboard gebruik wordt gemaakt van een knopje aan de zijkant waarmee je simpele interacties kunt doen. Het idee van Virtual Reality, waarbij je met een bril daadwerklijk in de hele ruimte om je heen kan kijken, is voor heel veel mensen nog nieuw. Maar het gebruik van deze soort van "enter" knop om interacties mee te doen is natuurlijk al bekend. Daarnaast is de uitvoering van de VR in de vorm van een bril, waarschijnlijk de meest logische oplossing voor het publiek. Het is bijna letterlijk een bril. De logica dat je met verschillende brillen andere dingen ziet, bestaat al.  
    
 **#15 STROOP EFFECT & LATERALISATIE van het BREIN**    
-Test jezelf: [Which side of your brain is more dominant?](http://braintest.sommer-sommer.com/en/) 
+_Test jezelf: [Which side of your brain is more dominant?](http://braintest.sommer-sommer.com/en/)_ 
 
 
 ![Equally!](http://s9.postimg.org/6kw9rz0e7/equally.png)  
@@ -263,12 +263,12 @@ Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
 _Beschrijf een professioneel testontwerp_  
 De student gaat aan het werk terwijl een drone zijn productiviteit bijhoudt en seintjes / opdrachten tussendoor geeft.  
 
-Beschrijf de variabelen
+_Beschrijf de variabelen_
 * Constante variabelen: De student, de hoeveelheid werk, de omgeving waarin de student werkt; namelijk aan een bureau met stoel.  
 * Independent variables: Het werkritme van de student.    
 * Dependent variables: De mate van klachten van de student tijdens en na het werken.  
 
-beschrijf manieren waarop het fout kan gaan
+_Beschrijf manieren waarop het fout kan gaan_
 * De drone kan door ruis de de productiviteit niet goed bijhouden. Bijvoorbeeld; de student kan Whats app gebruiken om met zijn vrienden te praten, maar ook om met studiegenoten te overleggen over de oprdacht.  
 * De student wordt meerdere malen gestoort waardoor de productiviteit laag lijkt, maar hij eigenlijk aan het werk wilt.  
 * De student negeert de drone en gaat gewoon verder met werken.  
@@ -309,6 +309,8 @@ void loop() {
 }
 
 individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom  
+//////////////////////////////////////////  
+
       
 **#13 Arduino; can you feel me?**  
 _Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunnen voor je concept._  
