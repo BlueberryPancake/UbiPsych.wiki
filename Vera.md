@@ -1,3 +1,5 @@
+
+
 ### Week 1  
 
 ###### Testen  
@@ -212,7 +214,9 @@ In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hi
 **#15 STROOP EFFECT & LATERALISATIE van het BREIN**    
 Test jezelf: [Which side of your brain is more dominant?](http://braintest.sommer-sommer.com/en/) 
 
-![http://veraandrea.tumblr.com/post/142456201045](Equally!)
+
+![Equally!](http://s9.postimg.org/6kw9rz0e7/equally.png)  
+
 
 //////////// Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.  
 
@@ -226,7 +230,10 @@ Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het 
 Heldere begin en eindsituatie = ontwerpopdracht.  
 Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
 
-/////// hier tekening //////
+
+![Probleem opdelen](http://s22.postimg.org/l0badj3n5/IMG_20160217_124924.jpg) 
+
+ 
    
 **#19 Testontwerp**  
 Een zeer professionele testopstelling  
@@ -428,11 +435,20 @@ Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://g
 ----------------------------------------------------------------------
 
 ### EXPO  
-
 **Vertel wat we op de expo hebben gedaan**   
 //// prototype en waarom ///  
-//// laat foto's zien ///  
-//// laat foto's test zien ///  
+
+![Poster - Het probleem](http://s9.postimg.org/abjc0yc3j/IMG_20160405_121134.jpg)
+![Poster - Het concept](http://s9.postimg.org/mspzo479b/IMG_20160405_121141.jpg)  
+![Adruino set-up](http://s9.postimg.org/s1gf890an/IMG_20160405_WA0001.jpg)  
+![EXPO - Opstelling](http://s9.postimg.org/5kev56tvj/IMG_20160405_WA0003.jpg)
+
+
+//// Test ///    
+
+![Test - voor](http://s9.postimg.org/jlquqqxfj/IMG_20160405_WA0000.jpg)  
+![Test - Na](http://s9.postimg.org/lsv3eo2pr/IMG_20160405_WA0002.jpg)  
+
 //// reflecteer over de test ///  
 
 **Reflecteer op de expo**  
