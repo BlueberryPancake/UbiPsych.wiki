@@ -414,7 +414,30 @@ In de stoel bevinden zich druksensoren die jouw houding meten. Wanneer je lang s
   
    
 ## Test  
-#------later maken  
+#####Het probleem  
+Studenten moeten op school vaak langdurig op een onprettige stoel achter hun laptop werken. Vaak gaan ze hierdoor achterover zitten waardoor de werkhouding niet meer optimaal is, en lichamelijke klachten, zoals rugklachten, kunnen ontstaan.  
+#####De variabelen  
+De constante variabelen zijn in dit geval de schoolomgeving, de stoelen, en het feit dat studenten voor een bepaalde tijd achtereenvolgend aan het werk zijn.  
+#####De hypothese  
+Wij denken dat wanneer de student beïnvloed wordt door licht zijn houding weer aanpast. Door het aanpassen van zijn houding zorgt voor een betere concentratie.  
+#####De procedure  
+We gaan testen waar studenten op reageren. Bijvoorbeeld een melding van een lampje dat gaat branden om de student bewust te maken. Of een licht dat reageert op de houding van de student, waardoor hij juist onbewust zijn houding veranderd.  
+#####Benodigd materiaal  
+Benodigde materialen zijn een adruino, een druksensor, een lampje (melding), lamp (ambient light), een (draai)knopje  
+#####Reflectie    
+Bij dit experiment verwachtte ik dat de testpersoon zou reageren op het licht en daardoor zijn houding zou aanpassen. De uitkomst van de test laat zien dat mijn verwachting juist was. Wanneer zij onderuit gezakt gingen zitten en het lampje feller werd, merkten ze het op en gingen weer rechtop zitten.   
+
+**Sterke punten bij dit experiment waren:**  
+-	We hadden niet verteld over het lampje waardoor de reactie van de testpersoon oprecht was.  
+-	We hadden de druksensor vervangen door een draaiknop omdat we geen druksensor konden regelen. De draaiknop gaf het zelfde resultaat alleen moesten wij het handmatig doorvoeren.   
+
+**Minder sterke punten:**  
+-	De test zou beter werken als iemand ook werkelijk aan het werk zou zijn achter zijn laptop. Nu testten we vooral of de persoon het lampje zou opmerken.    
+  
+Deze test leek al iets meer op het concept dat we hebben bedacht. Ik vind dat we goed hebben ingespeeld op het ontbreken van de druksensor. We hebben een ander middel gebruikt om wel het zelfde effect te krijgen. De lamp moest namelijk geleidelijk toenemen van sterkte of afnemen. Dit konden we manipuleren door aan de knop te draaien.  
+   
+**Foto grafiek**
+Aan de hand van onze resultaten hebben we onderstaande grafiek opgesteld. Je kunt in de grafiek zien dat onze hypothese waar blijkt te zijn.  
   
 ## Analyse  
 #####1. Waarom is het van belang om kennis te hebben over ToM?  
