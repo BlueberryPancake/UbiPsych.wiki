@@ -170,7 +170,6 @@ Een andere beperking is dat de Q Edison niet uitbreidbaar is voor andere doelein
 ###### Testen  
 
 **#16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop**    
-
 Deze opdracht ging over het inrichten van een testruimte en het inzichtelijk maken van de basiselementen voor ons experiment. Deze zijn te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
 
 Gekozen workshop: 3d printen  
@@ -204,9 +203,21 @@ In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hi
 
 //////////Reflecteer individueel op de volgende vragen:    
 * Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
+Wanneer je weet over welke cognitieve functies je doelgroep beschikt, kan je hier op inspelen. Een simpel voorbeeld is voor bijvoorbeeld dieren; honden kan je over het algemeen beter conditioneren of trucjes leren dan katten. Hetzelfde geldt eigenlijk ook voor mensen als je kijkt naar de verschillende ontwikkelingen per leeftijd. Een kind is zich in de vroege jaren nog heel erg aan het ontwikkelen, en kan nog niet alles. Zowel motorisch als cognitief. Van volwassen mensen weten we dat ze het vermogen hebben om te leren en om uit ervaring te handelen. Maar ook dat ze je iets kunnen vertellen wat niet waar is, misschien omdat ze zich ergens voor schamen. Als ontwerper, maar ook in vele andere vakgebieden, is het van belang om met dit soort kennis rekening te houden.  
+
 * Is er een analogie met User Interface Design?  
+De mens zal altijd handelen vanuit het geen dat hij al weet. Sommige dingen zijn compleet nieuw voor hem, sommigen heeft hij al eens gezien of heeft hij zelfs al ervaring mee. Een voorbeeld is een touchscreen. Iemand die hier bijna mee op is gegroeid vind het de normaalste zaak van de wereld. Hij zal er vanuit gaan dat een nieuwe app zo werkt als dat hij uit eerdere ervaringen, verwacht. Maar voor iemand die hier nog geen kennis van heeft, zal het waarschijnlijk even zoeken zijn.  
+
 * Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
+1. Het vermogen om te leren  
+2. Het vermogen om te handelen uit ervaring   
+3. Het vermogen om te argumenteren en keuzes te overwegen    
+4. Het vermogen om Logisch te redeneren  
+5. Het vermogen om te liegen   
+
 * Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+
+
 * Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).  
 * Geldt een dergelijk probleem ook voor onze cognitieve functies?  
 * Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
