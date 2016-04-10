@@ -417,7 +417,7 @@ Wij denken dat wanneer de student beïnvloed wordt door licht zijn houding weer 
 #####De procedure  
 We gaan testen waar studenten op reageren. Bijvoorbeeld een melding van een lampje dat gaat branden om de student bewust te maken. Of een licht dat reageert op de houding van de student, waardoor hij juist onbewust zijn houding veranderd.  
 #####Benodigd materiaal  
-Benodigde materialen zijn een adruino, een druksensor, een lampje (melding), lamp (ambient light), een (draai)knopje  
+Benodigde materialen zijn een arduino, een druksensor, een lampje (melding), lamp (Energy Light), een (draai)knopje  
 #####Reflectie    
 Bij dit experiment verwachtte ik dat de testpersoon zou reageren op het licht en daardoor zijn houding zou aanpassen. De uitkomst van de test laat zien dat mijn verwachting juist was. Wanneer zij onderuit gezakt gingen zitten en het lampje feller werd, merkten ze het op en gingen weer rechtop zitten.   
 
