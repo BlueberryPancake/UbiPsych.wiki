@@ -2,10 +2,9 @@
   
 ## Test  
   
-Met het vak UbiPsych ben ik met mijn groepje het proces begonnen bij het onderdeel testen. In het begin leek dat wat raar omdat je testen meestal op het einde doet van een iteratie. Tijdens deze les hebben we de Q Edison uitgereikt gekregen en zijn we gaan experimenteren met wat dit apparaat allemaal kan. Hiervoor hebben we een gecontroleerd experiment uitgevoerd. Toen we er eenmaal achter kwamen dat het apparaat sensoren heeft die objecten kan registreren zijn we een baan gaan maken die de Q Edison moet afleggen. Tijdens deze test zijn we er achter gekomen dat de sensoren licht meten. Hierdoor kon hij het doorzichtige plastic bakje niet goed zien en reed er vol tegenaan totdat hij de barrière had verbroken.  
+Met het vak UbiPsych ben ik met mijn groepje het proces begonnen bij het onderdeel testen. In het begin leek dat wat raar omdat je testen meestal op het einde doet van een iteratie. Tijdens deze les hebben we de Q Edison uitgereikt gekregen en zijn we gaan experimenteren met wat dit apparaat allemaal kan. Hiervoor hebben we een gecontroleerd experiment uitgevoerd. Toen we er eenmaal achter kwamen dat het apparaat sensoren heeft die objecten kan registreren, zijn we een baan gaan maken die de Q Edison moet afleggen. Tijdens deze test zijn we er achter gekomen dat de sensoren licht meten. Hierdoor kon hij het doorzichtige plastic bakje niet goed zien en reed er vol tegenaan totdat hij de barrière had verbroken.  
 [Via deze link is ons experiment te zien door middel van een filmpje.](https://www.youtube.com/watch?v=FWNyynIRu98)  
   
-#10 backbone, appendix c modulewijzer klopt niet??
   
 ## Analyse  
   
@@ -83,24 +82,19 @@ Vragen die ik aan de doelgroep zou stellen:
   
   
 Vervolgens heb ik een aantal flows bedacht voor de testcase
-####Fly on the wall  
-  
+####Fly on the wall    
 Locatie bedenken > best gepaste locatie kiezen > inventariseren wanneer er veel mensen zijn > twee testmomenten uitzoeken (hoorcollege/werkcollege) > tactische plek uitzoeken om te observeren > op gekozen testmoment observeren > registreren wat ik observeer > conclusie trekken.  
 
-####Probe  
-  
+####Probe    
 Vragen definieren > opdrachten verzinnen > bedenken hoeveel respondenten nodig zijn > materialen bepalen > boekje maken > probe uitzetten > probe resultaten ontvangen > vergelijken > conclusie trekken.  
   
-####Ideale situatie  
-  
+####Ideale situatie    
 Aantal respondenten vaststellen > respondenten vragen mee te werken > materialen bepalen > respondenten ideale situatie laten schetsen m.b.t. stilzitten – fit voelen > nabespreken met respondent > conclusie opschrijven > vergelijken > conclusie geheel trekken.  
   
-####Omgeving schetsen  
-  
+####Omgeving schetsen   
 Vraagstelling bepalen > respondenten zoeken > materialen verzamelen > respondenten omgeving laten tekenen stil zitten > omgeving laten tekenen waarin ze zich fit voelen > bespreken > analyseren > vergelijken > conclusie trekken.  
   
-####Laddering interview  
-  
+####Laddering interview    
 Vragen bedenken > vragen rangschikken op prioriteit > respondenten zoeken > opname apparatuur regelen > respondent inlichten > interview afnemen > beginnen met prioriteitsvragen > doorvragen > op antwoorden inspelen > interview analyseren > conclusie schrijven per interview > vergelijken > conclusie trekken.  
   
 Tijdens deze fase heb ik pas het gevoel gehad dat we naar een doel toe werken. De eerste dag waarbij ik de fasen testen en analyse doorliep snapte ik nog niet goed wat we met het vak gingen doen. Bij ontwerpen kreeg ik een beter idee waar we de komende weken mee aan de slag gaan.  
@@ -121,7 +115,7 @@ Uiteraard moet je ook weten wat je beperkingen zijn als je de Q Edison gebruikt.
 4. De Q Edison kan geen afstand meten. Hij zal dus oneindig doorgaan tot je de drone uit zet.
 5. De Q Edison kan niet op andere apparaten aangesloten worden die onderdeel worden van een circuit. Denk hierbij aan bijvoorbeeld een lamp die aan moet gaan.
   
-Het is waardevol om te beseffen dat een Q Edison dan wel gemakkelijk te programmeren is maar het legt veel beperkingen op als je een drone meerdere acties wilt laten uitvoeren. Daarvoor is de Q Edison niet geschikt en kun je beter voor een Arduino kiezen. Hiermee heb je meer kansen en kun je meer complexe systemen bouwen. 
+Het is waardevol om te beseffen dat een Q Edison dan wel gemakkelijk te programmeren is maar het legt veel beperkingen op als je een drone meerdere acties wilt laten uitvoeren. Daarvoor is de Q Edison niet geschikt en kun je beter voor een Arduino kiezen. Hiermee heb je meer kansen en kun je meer complexe systemen bouwen.  
   
   
 ## Reflectie 1e iteratie  
@@ -131,7 +125,7 @@ Deze week heb ik veel informatie over me heen gekregen. Ik weet nog niet goed wa
     
 ## Test  
   
-Deze les kregen we de mogelijkheid om jezelf in te schrijven voor een workshop. Ik heb er voor gekozen om mij aan te melden voor de workshop 3D printen. Ik zie veel mogelijkheden in deze techniek en ik wil graag leren hoe ik dit kan gebruiken. In mijn eerste leerjaar van de opleiding heb ik het keuzevak Fablab gedaan. Daar heb ik al wel gebruik gemaakt van 3D printen. Echter werd hier niet veel van verwacht en was er weinig tijd om te leren hoe het ontwerpprogramma hiervoor werkt. Dit hoop ik in de workshop beter onder de knie te krijgen zodat ik ook echt mooie voorwerpen kan gaan maken.  
+Deze les kregen we de mogelijkheid om jezelf in te schrijven voor een workshop. Ik heb er voor gekozen om mij aan te melden voor de workshop 3D printen. Ik zie veel mogelijkheden in deze techniek en ik wil graag leren hoe ik dit kan gebruiken. In mijn eerste leerjaar van de opleiding heb ik het keuzevak Fablab gedaan. Daar heb ik al wel gebruik gemaakt van 3D printen. Echter werd hier niet veel van verwacht en was er weinig tijd om te leren hoe het ontwerpprogramma hiervoor werkt. Dit hoop ik in de workshop beter onder de knie te krijgen zodat ik ook echt mooie voorwerpen kan gaan maken. Daarnaast lijkt het me super leuk om ook wat te printen.    
   
 Bij een gedragsexperiment zijn een aantal basis elementen waarmee je rekening moet houden. Dit is de betrouwbaarheid, validiteit en het moet vrij zijn van vooroordelen. Als de uitkomst van de test betrouwbaar is heb je te maken met kwalitatieve data. Bij validiteit gaat het niet zozeer om één goede test. Er wordt veel kwantitatieve data verzameld zodat je kunt vergelijken welke uitkomsten valide zijn. Boven alles moet de test vrij zijn van vooroordelen. Wanneer je de test op vooroordelen baseert heb je de kans dat de uitkomsten niet betrouwbaar zijn. Je hebt immers niet alle aspecten onderzocht.  
   
@@ -212,7 +206,7 @@ Deze test is bedoeld om er achter te komen wat er omgaat in het hoofd van de tes
   
 ## Prototype  
 In deze fase ben ik gaan experimenteren met Arduino. Onderstaande code stuurt de Arduino aan om een led te laten knipperen.  
-
+![Test-Arduino-KnipperLED](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/arduinotest.jpg)
 // Pin 13 verbind je met het LED lampje.  
 int led = 13;  
   
@@ -317,8 +311,8 @@ Benodigde materialen zijn een tafel, laptop, stoel en testpersonen
 Ik verwachtte dat wanneer de persoon eerst onderuit gezakt had gezeten dat het veel verschil uitmaakte als je weer rechtop ging zitten.   
 
 De uitkomst van de test bleek mijn voorspelling niet te ondersteunen. Wanneer je al te lang verkeerd zit kun je op geen manier meer lekker zitten en ook nog een goede houding aannemen.   
+![Test-1](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/test1.jpg)
 
-**foto**  
 Dit experiment heeft mijn hypothese het tegendeel bewezen. De mening van de testpersoon was duidelijk omdat die niet lang hoefde na te denken over het antwoord. Er waren zelfs testpersonen die toen ze van houding veranderde al meteen aangaven dat ze niet lekker zaten. Een resultaat wat wel klopte bij onze voorspelling was dat de personen die een slechte houding aannamen zich minder goed konden concentreren dat de personen die een rechte houding hadden.    
 **Sterke punten van de gebruikte methoden waren:**  
 -	Observeren zorgt ervoor dat je meteen resultaat ziet  
@@ -436,7 +430,7 @@ Bij dit experiment verwachtte ik dat de testpersoon zou reageren op het licht en
   
 Deze test leek al iets meer op het concept dat we hebben bedacht. Ik vind dat we goed hebben ingespeeld op het ontbreken van de druksensor. We hebben een ander middel gebruikt om wel het zelfde effect te krijgen. De lamp moest namelijk geleidelijk toenemen van sterkte of afnemen. Dit konden we manipuleren door aan de knop te draaien.  
    
-**Foto grafiek**
+![Grafiek-Test-2](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/grafiek-test2.jpg)
 Aan de hand van onze resultaten hebben we onderstaande grafiek opgesteld. Je kunt in de grafiek zien dat onze hypothese waar blijkt te zijn.  
   
 ## Analyse  
@@ -455,6 +449,7 @@ Zoals ik al eerder heb benoemd in vraag 1 van het bovenstaande blok is het belan
 Denk eens aan Whatsapp, al zo lang als dat er via de digitale weg wordt gecommuniceerd proberen mensen hun emotie over te brengen in tekst. Dit gaat vaak erg moeilijk en opmerkingen kunnen verkeerd opgevat worden omdat je niet de gezichtsuitdrukking van die persoon ziet en de stem hoort. Hier zijn chat programma's al zo lang als dat ze bestaan mee bezig. Een oplossing die hiervoor bedacht is is het gebruik van emoticons. WhatsApp heeft hier goed op ingespeeld door een groot scala aan emoticons beschikbaar te maken. Je kunt zelfs spraakberichten sturen. 
   
 Wanneer jij empatisch gericht bezig bent als ontwerper kun je echt een eigen signatuur ontwikkelen. Wanneer je je werk goed doet zal het product enthousiast ontvangen worden door de doelgroep.  
+
 #####2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?  
 Een baby leert binnen een jaar welke gezichtsuitdrukkingen bij het geluid van een stem hoort. Dit leert de baby door zijn/haar ouders en anderen te observeren en na te doen. Wanneer ouders het gedrag benoemen ("Dat vind ze grappig") leert de baby sneller zijn/haar ToM te ontwikkelen. Dit kun je testen door emoties en gezichtsuitdrukkingen door elkaar te gooien. Ze zullen dan niet begrijpen wat voor reactie van hun kant verwacht wordt.
 #####3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?  
@@ -515,11 +510,19 @@ Ik heb weer wat opgestoken van de workshop maar het heeft niet aan mijn verwacht
   
 #Expo  
 Bij de expo hebben we ons prototype laten zien en ons concept uitgelegd aan de hand van posters en ons verhaal. De mensen die we hebben gesproken vonden het vrijwel allemaal een goed idee. Uiteraard bleef de vraag of zo'n Energy Light van Philips werkelijk effect heeft maar het onderzoek wat we daar voor hebben gedaan vonden ze wel overtuigend.   
+![Probleem-oplossing](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/probleem-oplossing.jpg)  
+Probleem - Oplossing  
+![Arduino-opstelling](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/38040f12-5f6d-434a-b4ff-ccefc4a3aaf6.jpg)  
+Arduino opstelling  
+![Expo](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/e1662124-366b-4924-9c0d-d6d7b7737447.jpg)  
+Expo  
+![Test-situatie](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/expotest.jpg)  
+Test situatie  
   
 ## Reflectie Expo  
 De manier waarop we het gebrek aan kennis en middelen hebben opgelost was een goede zet. Toch vond ik het lastig als designer om tevreden te zijn. Dit komt omdat een Arduino er vooral heel technisch uitziet. Praten over je concept gaat een stuk makkelijker als je al een soortgelijke vorm kunt laten zien. We hebben ter verduidelijking wel posters gemaakt om het toch enigszins visueel te maken.
   
-Naderhand ben ik gaan nadenken hoe we op de expo toch iets anders te werk hadden kunnen gaan om ons product tentoon te stellen. De afbeelding hieronder laat zien hoe ik dat voor ogen heb.   
+Naderhand ben ik gaan nadenken hoe we op de expo toch iets anders te werk hadden kunnen gaan om ons product tentoon te stellen. Zo zouden we de omgeving/situatie beter kunnen schetsen door een werkplek in te richten. Ons prototype hadden we op een andere manier kunnen presenteren. Wellicht is het lampje verborgen in een kubus van mat plexiglas. Zo heb je meer het gevoel dat dat de Energy Light moet voorstellen.     
   
 ## Reflectie UbiPsych 
 In het begin was ik nog heel erg zoekende naar wat nou precies de bedoeling was. Er zijn veel opmerkingen geweest over het vak. Het enige wat ik hier nog over kan zeggen is dat de samenhang tussen de vakken zo nu en dan onduidelijk was. Bij het onderdeel analyseren had ik vaak het gevoel dat ik enkel vragen aan het beantwoorden was en niet zozeer bezig was met het product dat we zouden ontwerpen. Het uitvoeren van een gecontroleerd experiment sloot dan weer wel aan bij het project.  
