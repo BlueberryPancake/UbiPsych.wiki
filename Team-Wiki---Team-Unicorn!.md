@@ -4,6 +4,7 @@
 ### Testen  
 We hebben de Q-Edison ontvangen en hebben al spelenderwijs ontdekt hoe het werkt.  
 [Experiment Q-Edison](https://drive.google.com/file/d/0B93btzVX2V77NURJV0RWRFNlV28/view?usp=sharing)  
+  
 Observatie  
 De Q Edison kan zelf rijden en van richting veranderen.  
   
@@ -354,7 +355,7 @@ Bias
 en Realiability  
 ![Reliability](http://s27.postimg.org/m7r5sliz7/IMG_20160216_111514.jpg).  
   
-We hebben visualisaties gemaakt van de gedragexperiment begrippen om inzichtelijk te maken waar we op moeten letten. Dit zijn:    
+We hebben visualisaties gemaakt van de gedrag experiment begrippen om inzichtelijk te maken waar we op moeten letten. Dit zijn:    
 Reproduceerbaarheid  
 ![reproduceerbaarheid](http://s22.postimg.org/eotq1jpkh/IMG_20160216_WA0008.jpg)    
 Nominale schaal vs Ordinale schaal   
@@ -365,12 +366,18 @@ En interval vs Ratio
   
 ### Analyseren  
 We hebben het verschil tussen perceptie en cognitie inzichtelijk gemaakt met [deze afbeelding](https://drive.google.com/file/d/0B5e1IbSIYwivbFFScWF5WDRTNFU/view?usp=sharing). Gewaarwording/perceptie is hoe iets ervaren wordt door iemand. Cognitie is wat iemand aangeleerd heeft.  
-[Mentaal model en Cognitief model](https://drive.google.com/file/d/0B93btzVX2V77NmVrdkVGMXA0dUk/view?usp=sharing)  
-[Affordance](https://drive.google.com/file/d/0B5e1IbSIYwivaW5EaUF4LXlCU2M/view?usp=sharing)  
-[Human centered, human factors, neuro-ethologie](https://drive.google.com/file/d/0B5e1IbSIYwivaFNoTHB2YmFTS0E/view?usp=sharing)  
+Mentaal model en Cognitief model  
+![Mentaal model-Cognitief model](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/DSC_0677.jpg)  
+Affordance  
+![Affordance](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/IMG-20160216-WA0007.jpg)  
+Human centered, human factors, neuro-ethologie  
+![Human centered-human factors- neuro-ethologie](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/IMG-20160216-WA0004-1.jpg)
   
-We hebben [hier](https://drive.google.com/file/d/0B93btzVX2V77VUdlcmVEOWtib0E/view?usp=sharing) geëxperimenteerd met wat wel en niet werkt met betrekking op het Stroop Effect.  
-[De test om de dominantie van de linker hersenhelft aan te tonen](https://drive.google.com/file/d/0B93btzVX2V77emFFN0FnNks4RWM/view?usp=sharing).
+We hebben geëxperimenteerd met wat wel en niet werkt met betrekking op het Stroop Effect.  
+![experiment-stroopeffect](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/DSC_0678.jpg)
+  
+De test om de dominantie van de linker hersenhelft aan te tonen.  
+![Linker hersenhelft test](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/test.jpg)
   
 ### Ontwerpen  
 Een probleem wat wij constateren is dat studenten die lang stil achter hun laptop moeten zitten, last van lichamelijke klachten krijgen. Onze beginsituaties is dus: *Lichamelijke klachten door lang stil zitten*  
