@@ -122,6 +122,8 @@ Vragen voor de doelgroep
 17.  Wat vind je hier wel of niet fijn aan?  
 
 **#4 Algoritme voor testcase**  
+_Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen._  
+  
 **1. Observeren**   
 Een klas uitkiezen waar je mag testen.  
 Ga in de klas zitten en observeer de les.  
@@ -308,10 +310,15 @@ void loop() {
   delay(1000);              // wacht weer 1 seconde
 }
 
-individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom  
-//////////////////////////////////////////  
+_Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino?._  
+De Q Edison en de Arduino zijn beiden drones; een soort robots die d.m.v. sensoren een en ander meten en daar "iets" mee doen, afhankelijk van hoe ze geprogrameerd zijn. Een groot verschil is dan de Arduino uit te breiden is met allerlei typen sensoren; je kan er bijna alles wel mee. De Q Edison daar in tegen is beperkt tot de typen sensoren die zijn ingebouwd.  
 
-      
+_Beschrijf wanneer jij voor een Arduino zou kiezen en waarom_  
+Ik denk dat je al snel voor een Arduino kiest, omdat er simpelweg veel meer mogelijk is. Op deze manier kan je voor een project een passende sensor bij je Arduino zoeken, en kijken of het werkt. Ook kan je op de Arduino meerdere sensoren, knopjes, lampjes, andere Arduino's aansluiten en dit alles met elkaar samen laten werken.
+
+Voor de Q Edison zie ik echter niet erg veel kansen als het gaat om prototypen. Het is absoluut leuk speelgoed, maar je moet creatief zijn om er een goede test mee te kunnen uit voeren.  
+
+
 **#13 Arduino; can you feel me?**  
 _Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunnen voor je concept._  
 
@@ -370,7 +377,7 @@ _Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunn
 Bij dit experiment hebben we nog een keer gekeken naar de houding van studenten. Bij een onderuit gezakte houding is te zien dat de rug helemaal krom loopt, en de student niet optimaal en lekker kan werken. De student die een actievere houding aan neemt, en recht zit, lijkt geconcentreerder te kunnen werken en dit langer vol te houden.  
 
 **#22 Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
-//////////////////////////////////
+We hebben het voor deze opdracht hier bij gelaten. We hebben geen data geregistreerd die letterlijke resultaten toont. Direct kan ik hier dus over zeggen dat de resultaten weinig betrouwbaar zijn. Het geen we uit deze "test" halen is enkel een waarneming zonder literair bewijs.  
 
 ----------------------------------------------------------------------
 
@@ -427,7 +434,7 @@ The Internet of Things zal zich zodanig uitbreiden, dat het niet alleen anticipe
 ###### Prototypen  
 
 **#27 Sensor, open u!**  
-/////////////////// Uitproberen van een sensor ///////////////////
+/////////////////// Uitproberen van een sensor, zie emulator ///////////////////
   
 **#28 Na input komt...**  
 ///////////////// Hoe kan een bestaand product nuttig worden ingezet en hoe wordt deze bestuurd /////////////// 
@@ -442,7 +449,7 @@ The Internet of Things zal zich zodanig uitbreiden, dat het niet alleen anticipe
 Week 5 van Ubipsych. Nog steeds geen druksensor. Deze hadden we kunnen kopen, maar dan nog zou er voor ons product een hoop meer bij komen kijken. We hebben bijvoorbeeld nodig; een lamp met een dimmer, een druksensor (die veel gewicht aan kan), maar voornamelijk zal het om de kennis gaan om deze twee samen te laten werken.  
 Om die reden hebben we gekeken naar alternatieven. Kunnen we wel iets maken, in het superklein, waarmee we in iedergeval ons concept duidelijk kunnen uitleggen? Om die reden hebben we eerst gekeken hoe we met een dimknopje, een lampje feller of zachter kunnen laten branden. Het idee is dat de dimknop in dit geval de druksensor vervangt. Hoe meer druk; hoe meer licht. Hoe verder je de dimknop aandraait (ja dit moet dan met de hand, maar goed, het is een prototype), hoe feller het licht.  
     
-**#22 2de iteratie Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
+**#32 2de iteratie Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
 //////////////////// Reflecteer op test /////////////
 
 ----------------------------------------------------------------------
