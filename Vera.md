@@ -201,26 +201,31 @@ Validity gaat over of mijn experiment wel valide is. Wanneer ik van twee verschi
 **#14 PERCEPTIE versus COGNITIE**   
 In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hiervan zijn schetsen en beschrijvingen te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
 
-//////////Reflecteer individueel op de volgende vragen:    
+Reflecteer individueel op de volgende vragen:    
 * Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
 Wanneer je weet over welke cognitieve functies je doelgroep beschikt, kan je hier op inspelen. Een simpel voorbeeld is voor bijvoorbeeld dieren; honden kan je over het algemeen beter conditioneren of trucjes leren dan katten. Hetzelfde geldt eigenlijk ook voor mensen als je kijkt naar de verschillende ontwikkelingen per leeftijd. Een kind is zich in de vroege jaren nog heel erg aan het ontwikkelen, en kan nog niet alles. Zowel motorisch als cognitief. Van volwassen mensen weten we dat ze het vermogen hebben om te leren en om uit ervaring te handelen. Maar ook dat ze je iets kunnen vertellen wat niet waar is, misschien omdat ze zich ergens voor schamen. Als ontwerper, maar ook in vele andere vakgebieden, is het van belang om met dit soort kennis rekening te houden.  
 
 * Is er een analogie met User Interface Design?  
 De mens zal altijd handelen vanuit het geen dat hij al weet. Sommige dingen zijn compleet nieuw voor hem, sommigen heeft hij al eens gezien of heeft hij zelfs al ervaring mee. Een voorbeeld is een touchscreen. Iemand die hier bijna mee op is gegroeid vind het de normaalste zaak van de wereld. Hij zal er vanuit gaan dat een nieuwe app zo werkt als dat hij uit eerdere ervaringen, verwacht. Maar voor iemand die hier nog geen kennis van heeft, zal het waarschijnlijk even zoeken zijn.  
 
-* Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design.  
-1. Het vermogen om te leren  
-2. Het vermogen om te handelen uit ervaring   
-3. Het vermogen om te argumenteren en keuzes te overwegen    
-4. Het vermogen om Logisch te redeneren  
-5. Het vermogen om te liegen   
+* Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v. Hoe verhoudt cognitie zicht tot zoiets als Product Design. 
+ Het vermogen om te leren  
+ Het vermogen om te handelen uit ervaring   
+ Het vermogen om te argumenteren en keuzes te overwegen    
+ Het vermogen om Logisch te redeneren  
+ Het vermogen om te liegen   
 
 * Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?  
+Het Mentale model is wat mensen zich in hun hoofd voor zich zien van een bepaalde dienst of product. Wanneer een product compleet nieuw voor je is, beeld je je hier iets van in; hoe het zal werken of hoe het eruit ziet, wat het kan .. Het mentale model kan dus voor iedereen verschillen. Maar ook wanneer je al wel bekend bent met een product heb je hier een beeld bij; dit het mentale model.  
+Het Conceptuele model is het product zoals het werkelijk is. Het mentale model van iemand kan dus heel goed veranderen nadat hij een product voor het eerst gebruikt heeft. Bijvoorbeeld omdat hij er van te voren andere verwachtingen van had.  
+Als CMD'er wil je dat het mentale model en het conceptuele model zoveel mogelijk overeenkomen. Je wilt dat je product of dienst werkt naar verwachtingen van de gebruiker. Is dat niet zo, dan kan dat nog wel eens botsen. Het product wordt bijvoorbeeld niet begrepen, of het wordt te moeilijk.  
 
-
-* Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).  
-* Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+* Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?  
+Ja, het feit dat de mens het vermogen heeft om te kunnen leren betekent niet dat iedereen alles kan leren. De een is beter is rekenen, de ander in koken.  
+  
 * Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
+Bij games wordt gebruik gemaakt van het feit dat mensen in staat zijn om zich te verplaatsen in een personage.
+Bij iedere nieuwe technologie wordt gebruik gemaakt van de wetenschap dat mensen handelen uit wat ze al weten. Elementen die al bekend zijn, blijven aanwezig zodat gebruikers hier makkelijk hun weg in vinden, ook al is de applicatie, het apparaat of de techniek nieuw. Een voorbeeld is dat er bij de Google Cardboard gebruik wordt gemaakt van een knopje aan de zijkant waarmee je simpele interacties kunt doen. Het idee van Virtual Reality, waarbij je met een bril daadwerklijk in de hele ruimte om je heen kan kijken, is voor heel veel mensen nog nieuw. Maar het gebruik van deze soort van "enter" knop om interacties mee te doen is natuurlijk al bekend. Daarnaast is de uitvoering van de VR in de vorm van een bril, waarschijnlijk de meest logische oplossing voor het publiek. Het is bijna letterlijk een bril. De logica dat je met verschillende brillen andere dingen ziet, bestaat al.  
    
 **#15 STROOP EFFECT & LATERALISATIE van het BREIN**    
 Test jezelf: [Which side of your brain is more dominant?](http://braintest.sommer-sommer.com/en/) 
@@ -229,9 +234,17 @@ Test jezelf: [Which side of your brain is more dominant?](http://braintest.somme
 ![Equally!](http://s9.postimg.org/6kw9rz0e7/equally.png)  
 
 
-//////////// Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.  
+* Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.  
+Het bedenken van een nieuw experiment was zeker het moeilijkste. Het experiment dat in de les werd toegelicht, waarbij de woorden van kleuren voorbij kwamen, en deze niet deze kleur gevuld waren, was het duidelijkst. Tegelijkertijd ook zeer bekend experiment, omdat het zo goed werkt en duidelijk uitlegd dat je eerder betekenis geeft aan het woord dat je leest, dan de kleur in welke het woord geschreven is.  
 
-Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers? ////////////////
+Als groep bedachten wij een ander bekend experiment waarbij de bovenkant van de letters is afgesneden; deze tekst kan je zonder moeite oplezen, omdat de bovenkant van alle letters bijna hetzelfde is.   
+
+Een adenr epixrnmet waar dit me aan deed dkenen is wneaenr er in een skjtue tkest aeleln de ertsee en de ltasate lttres van ideer worod op de gedoe pelk satan, maar de rset is ghesusled. Ook dit kan je mkkalejik lzeen.  
+_Een ander experiment waar dit me aan deed denken is wanneer er in een stukje tekst alleen de eerste en de laatste letters van ieder woord op de goede plek staan, maar de rest is gehusseld. Ook dit kan je makkelijk lezen_  
+
+* Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?  
+Lateralisatie: een ontwikkelingsfase waarbij de linker of de rechterhersenhelft van ons brein dominant wordt.  
+De twee hersenhelften zijn beiden voor andere taken verantwoordelijk. Zo is de linkerkant te typeren aan exacte taken, logica, analytisch vermogen. En de rechterhelft juist meer aan het onderbewuste, intuitieve en creatieve.  
 
 ----------------------------------------------------------------------
 
@@ -246,13 +259,34 @@ Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
 
  
    
-**#19 Testontwerp**  
-Een zeer professionele testopstelling  
-* beschrijf de variabelen  
-* beschrijf manieren waarop het fout kan gaan  
-* beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt    
-* bedenk zelf een (binnen je team) unieke manier om je testontwerp nog te verfijnen/professionaliseren.  
+**#19 Testontwerp**   
+Beschrijf een professioneel testontwerp  
+De student gaat aan het werk terwijl een drone zijn productiviteit bijhoudt en seintjes / opdrachten tussendoor geeft.  
 
+Beschrijf de variabelen  
+* Constante variabelen: De student, de hoeveelheid werk, de omgeving waarin de student werkt; namelijk aan een bureau met stoel.  
+* Independent variables: Het werkritme van de student.    
+* Dependent variables: De mate van klachten van de student tijdens en na het werken.  
+
+beschrijf manieren waarop het fout kan gaan  
+* De drone kan door ruis de de productiviteit niet goed bijhouden. Bijvoorbeeld; de student kan Whats app gebruiken om met zijn vrienden te praten, maar ook om met studiegenoten te overleggen over de oprdacht.  
+* De student wordt meerdere malen gestoort waardoor de productiviteit laag lijkt, maar hij eigenlijk aan het werk wilt.  
+* De student negeert de drone en gaat gewoon verder met werken.  
+* De seintjes worden niet opgevangen.  
+* De opdrachten zijn niet passend of leiden juist af.   
+
+Beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt  
+* _**Bewegingssensor:**_ de mate van concentratie of productiviteit wordt geinterpreteerd naar aanleiding van de hoeveelheid beweging die gemeten wordt. Misschien gaat de student wel vaak verzitten, is hij onrustig, staat hij vaak op om andere dingen te doen.  
+
+* _**Druksensor:**_ meet waar de meeste druk wordt uitgeoefend in de stoel. Op basis van deze informatie wordt de houding van de student geinterpreteerd.  
+
+* **_Lichtsensor:_** de hoeveelheid licht in de kamer wordt continue bijgehouden. Lampen in de ruimte anticiperen hier op door ervoor te zorgen dat de hoeveelheid licht steeds ideaal is om in te werken.  
+
+* **_Warmtesensor:_** Zie lichtsensor. Een temperatuur is ook van belang bij het prettig kunnen werken. Wanneer het te warm is is men geneigd om onder uit te zakken. Wanneer het te koud is, is de student onbewust te gespannen. Daarnaast is temperatuur van belang bij de concentratie.  
+
+* **_Timer:_** maakt gebruik van de zogenaamde pomodorotechniek; 25 minuten werken / 5 minuten pauze. Repeat.  
+
+* **_Lichaamswarmte sensor:_** je lichaamswarmte reflecteerd je emoties. Misschien is iemand wel echt even te gestressd of te emotioneel om zich effectief met werken bezig te houden. Dan kan het beter zijn even iets anders te doen, in plaats van lange uren maken en weinig gedaan krijgen.  
 
 ----------------------------------------------------------------------
 
