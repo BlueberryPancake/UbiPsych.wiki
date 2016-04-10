@@ -317,9 +317,9 @@ Benodigde materialen zijn een tafel, laptop, stoel en testpersonen
 Ik verwachtte dat wanneer de persoon eerst onderuit gezakt had gezeten dat het veel verschil uitmaakte als je weer rechtop ging zitten.   
 
 De uitkomst van de test bleek mijn voorspelling niet te ondersteunen. Wanneer je al te lang verkeerd zit kun je op geen manier meer lekker zitten en ook nog een goede houding aannemen.   
-  
+
 **foto**  
-Dit experiment heeft mijn hypothese het tegendeel bewezen. De mening van de testpersoon was duidelijk omdat die niet lang hoefde na te denken over het antwoord. Er waren zelfs testpersonen die toen ze van houding veranderde al meteen aangaven dat ze niet lekker zaten.    
+Dit experiment heeft mijn hypothese het tegendeel bewezen. De mening van de testpersoon was duidelijk omdat die niet lang hoefde na te denken over het antwoord. Er waren zelfs testpersonen die toen ze van houding veranderde al meteen aangaven dat ze niet lekker zaten. Een resultaat wat wel klopte bij onze voorspelling was dat de personen die een slechte houding aannamen zich minder goed konden concentreren dat de personen die een rechte houding hadden.    
 **Sterke punten van de gebruikte methoden waren:**  
 -	Observeren zorgt ervoor dat je meteen resultaat ziet  
 -	Je vraagt naar iemand zijn mening  
