@@ -1,5 +1,3 @@
-
-
 ### Week 1  
 
 ###### Testen  
@@ -18,9 +16,7 @@ _Proberen of de Q Edison zelfstandig een bocht door kan._
 
 -Resultaat:      
 _Bij doorzichtige voorwerpen gaat het moeilijk._  
-
-  
-  
+ 
 **#10 Gecontroleerd experiment uitvoeren**  
 Wat ik moet weten als ik een gecontroleerd experiment uitvoer:  
   
@@ -154,7 +150,6 @@ De probe behandeld de situatie voor / tijdens / na  het werken.
 In het onderdeel 'tijdens' staan soms opdrachtjes om de student op te laten staan of iets uit te laten voeren.  
 Vragen volgen naar aanleiding van de opdrachtjes.  
 
-
 ----------------------------------------------------------------------
 
 ###### Prototypen  
@@ -191,9 +186,14 @@ Enige invullingen voor de workshop zouden wat mij betreft kunnen zijn; in ieder 
 **#17 RELIABILITY & VALIDITY That's the QUESTION**    
 Voor deze opdracht hebben we een aantal begrippen, zoals benoemd, visueel in kaart gebracht. Zie hiervoor de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!).  
 
-Basiselementen van een gedragsexperiment  
-///////////// Doe dit aan de hand van een eigen gekozen concreet voorbeeld (vergelijkbaar met hoe dit is gedaan in de bestudeerde video’s). Geef tenslotte aan hoe je een gedragsexperiment kunt valideren (betrouwbare
-kwalitatieve data & Kwantitatieve data).  
+Basiselementen van een gedragsexperiment 
+* Validity  
+* Bias  
+* Reliability  
+
+Stel, ik wil van een doelgroep de hartslag meten. Dan moet ik bij alle mensen bij wie ik de test uitvoer hetzelfde apparaat kunnen gebruiken, en van dezelfde informatie uitgaan. Wanneer er binnen mijn doelgroep bijvoorbeeld 2 mensen een verschillende afkomst hebben, zou dat niet uit hoeven maken. Dit heet Bias.  
+Reliability gaat over over of ik op het apparaat kan vertrouwen. Wanneer ik de meting drie keer achter elkaar doe, dan zou daar steeds vrijwel dezelfde meting uit moeten komen. Wanneer het apparaat de ene keer een hartslag van 80 geeft, en direct daarna 180, dan is het niet heel betrouwbaar.  
+Validity gaat over of mijn experiment wel valide is. Wanneer ik van twee verschillende mensen de hartslag wil meten, moet dat wel in de zelfde condities zijn. Wanneer de een een rustige dag heeft, en ik de ander net een half uur heb laten fietsen, is mijn experiment dus niet valide.  
 
 ----------------------------------------------------------------------
 
