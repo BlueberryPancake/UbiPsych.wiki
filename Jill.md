@@ -512,12 +512,19 @@ Ik heb weer wat opgestoken van de workshop maar het heeft niet aan mijn verwacht
 Bij de expo hebben we ons prototype laten zien en ons concept uitgelegd aan de hand van posters en ons verhaal. De mensen die we hebben gesproken vonden het vrijwel allemaal een goed idee. Uiteraard bleef de vraag of zo'n Energy Light van Philips werkelijk effect heeft maar het onderzoek wat we daar voor hebben gedaan vonden ze wel overtuigend.   
 ![Probleem-oplossing](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/probleem-oplossing.jpg)  
 Probleem - Oplossing  
+  
+  
 ![Arduino-opstelling](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/38040f12-5f6d-434a-b4ff-ccefc4a3aaf6.jpg)  
 Arduino opstelling  
+  
+  
 ![Expo](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/e1662124-366b-4924-9c0d-d6d7b7737447.jpg)  
 Expo  
+  
+  
 ![Test-situatie](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/expotest.jpg)  
 Test situatie  
+  
   
 ## Reflectie Expo  
 De manier waarop we het gebrek aan kennis en middelen hebben opgelost was een goede zet. Toch vond ik het lastig als designer om tevreden te zijn. Dit komt omdat een Arduino er vooral heel technisch uitziet. Praten over je concept gaat een stuk makkelijker als je al een soortgelijke vorm kunt laten zien. We hebben ter verduidelijking wel posters gemaakt om het toch enigszins visueel te maken.
