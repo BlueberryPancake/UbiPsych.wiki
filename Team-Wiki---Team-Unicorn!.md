@@ -51,7 +51,14 @@ Bias
 en Realiability  
 ![Reliability](http://s27.postimg.org/m7r5sliz7/IMG_20160216_111514.jpg).  
   
-We hebben visualisaties gemaakt van de gedragexperiment begrippen om inzichtelijk te maken waar we op moeten letten. Dit zijn: [reproduceerbaarheid](https://drive.google.com/file/d/0B93btzVX2V77SzFIb0hBYkdEbHM/view?usp=sharing), [nominale schaal vs. ordinale schaal](https://drive.google.com/file/d/0B93btzVX2V77eVNXS0xVSzhsdU0/view?usp=sharing), [interval vs. ratio](https://drive.google.com/file/d/0B93btzVX2V77a2ticzVkOXhpV00/view?usp=sharing).
+We hebben visualisaties gemaakt van de gedragexperiment begrippen om inzichtelijk te maken waar we op moeten letten. Dit zijn:    
+Reproduceerbaarheid  
+![reproduceerbaarheid](http://s22.postimg.org/eotq1jpkh/IMG_20160216_WA0008.jpg)    
+Nominale schaal vs Ordinale schaal   
+![nominale schaal vs. ordinale schaal]  
+(http://s22.postimg.org/5ibfe9kc1/IMG_20160216_WA0006.jpg)  
+En interval vs Ratio  
+![interval vs. ratio](http://s22.postimg.org/4u2kvblm9/IMG_20160216_WA0009.jpg)  
   
 ### Analyseren  
 We hebben het verschil tussen perceptie en cognitie inzichtelijk gemaakt met [deze afbeelding](https://drive.google.com/file/d/0B5e1IbSIYwivbFFScWF5WDRTNFU/view?usp=sharing). Gewaarwording/perceptie is hoe iets ervaren wordt door iemand. Cognitie is wat iemand aangeleerd heeft.  
@@ -67,11 +74,11 @@ Een probleem wat wij constateren is dat studenten die lang stil achter hun lapto
 Het doel dat wij willen bereiken is: *Productief kunnen werken zonder lichamelijke klachten als gevolg*  
   
 Ladder of enchantment:  
-[Augmentation](https://drive.google.com/file/d/0B93btzVX2V77dV9IbkNLTGpLVzA/view?usp=sharing)  
-[Personalization](https://drive.google.com/file/d/0B93btzVX2V77b0lSVEh0bXBZcWs/view?usp=sharing)  
-[Socialization](https://drive.google.com/file/d/0B93btzVX2V77UFNOLVVHRU1yV2s/view?usp=sharing)  
-[Gamification](https://drive.google.com/file/d/0B93btzVX2V77eG1nYjdKZ19XWEE/view?usp=sharing)    
-[Story-fication](https://drive.google.com/file/d/0B93btzVX2V77ZzNSRktvSXNGYnM/view?usp=sharing)  
+![Augmentation](http://s28.postimg.org/6kw9ruxxp/DSC_0664.jpg)    
+![Personalization](http://s28.postimg.org/nqebwgswd/DSC_0665.jpg)    
+![Socialization](http://s28.postimg.org/uwaocnrd9/DSC_0666.jpg)    
+![Gamification](http://s28.postimg.org/3x6thi4wd/DSC_0667.jpg)      
+![Story-fication](http://s28.postimg.org/ajovwxx71/DSC_0668.jpg)    
 
   
 ### Prototypen  
