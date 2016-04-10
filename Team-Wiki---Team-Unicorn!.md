@@ -541,9 +541,12 @@ Zo, nu is het tijd voor:
   
 ![Probleem-oplossing](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/probleem-oplossing.jpg)  
 Probleem - Oplossing  
+  
 ![Arduino-opstelling](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/38040f12-5f6d-434a-b4ff-ccefc4a3aaf6.jpg)  
 Arduino opstelling  
+  
 ![Expo](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/e1662124-366b-4924-9c0d-d6d7b7737447.jpg)  
 Expo  
+  
 ![Test-situatie](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/expotest.jpg)  
 Test situatie    
