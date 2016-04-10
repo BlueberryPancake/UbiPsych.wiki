@@ -1,12 +1,20 @@
-# Team Wiki - Team Unicorn!  
-  
-  
+ 
 ## Iteratie 1  
 
 ### Testen  
 We hebben de Q-Edison ontvangen en hebben al spelenderwijs ontdekt hoe het werkt.  
 [Experiment Q-Edison](https://drive.google.com/file/d/0B93btzVX2V77NURJV0RWRFNlV28/view?usp=sharing)  
-// notities toevoegen (nu niet bij)  
+Observatie  
+De Q Edison kan zelf rijden en van richting veranderen.  
+  
+Hypothese testen:  
+Aan beide zijkanten aan de voorkant van de Q Edison zitten sensoren. Bij 'blokade' van de sensor veranderd de Q Edison van richting.  
+  
+Experiment  
+Proberen of de Q Edison zelfstandig een bocht door kan.  
+  
+Resultaat:  
+Bij doorzichtige voorwerpen gaat het moeilijk.  
   
 [Experiment Q-Edison waaruit wij kunnen concluderen dat de Edison op basis van licht, objecten ziet.](https://drive.google.com/file/d/0B93btzVX2V77STlhOGxKSGg5VGM/view?usp=sharing)  
 
@@ -24,16 +32,311 @@ Een sensor reageert op een bepaald type input terwijl een mens alles tegelijkert
   
   
 ### Ontwerpen  
+#### Planning van deze fase  
+10 uur - 10:20   
+Ieder voor zich 20 problematische overgangen bedenken  
+  
+10:20 - 10:45  
+Samen convergeren  
+  
+10:45 - 11:00  
+Samen registreren  
+  
 Bij deze opdracht gaan we ons richten op de studenten van CMI van Hogeschool Rotterdam omdat deze bij onze probleemstelling past zoals hier onder omschreven.
  
-Bij 
-[Ontwerpuitdagingen, vragen, testontwerp](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Ontwerpen---ontwerpuitdagingen,-vragen,-testontwerp-%233) hebben we gekeken naar de problematiek onder studenten en de onderwerpen die we kunnen aanpakken.  
+Bij ontwerpuitdagingen, vragen en testontwerp hebben we gekeken naar de problematiek onder studenten en de onderwerpen die we kunnen aanpakken.  
   
-Vervolgens hebben we ieder [fill in blanks](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Ontwerpen---algorithme-voor-testcase-%234) een aantal flows bedacht om tests uit te kunnen voeren.
+  
+#### Punten Vera:
+
+1.  lekker in bed - moeten op staan voor school  
+2.  thuis komen - eten op tafel  
+3.  chaos - orde  
+4.  onduidelijkheid - weten wat er gedaan moet worden  
+5.  trek op school - lekker broodje  
+6.  slechte wifi - ongestoord doorwerken  
+7.  opstartproblemen - motivatie om te werken  
+8.  moe op school - kunnen werken  
+9.  reizen naar huis - lekker warm thuis  
+10. koud op RDM - warm  
+11. brainstormideeen - veel ideeen  
+12. ziek thuis - gezond  
+13. wat moet ik eten - nieuw recept proberen  
+14. githubaccount maken - weten hoe het werkt  
+15. zin in koffie - lekker warm kopje koffie  
+16. vies van de regen - schoon gedouched  
+17. niet kunnen tekenen - goed kunnen uitbeelden  
+18. verlegen - een goede presentatie geven  
+19. nieuw groepje - goed kunnen samenwerken  
+20. CMD'er - professional zijn  
+
+
+#### Punten Jill:
+
+1.	Verward – helder
+2.	Afleiding – geconcentreerd
+3.	Stram – soepel
+4.	Chaos – overzicht
+5.	Geen internet – vloeiende verbinding
+6.	Programma loopt vast – Programma loopt vloeiend
+7.	Lange reistijd – geen reistijd
+8.	Vermoeid/uitgeput – energiek
+9.	Vooruit willen maar niet weten wat je kan doen – goed overzicht en voorbereid lekker aan de slag
+10.	Hoofdpijn door hele dag naar scherm staren – doorwerken zonder hier last van te hebben
+11.	Vast lopen tijdens het ontwerpen – ontwerp snel af voor verbetering
+12.	Snackbehoefte als afleiding – gezond leven
+13.	Lang stilzitten – actief werken
+14.	Vroeg uit bed – uitslapen
+15.	Geen tijd – alle tijd
+16.	Slechte stoelen – luxe bureaustoelen voor je rug
+17.	Lawaai – rust
+18.	Inspiratieloos – bruisende waterval van ideeën
+19.	Zware tas – alles bij je hebben zonder te sjouwen
+20.	Duf binnen zitten – natuurlijke omgeving met prettige temperatuur
+
+#### Punten Jesse:
+
+1.	te laat - op tijd
+2.	laptop leeg - laptop vol
+3.	geen brood in huis - ontbijten
+4.	psychische klachten - mentaal gezond
+5.	ongezond - gezond
+6.	geen vrije tijd - vrije tijd
+7.	onvoldoende - voldoende
+8.	vermoeid - energiek
+9.	in bed liggen - slapen
+10.	jaar 1 - afstuderen
+11.	slaaptekort - uitgerust
+12.	rugklachten - goede rug
+13.	stapel boeken - boeken gelezen
+14.	bank hangen - sporten
+15.	ideeloos - geïnspireert
+16.	uitstellen - op tijd inleveren
+17.	geen studieplek - studieplek
+18.	natschool - goed werkende workspace
+19.	hint - goed intranet
+20.	verveling - druk bezig  
+
+  
+### De ontwerpuitdaging die wij hebben gekozen is: Lang stilzitten - Fit voelen.  
+
+
+###Vragen voor de doelgroep  
+  
+#### Vragen Jill:
+
+1.	Hoe voel je je wanneer je lang stilzit achter je laptop?
+2.	Wat doe je om je fit te voelen?
+3.	Wat doe je tijdens het lange stilzitten?
+4.	Wat is het eerste dat je voelt als je denkt aan lang stilzitten?
+5.	Wat betekend fit zijn voor jou?
+6.	Wanneer voel jij je fit?
+7.	Wanneer vind je het niet erg om lang stil te zitten? Waarom?
+8.	Wat is daar anders aan dan wanneer je voor school lang stil zit?
+9.	Wat is er beter aan fit zijn dan lang stilzitten?
+10.	Wat doe je als je lang heb stilgezeten?
+11.	Waar heb je behoefte aan tijdens een lange zit?
+12.	Wat heb je nodig om het aangenamer te maken?
+13.	Waarom zit je soms lang stil?
+14.	Waar zit je het meest lang stil?
+15.	Hoe zou je je willen voelen bij het vooruitzicht van een lange zit?
+16.	Wat voor voordelen heeft lang stilzitten?
+17.	Wat voor nadelen heeft fit zijn?
+18.	Hoe erg vind je het om stil te zitten?
+19.	Waar zou je bereid toe zijn om te doen om fit te zijn? 
+20.	Als je dit al doet, helpt het? Waarom?  
+
+#### Vragen Vera:  
+
+1.   Hoelang zit je gemiddeld per dag stil?  
+2.   Waar komt dat door?  
+3.   Om hoeveel dagen per week gaat het?  
+4.   Welke gevolgen heeft dit voor je werkflow?  
+5.   Wat zou je anders willen?  
+6.   Op wat voor stoelen zit je gedurende de dag?  
+7.   Hoevaak neem je pauzes tussen door?  
+8.   Hoelang neem je pauze?  
+9.   Wat doe je tijdens je pauzes?  
+10.  Hoevaak sta je even op tussen het werk door?  
+11.  Ga je ook wel eens een rondje lopen?  
+12.  Hoe ervaar je het om lang achter elkaar te zitten?  
+13.  Waar heb je last van?  
+14.  Heb je ook last van lichamelijke klachten?  
+15.  Doe je aan activiteiten naast school/werk?  
+16.  Welke zijn dit?  
+17.  Wat vind je hier wel of niet fijn aan?  
+
+#### Vragen Jesse:  
+
+1.	Hoe lang zit jij gemiddeld per dag?  
+2.	Waar zit je op?  
+3.	Hoe vaak sta je op als je zit?  
+4.	Rek jij je veel uit?  
+5.	Vind jij dat je fijn kan zitten op school?  
+6.	Vind jij dat je fijn kan zitten thuis?  
+7.	Hoe zit jij als je op een stoel zit?  
+8.	Vind jij het vervelend om lang stil te zitten?  
+9.	Zou jij hier verandering in willen brengen?  
+10.	Zo ja hoe dan?  
+11.	Hoe voel jij je fit?  
+12.	Wat ga je doen als je vindt dat je te lang hebt gezeten?  
+13.	Wat doe jij er al aan om jezelf fit te voelen?  
+14.	Wat versta jij onder je fit voelen?  
+15.	Voel jij je graag fit?  
+16.	Waar wordt je blij van?  
+17.	Kun je dit toepassen op je zitgedrag?  
+18.	Beweeg jij veel als je zit?  
+19.	Ga jij vaak verzitten?  
+20.	Hoe ziet jouw ideale zitplek eruit?  
+
+## Geselecteerde vragen:  
+
+    Hoe voel je je wanneer je lang stilzit achter je laptop?  
+    Wat doe je om je fit te voelen?  
+    Wat doe je tijdens het lange stilzitten?  
+    Wat betekent fit zijn voor jou?  
+    Wanneer voel jij je fit?  
+    Wanneer vind je het niet erg om lang stil te zitten? Waarom?  
+    Wat is daar anders aan dan wanneer je voor school lang stil zit?  
+    Wat doe je als je lang heb stilgezeten?  
+    Wat heb je nodig om het aangenamer te maken?  
+    Waarom zit je soms lang stil?  
+    Wat voor nadelen heeft fit zijn?  
+    Hoe erg vind je het om stil te zitten?  
+    Wat zou je bereid zij te doen om fit te zijn?  
+    Als je dit al doet, helpt het? Waarom?  
+
+    Hoelang zit je gemiddeld per dag stil?  
+    Om hoeveel dagen per week gaat het?  
+    Welke gevolgen heeft dit voor je werkflow?  
+    Op wat voor stoelen zit je gedurende de dag?  
+    Hoevaak neem je pauzes tussen door?  
+    Hoelang neem je pauze?  
+    Wat doe je tijdens je pauzes?  
+    Heb je ook last van lichamelijke klachten?  
+
+    Hoe zit jij als je op een stoel zit?  
+    Wat ga je doen als je vindt dat je te lang hebt gezeten?  
+    Wat doe jij er al aan om jezelf fit te voelen?  
+    Wat versta jij onder je fit voelen?  
+    Hoe ziet jouw ideale zitplek eruit?  
+  
+  
+Vervolgens hebben we ieder voor de opdracht fill in blanks een aantal flows bedacht om tests uit te kunnen voeren.  
+   
+###Flows Jill
+####Fly on the wall :+1: 
+Locatie bedenken > best gepaste locatie kiezen > inventariseren wanneer er veel mensen zijn > twee testmomenten uitzoeken (hoorcollege/werkcollege) > tactische plek uitzoeken om te observeren > op gekozen testmoment observeren > registreren wat ik observeer > conclusie trekken.  
+
+####Probe
+Vragen definieren > opdrachten verzinnen > bedenken hoeveel respondenten nodig zijn > materialen bepalen > boekje maken > probe uitzetten > probe resultaten ontvangen > vergelijken > conclusie trekken.  
+
+####Ideale situatie
+Aantal respondenten vaststellen > respondenten vragen mee te werken > materialen bepalen > respondenten ideale situatie laten schetsen m.b.t. stilzitten – fit voelen > nabespreken met respondent > conclusie opschrijven > vergelijken > conclusie geheel trekken.  
+
+####Omgeving schetsen
+Vraagstelling bepalen > respondenten zoeken > materialen verzamelen > respondenten omgeving laten tekenen stil zitten > omgeving laten tekenen waarin ze zich fit voelen > bespreken > analyseren > vergelijken > conclusie trekken.  
+
+####Laddering interview
+Vragen bedenken > vragen rangschikken op prioriteit > respondenten zoeken > opname apparatuur regelen > respondent inlichten > interview afnemen > beginnen met prioriteitsvragen > doorvragen > op antwoorden inspelen > interview analyseren > conclusie schrijven per interview > vergelijken > conclusie trekken.  
+
+###Flows Jesse  
+####Ladering interview  
+Stel je vragen op -> vraag iemand of je hem/haar mag interviewen -> houd het interview -> bedank de correspondent -> begin opnieuw (doe dit een paar keer en maak dan een analyse)  
+
+####Probe  
+
+Bedenk welke vragen je in je probe wil stellen -> geef ze een opdracht om twee uur lang stil te zitten op een stoel -> laat ze vervolgens de vragen beantwoorden -> probe terug laten geven/ophalen.
+
+####Probe  
+
+Bedenk welke vragen je in je probe wil stellen -> geef ze een ideale wereld opdracht -> laat ze vervolgens de vragen beantwoorden -> probe terug laten geven/ophalen.  
+
+####Steekproef  
+
+Spreek willekeurig een student aan -> stel de belangrijkste vragen -> vraag door -> bedank correspondent -> spreek een andere willekeurige student aan (herhaal dit een paar keer en maak dan een analyse)  
+
+### Flows Vera
+
+#### 1. Observeren  
+Een klas uitkiezen waar je mag testen.
+Ga in de klas zitten en observeer de les.
+Kijk wat opvalt (raken mensen afgeleid, verzitten ze vaak? willen ze pauze?)
+Naderhand vragen stellen
+
+
+#### 2. Twee testgroepen 
+Verdeel de testgroep in 2en.  
+Groep 1 krijgt les in een oncomfortabele omgeving. Ook krijgen ze maar 1 keer pauze.  
+Groep 2 krijgt fijne stoelen, en moeten eens in de zoveeltijd even staan, lopen, een oefening doen.  
+Observeer wat opvalt.  
+Interview de groepen naderhand.  
+
+#### 3. Laddering interview
+Vind enkele studenten om te interviewen.   
+Vraag of je het interview mag opnemen.   
+Stel van te voren vragen op. 
+Wanneer een student antwoord geeft, vraag zoveel mogelijk door op wat hij zegt, om op achterliggende gedachten te komen.  
+Schrijf het hele interview uit.  
+Analyseer.  
+
+
+#### 4.  Probe
+Zoek een groep studenten om een probe bij uit te zetten.  
+De probe wordt een boekje waar verschillende opdrachten en vragen in staan, omdat het dan makkelijk mee in de tas kan. 
+De probe behandeld de situatie voor / tijdens / na  het werken.   
+In het onderdeel 'tijdens' staan soms opdrachtjes om de student op te laten staan of iets uit te laten voeren. 
+Vragen volgen naar aanleiding van de opdrachtjes.  
+
   
   
 ### Prototypen  
-Bij Prototypen hebben we gekeken naar [wat de Q-Edison nou eigenlijk allemaal kan](https://github.com/BlueberryPancake/UbiPsych/wiki/Week-1---Prototype---Verken-testen-met-Q-Edison-%235).
+Bij Prototypen hebben we gekeken naar wat de Q-Edison nou eigenlijk allemaal kan.  
+
+####Inputs  
+- "Ziet" obstakels
+
+####Outputs
+- Beweegt
+- Verandert van richting 
+- Wielen kunnen afzonderlijk van elkaar rijden
+- Geeft geluid 
+- Kan verschillende tonen geluid geven
+- Geeft licht 
+- Kan lijnen volgen
+- Reageert op geluid
+- Reageert op infrarood (afstandsbediening)
+- Regeert op licht
+- Kan aftellen
+
+####Programmeren
+Met het programma Edison EdWare. Je programmeert de Edison door middel van geluid dat wordt omgezet naar infrarood  
+  
+####Bouwstenen voor flows met parameters
+
+  
+####Event wait
+Seconds pass
+Event happens  
+
+####Loop start - end
+Loop forever
+Test passes
+Event happens  
+
+####If - Else
+Test passes
+Event happens  
+
+####Start event  
+Event happens  
+  
+###Voorbeeld cases 
+1. De Edison een programma van piepjes laten horen. 1 Piepje, springen. 2 Piepjes, draai een rondje etc. terwijl je er achter aan loopt.  
+2. Na een bepaalde tijd komt de Edison voorbij gereden die je er aan herinnert om pauze te nemen.  
+3. Geluid laten maken en weg laten rijden. Heel irritant dus moet je wel opstaan om het uit te zetten.  
+4. Edison zorgt voor het deactiveren van iets waardoor je verplicht pauze moet nemen. (bijvoorbeeld Wi-fi)  
+5. Vier Edisons onder je laptop plaatsen die na een uur gaan rijden. Verplicht even weg van je scherm.
   
   
 ## Iteratie 2  
