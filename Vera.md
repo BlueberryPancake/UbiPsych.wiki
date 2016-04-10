@@ -233,8 +233,7 @@ Test jezelf: [Which side of your brain is more dominant?](http://braintest.somme
 
 ![Equally!](http://s9.postimg.org/6kw9rz0e7/equally.png)  
 
-
-* Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment.  
+_Beschrijf in je eigen woorden in je persoonlijk labjournaal wat je hebt geleerd van het zelf bedachte en uitgevoerde stroop-taak experiment._  
 Het bedenken van een nieuw experiment was zeker het moeilijkste. Het experiment dat in de les werd toegelicht, waarbij de woorden van kleuren voorbij kwamen, en deze niet deze kleur gevuld waren, was het duidelijkst. Tegelijkertijd ook zeer bekend experiment, omdat het zo goed werkt en duidelijk uitlegd dat je eerder betekenis geeft aan het woord dat je leest, dan de kleur in welke het woord geschreven is.  
 
 Als groep bedachten wij een ander bekend experiment waarbij de bovenkant van de letters is afgesneden; deze tekst kan je zonder moeite oplezen, omdat de bovenkant van alle letters bijna hetzelfde is.   
@@ -242,7 +241,7 @@ Als groep bedachten wij een ander bekend experiment waarbij de bovenkant van de 
 Een adenr epixrnmet waar dit me aan deed dkenen is wneaenr er in een skjtue tkest aeleln de ertsee en de ltasate lttres van ideer worod op de gedoe pelk satan, maar de rset is ghesusled. Ook dit kan je mkkalejik lzeen.  
 _Een ander experiment waar dit me aan deed denken is wanneer er in een stukje tekst alleen de eerste en de laatste letters van ieder woord op de goede plek staan, maar de rest is gehusseld. Ook dit kan je makkelijk lezen_  
 
-* Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?  
+_Refelecteer in je persoonlijk labjournaal op het fenomeen lateralisatie van het brein. Wat is volgens jouw de betekenis ervan voor ontwerpers?_  
 Lateralisatie: een ontwikkelingsfase waarbij de linker of de rechterhersenhelft van ons brein dominant wordt.  
 De twee hersenhelften zijn beiden voor andere taken verantwoordelijk. Zo is de linkerkant te typeren aan exacte taken, logica, analytisch vermogen. En de rechterhelft juist meer aan het onderbewuste, intuitieve en creatieve.  
 
@@ -264,19 +263,19 @@ Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
 _Beschrijf een professioneel testontwerp_  
 De student gaat aan het werk terwijl een drone zijn productiviteit bijhoudt en seintjes / opdrachten tussendoor geeft.  
 
-Beschrijf de variabelen  
+Beschrijf de variabelen
 * Constante variabelen: De student, de hoeveelheid werk, de omgeving waarin de student werkt; namelijk aan een bureau met stoel.  
 * Independent variables: Het werkritme van de student.    
 * Dependent variables: De mate van klachten van de student tijdens en na het werken.  
 
-beschrijf manieren waarop het fout kan gaan  
+beschrijf manieren waarop het fout kan gaan
 * De drone kan door ruis de de productiviteit niet goed bijhouden. Bijvoorbeeld; de student kan Whats app gebruiken om met zijn vrienden te praten, maar ook om met studiegenoten te overleggen over de oprdacht.  
 * De student wordt meerdere malen gestoort waardoor de productiviteit laag lijkt, maar hij eigenlijk aan het werk wilt.  
 * De student negeert de drone en gaat gewoon verder met werken.  
 * De seintjes worden niet opgevangen.  
 * De opdrachten zijn niet passend of leiden juist af.   
 
-Beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt  
+_Beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt_  
 * _**Bewegingssensor:**_ de mate van concentratie of productiviteit wordt geinterpreteerd naar aanleiding van de hoeveelheid beweging die gemeten wordt. Misschien gaat de student wel vaak verzitten, is hij onrustig, staat hij vaak op om andere dingen te doen.  
 
 * _**Druksensor:**_ meet waar de meeste druk wordt uitgeoefend in de stoel. Op basis van deze informatie wordt de houding van de student geinterpreteerd.  
@@ -312,7 +311,7 @@ void loop() {
 individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom  
       
 **#13 Arduino; can you feel me?**  
-Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunnen voor je concept.  
+_Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunnen voor je concept._  
 
 1 Force Sensitive Resistor - Square    
 *SEN-09376 ROHS    
@@ -376,30 +375,30 @@ Bij dit experiment hebben we nog een keer gekeken naar de houding van studenten.
 ###### Analyse  
 
 **#23 Communicatie als zuivere vorm van informatiedracht**  
-* Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  
+* _Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?_  
 Ik denk dat in ieder vak waar je te maken hebt met mensen, of het nu klanten, clienten of consumenten zijn, te maken gaat hebben met wat er voor hen belangrijk is. Wanneer je ontwerpt voor een gebruiker bijvoorbeeld, is het van belang dat je weet hoe gebruikers communiceren, met elkaar, of met apparaten.  
 
-* Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?  
+* _Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?_  
 Als we spreken over welke vorm van communiceren dan ook, spreken we altijd over een zender en een ontvanger. De zender is bijvoorbeeld iemand die een verhaal verteld (bijvoorbeeld een docent). De ontvanger is iemand die naar het verhaal luisterd, of het verhaal leest (bijvoorbeeld een student).  
 De zender zendt bij het vertellen van zijn verhaal signalen uit. Bijvoorbeeld een gesproken uitleg, of een geschreven document. Ruis is alles in de omgeving dat het signaal kan verstoren. Bijvoorbeeld, als er in het lokaal naast ons harde muziek wordt gedraaid, is de docent slechter te verstaan.   
   
-* Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?  
+* _Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_  
 Wanneer we dit terugbrengen naar waar we ons met deze module bezig houden; wanneer iemand een apparaat niet goed begrijpt, bijvoorbeeld omdat het hem niet bekend is, of omdat het niet intuitief genoeg werkt, noemen we dat ook ruis. De signalen worden wel gegeven, maar door ontbreken van kennis of het niet intuitief genoeg werken van het apparaat, komen deze niet (goed) aan bij de ontvanger.
   
-* Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA?  
+* _Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA?_  
 /////////////////////////////////
 
 **#24 De toekomst van Mens-Machine-Interactie Is brein-machine communicatie**    
-* Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?  
+* _Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?_  
 Ja, de twee modellen zijn altijd van toepassing. In het voorbeeld van het eerste filmpje, waarbij er iets gezegd wordt, maar er eigenlijk iets anders wordt bedoeld, is deze ook van toepassing. De zender zegt iets, maar bedoeld iets anders. Voor de meesten is dit vaak te begrijpen. Wanneer dit niet zo is, is er ook sprake van ruis. De ontvanger weet niet wat er bedoeld wordt, en snapt niet er wordt gezegd, of vat dit verkeerd op.
 
-* Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?  
+* _Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?_  
 Als CMD'er wil je dat er geen ruis ontstaat; je wilt dat de gebruiker jou product of dienst zodanig kan gebruiken dat hij zich er geen vragen bij stelt. Wanneer het niet helemaal duidelijk is wat er wordt bedoeld, ontstaat er ruis. De gebruiker weet bijvoorbeeld niet goed wat hij met het product moet. Wanneer andere mensen dit zelfde probleem ervaren, en dit van elkaar ook weten, verspreid dit zich. 
 
-* Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?  
+* _Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?_  
 ///////////////////////
 
-* Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?  
+* _Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?_  
 //////////////////////
 
 ----------------------------------------------------------------------
@@ -407,6 +406,8 @@ Als CMD'er wil je dat er geen ruis ontstaat; je wilt dat de gebruiker jou produc
 ###### Ontwerpen  
 
 **#25 Vul het vacuum**  
+_Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept._  
+
 Smart Workspaces
 The Internet of Things is eigenlijk overal te bedenken. Sommige technologieen om onze omgeving prettiger te maken zonder dat we daar zelf veel moeite voor hoeven, bestaan al. Zoals de slimme thermostaat. En google die bijhoudt dat ik elke dag naar mijn werk ga, laat mij op een dag weten hoe laat ik van huis moet vertrekken en welke bus ik moet nemen. In de toekomst zullen er nog veel meer apparaten of wel bij ons thuis, of wel op de werkplek, met elkaar samen werken. De lampen gaan uit wanneer je je huis verlaat. De printer bestelt zelf alvast nieuwe inkt als deze bijna op is. Smart Workspaces zullen werkplekken zijn waar verschillende apparaten op zo'n manier samen werken, dat het de planning in het bedrijf makkelijker maakt, de productiviteit van werknemers verhoogt,en ze tijd bespaard.
 
@@ -414,6 +415,7 @@ Ons concept heeft natuurlijk heel veel te maken een werkplek: door het lang zitt
 
 
 **#26 Voorbij het vacuum**  
+_Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? Welk nieuws moet je in de gaten gaan houden?_  
 Als The Internet Of Things meer en meer in ons dagelijks leven voorkomt, dan zal alles in onze omgeving continue met ons mee leven en met elkaar samenwerken. De hele dag houden al je apparaten alles over je bij en vertellen ons wanneer we iets moeten eten, even moeten lopen, aan het werk moeten, of juist even pauze moeten nemen en onstpannen. Ons product zal daar ook mee verbonden moeten worden. Iemand kan onderuitgezakt aan het werk gaan, maar misschien heeft diegene wel echt een rotdag gehad. Anticipeer!  
 
 The Internet of Things zal zich zodanig uitbreiden, dat het niet alleen anticipeerd op jou dagelijkse leven, maar staat ook in verbinding met al je vrienden en kenissen. Is iedereen aan het feesten of aan het relaxen en bij jij nog met moeite aan het werk? Dit product kan je helpen om hier beter in te worden.  
@@ -446,17 +448,17 @@ Om die reden hebben we gekeken naar alternatieven. Kunnen we wel iets maken, in 
 ###### Analyse  
 
 **#29 Theory of Mind & Sociale Intelligentie**  
-* Waarom is het van belang om kennis te hebben over ToM?  
-* Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?  
-* Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?  
-* Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?  
+* _Waarom is het van belang om kennis te hebben over ToM?_  
+* _Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_  
+* _Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_  
+* _Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_  
 ////////////////////////////////////////////////////////////////////////
   
 **#30 Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)**     
-* Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?  
-* Welke methoden ken je waarmee je op ToM kunt testen bij babies?  
-* Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?  
-* Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?  
+* _Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?_  
+* _Welke methoden ken je waarmee je op ToM kunt testen bij babies?_  
+* _Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_  
+* _Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_  
 ////////////////////////////////////////////////////////////////////////
 
 ----------------------------------------------------------------------
@@ -464,10 +466,10 @@ Om die reden hebben we gekeken naar alternatieven. Kunnen we wel iets maken, in 
 ###### Ontwerpen  
 
 **#33 stip aan de horizon 1**  
-Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+_Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)_  
 
 **#34 stip aan de horizon 2: pivot voorbereiden**    
-Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+_Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)_  
 
 //////// nog iets toe te voegen? ///////////////////////////
 
