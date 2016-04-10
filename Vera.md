@@ -31,7 +31,7 @@ constant variables: dit zijn variabelen die ik wel kan veranderen, maar waarvan 
 ###### Analyse  
 
 **#7 De toepasselijkheid van de menselijke maat op drones**  
-Deze opdracht hebben we gezamenlijk gedaan. Er zijn daarom geen inzichten per student 
+_Deze opdracht hebben we gezamenlijk gedaan. Er zijn daarom geen inzichten per student_  
    
 Toepasselijkheid van menselijke maat op drones  
 1. Niet van toepassing op drones  
@@ -64,10 +64,10 @@ Wel van toepassing op drones:
 10. Afstand bestuurbaar  
 
 **#8 Video in paradox: toepasselijkheid van de menselijke maat op drones**  
-Het verschil tussen perceptie en gewaarwoording    
+_Het verschil tussen perceptie en gewaarwoording_   
 Gewaarwoording is het opvangen van informatie middels onze zintuigen. Perceptie gaat over hoe we waarnemen. Het verschil hier in zit hem dat perceptie of waarneming gaat over hoe we de opgevangen informatie _interpreteren._
 
-Het verschil in omgang met sensorische informatie  
+_Het verschil in omgang met sensorische informatie_  
 De menselijke maat is van toepassing op drones omdat
 * Net als de mens kan een drone objecten 'registreren' en er op reageren.  
 * Mensen zien iets met hun ogen, en lopen er om heen.  
@@ -170,7 +170,7 @@ Een andere beperking is dat de Q Edison niet uitbreidbaar is voor andere doelein
 ###### Testen  
 
 **#16 YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop**    
-Deze opdracht ging over het inrichten van een testruimte en het inzichtelijk maken van de basiselementen voor ons experiment. Deze zijn te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+_Deze opdracht ging over het inrichten van een testruimte en het inzichtelijk maken van de basiselementen voor ons experiment. Deze zijn te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)_  
 
 Gekozen workshop: 3d printen  
 De reden dat ik voor deze workshop heb gekozen is omdat ik dit nog nooit gedaan heb, en ik ben wel nieuwsgierig naar hoe het precies werkt. Ik weet er het een en ander van, maar heb hier zelf nog nooit iets mee gedaan. Ik verwacht in ieder geval dat er wordt uitgelegd hoe we een ontwerp (idee, papieren schets) om kunnen zetten tot een schema dat het apparaat kan lezen en hoe dit allemaal in zijn werk gaat. Ik denk niet dat er ruimte is voor iedereen om iets te maken, maar misschien wel per groep zodat we er in ieder geval mee bezig zijn geweest naast.  
@@ -183,7 +183,7 @@ Enige invullingen voor de workshop zouden wat mij betreft kunnen zijn; in ieder 
 
    
 **#17 RELIABILITY & VALIDITY That's the QUESTION**    
-Voor deze opdracht hebben we een aantal begrippen, zoals benoemd, visueel in kaart gebracht. Zie hiervoor de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!).  
+_Voor deze opdracht hebben we een aantal begrippen, zoals benoemd, visueel in kaart gebracht. Zie hiervoor de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)._    
 
 Basiselementen van een gedragsexperiment 
 * Validity  
@@ -199,9 +199,9 @@ Validity gaat over of mijn experiment wel valide is. Wanneer ik van twee verschi
 ###### Analyse  
 
 **#14 PERCEPTIE versus COGNITIE**   
-In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hiervan zijn schetsen en beschrijvingen te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)  
+_In deze opdracht hebben we gezamenlijk overlegd over verschillende begrippen. Hiervan zijn schetsen en beschrijvingen te vinden op de [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)_   
 
-Reflecteer individueel op de volgende vragen:    
+_Reflecteer individueel op de volgende vragen:_    
 * Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?  
 Wanneer je weet over welke cognitieve functies je doelgroep beschikt, kan je hier op inspelen. Een simpel voorbeeld is voor bijvoorbeeld dieren; honden kan je over het algemeen beter conditioneren of trucjes leren dan katten. Hetzelfde geldt eigenlijk ook voor mensen als je kijkt naar de verschillende ontwikkelingen per leeftijd. Een kind is zich in de vroege jaren nog heel erg aan het ontwikkelen, en kan nog niet alles. Zowel motorisch als cognitief. Van volwassen mensen weten we dat ze het vermogen hebben om te leren en om uit ervaring te handelen. Maar ook dat ze je iets kunnen vertellen wat niet waar is, misschien omdat ze zich ergens voor schamen. Als ontwerper, maar ook in vele andere vakgebieden, is het van belang om met dit soort kennis rekening te houden.  
 
@@ -250,7 +250,8 @@ De twee hersenhelften zijn beiden voor andere taken verantwoordelijk. Zo is de l
 
 ###### Ontwerpen  
 
-**#18 Probleem opdelen** 
+**#18 Probleem opdelen**
+_Een diagram om van A naar B te komen_ 
 Heldere begin en eindsituatie = ontwerpopdracht.  
 Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
 
@@ -260,7 +261,7 @@ Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
  
    
 **#19 Testontwerp**   
-Beschrijf een professioneel testontwerp  
+_Beschrijf een professioneel testontwerp_  
 De student gaat aan het werk terwijl een drone zijn productiviteit bijhoudt en seintjes / opdrachten tussendoor geeft.  
 
 Beschrijf de variabelen  
