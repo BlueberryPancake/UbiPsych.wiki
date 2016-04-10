@@ -413,17 +413,11 @@ Concept 4:
 Sensor in de stoel  
 Zorgt voor een trigger die resulteert in het verbeteren van de houding  
   
-// gekozen concept en waarom  
+We kiezen er voor om met concept 4 verder te gaan omdat we daar andere apparaten bij kunnen betrekken. Door dit te doen borduur je voort op de IoT.
   
 ## Iteratie 3  
   
 ### Testen  
-![Facts and Hypothesis](https://drive.google.com/file/d/0B93btzVX2V77WHpTMkhlT3dIemc/view?usp=sharing)  
-![Grafiek]()  
-Experiment:   
-![Experiment Jesse]()  
-![Experiment Vera]()  
-Ons experiment heeft onze hypothese bevestigd.  
   
 Begin Labreport  
 Voorafgaand aan een gecontroleerd experiment is het belangrijk om specifiek alles op een rijtje te hebben.  
@@ -443,26 +437,20 @@ _We gaan testen met welke houding de student beter kan werken. We vragen de eers
 
 Benodigd materiaal   
 _Benodigde materialen zijn een tafel, laptop, stoel en testpersonen_ 
-
+  
+Experiment:    
+![Test-1](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/test1.jpg)
+Ons experiment heeft onze hypothese bevestigd. Dit weten we omdat we naderhand met de testpersonen in gesprek zijn gegaan en hebben gevraagd wat zij voelden bij hun houding tijdens het werken. 
   
 ### Analyseren  
-//tekeningen zender-ontvanger model  
+![Zender-ontvanger model](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/DSC_0660.jpg)
 //gestalt-aantekeningen  
   
 ### Ontwerpen  
-//IoT product op persoonlijke blog  
-  
-//Extrapoleer een product, is individueel  
-  
-In deze les hebben we mindmaps gemaakt van de ladder of enchantment
-//mindmaps invoegen.  
+Deze fase bevatte veel individuele onderdelen. Kijk hiervoor op de persoonlijke wiki per teamlid.
   
 ### Prototypen  
-// sensor is individueel  
-  
-// iets anders aansturen met arduino... ook individueel 
-  
-In dit onderdeel hebben we geëxperimenteerd met de Arduino kits om te kijken of we iets konden maken om ons concept te testen.  
+In dit onderdeel hebben we geëxperimenteerd met de Arduino kits om te kijken of we iets konden maken om ons concept te testen.  Op de persoonlijke wiki's van de teamleden zijn de tests te zien.
   
 
 
