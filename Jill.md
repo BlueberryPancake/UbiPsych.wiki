@@ -318,6 +318,7 @@ Ik verwachtte dat wanneer de persoon eerst onderuit gezakt had gezeten dat het v
 
 De uitkomst van de test bleek mijn voorspelling niet te ondersteunen. Wanneer je al te lang verkeerd zit kun je op geen manier meer lekker zitten en ook nog een goede houding aannemen.   
   
+**foto**  
 Dit experiment heeft mijn hypothese het tegendeel bewezen. De mening van de testpersoon was duidelijk omdat die niet lang hoefde na te denken over het antwoord. Er waren zelfs testpersonen die toen ze van houding veranderde al meteen aangaven dat ze niet lekker zaten.    
 **Sterke punten van de gebruikte methoden waren:**  
 -	Observeren zorgt ervoor dat je meteen resultaat ziet  
@@ -330,6 +331,10 @@ Als ik dit zelfde probleem nog een keer zou testen zou ik wellicht een andere me
   
 Tijdens het observeren van deze test is er een nieuwe vraag in mij opgekomen. Ik vraag me af of een trigger die voor de mens waarneembaar is zou helpen in het automatisch aanpassen van de houding. En wanneer is het beste moment om die in te zetten? Dit wil ik gaan testen door een lamp te gebruiken als trigger. Wanneer iemand onderuit gezakt gaat zitten en een lamp aangaat, wat is dan de reactie? Past de persoon werkelijk zijn houding aan?  
   
+Het belangrijkste van een test is dat je een aantal aspecten vastlegt voor je gaat testen. Deze aspecten heb ik aan het begin van deze fase genoemd.  
+Daarnaast moet je er voor zorgen van je een valide test uitvoert. Je moet dus bij elke test vanaf het begin testen zodat je aan de hand van een hoeveelheid aan data kunt beoordelen of je hypothese klopt. Daarnaast moet je iedereen gelijk behandelen tijdens het testen. Je kunt pas op je conclusie bouwen als dit sterk uit te tests zijn gekomen, niet omdat jij dat vind.     
+  
+Deze test hadden we nog beter moeten uitstippelen om echt van een betrouwbare test te kunnen spreken. Dit was voor ons de eerste keer dat we een gecontroleerd experiment uitvoerden. Omdat ons concept nog vrij abstract is op dit moment vond ik het ook moeilijk om te bedenken wat voor test we konden doen. We hebben wel ons vermoeden kunnen testen. Wanneer iemand lang op een stoel zit krijgt die last van zijn rug en neem je een slechte houding aan om toch even anders te zitten. Dit verergert over het algemeen de pijn in het lijf.  
   
 ## Analyse  
 #####1. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  
