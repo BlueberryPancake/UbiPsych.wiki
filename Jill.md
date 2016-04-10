@@ -334,7 +334,7 @@ Tijdens het observeren van deze test is er een nieuwe vraag in mij opgekomen. Ik
 Het belangrijkste van een test is dat je een aantal aspecten vastlegt voor je gaat testen. Deze aspecten heb ik aan het begin van deze fase genoemd.  
 Daarnaast moet je er voor zorgen van je een valide test uitvoert. Je moet dus bij elke test vanaf het begin testen zodat je aan de hand van een hoeveelheid aan data kunt beoordelen of je hypothese klopt. Daarnaast moet je iedereen gelijk behandelen tijdens het testen. Je kunt pas op je conclusie bouwen als dit sterk uit te tests zijn gekomen, niet omdat jij dat vind.     
   
-Deze test hadden we nog beter moeten uitstippelen om echt van een betrouwbare test te kunnen spreken. Dit was voor ons de eerste keer dat we een gecontroleerd experiment uitvoerden. Omdat ons concept nog vrij abstract is op dit moment vond ik het ook moeilijk om te bedenken wat voor test we konden doen. We hebben wel ons vermoeden kunnen testen. Wanneer iemand lang op een stoel zit krijgt die last van zijn rug en neem je een slechte houding aan om toch even anders te zitten. Dit verergert over het algemeen de pijn in het lijf.  
+De volgende test moeten we nog beter moeten uitstippelen om echt van een betrouwbare test te kunnen spreken. Dit was voor ons de eerste keer dat we een gecontroleerd experiment uitvoerden. Omdat ons concept nog vrij abstract is op dit moment vond ik het ook moeilijk om te bedenken wat voor test we konden doen. We hebben wel ons vermoeden kunnen testen. Wanneer iemand lang op een stoel zit krijgt die last van zijn rug en neem je een slechte houding aan om toch even anders te zitten. Dit verergert over het algemeen de pijn in het lijf en de concentratie verminderd.  
   
 ## Analyse  
 #####1. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  
@@ -396,8 +396,8 @@ soort sensor:   Force Sensitive Resistor 0.5
 moeilijkheidsgraad:  1  
 grenswaarden:  100g-10kg  
   
-# Later opdracht 28 uitzoeken  
-
+Bij het prototype zouden we een lamp aan kunnen sluiten op een Arduino om een beter beeld te geven wat we met ons concept bedoelen. Deze moet dan instelbaar zijn in hoe fel de lamp licht geeft.  
+  
   
 # Iteratie 4
 
@@ -406,11 +406,11 @@ grenswaarden:  100g-10kg
 Studenten moeten op school vaak langdurig op een onprettige stoel achter hun laptop werken. Vaak gaan ze hierdoor achterover zitten waardoor de werkhouding niet meer optimaal is, en lichamelijke klachten, zoals rugklachten, kunnen ontstaan.    
   
 #### Hoe licht hierbij kan helpen     
-
-  
+Na wat zoekwerk verricht te hebben kwam ik uit bij Philips. Dit bedrijf heeft een Energy Light ontwikkeld die voor extra energie zorgt gedurende dag als je veel binnen moet zitten (bijvoorbeeld op kantoor). [Deze animatie van Philips](https://www.youtube.com/watch?v=Bzd3a-ZZOOQ) legt heel goed uit hoe het zit met het aantal lux aan licht dat je op een dag nodig hebt om goed te kunnen functioneren. Om een beeld te geven. Buiten op een zonnige dag krijg je 100.000 lux binnen. Op kantoor is dit zo'n 500 lux. Dit grote verschil zorgt ervoor dat je lichaam futloos wordt en je humeur beïnvloed. Wanneer je de Energy Light gebruikt krijg je "blauw licht" binnen wat voor je hersenen een impuls is voor energie. Het verbetert je concentratie en je humeur.  
+   
 #### Onze oplossing  
 Wij willen een product maken die door middel van IoT reageert op jouw behoeftes. Wanneer iemand lang op een stoel zit en steeds gaat verzitten omdat hij last krijgt van zijn lijf eindig hij vaak in een slechte houding. Door ons onderzoek naar de rol die licht kan spelen in je gemoedstoestand hebben wij een oplossing gevonden. 
-In de stoel bevinden zich druksensoren die jouw houding meten. Wanneer je lang stil zit en gaat verzitten veranderd de druk op de sensoren. Deze sensoren geven een signaal door die de Energy Light in werking zetten. De Energy Light zorgt ervoor dat je weer een boost krijgt door de Lux die je ongemerkt binnenkrijgt. Door deze boost pas je automatisch je houding aan waardoor je beter zit. Doordat de sensoren jouw patroon leert kennen kan hij gaandeweg zich beter aanpassen aan jouw behoeftes. Wanneer het product regelmatig gebruikt wordt zul je opmerken dat je minder rugklachten vertoont en je fitter voelt. Dit kun je tevens in de data terug vinden die wordt verzameld.  
+In de stoel bevinden zich druksensoren die jouw houding meten. Wanneer je lang stil zit en gaat verzitten veranderd de druk op de sensoren. Deze sensoren geven een signaal door die de Energy Light in werking zetten. De Energy Light zorgt ervoor dat je weer een boost krijgt door de lux die je ongemerkt binnenkrijgt. Door deze boost pas je automatisch je houding aan waardoor je beter zit. Doordat de sensoren jouw patroon leert kennen kan hij gaandeweg zich beter aanpassen aan jouw behoeftes. Wanneer het product regelmatig gebruikt wordt zul je opmerken dat je minder rugklachten vertoont en je fitter voelt. Dit kun je tevens in de data terug vinden die wordt verzameld.  
   
    
 ## Test  
