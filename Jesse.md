@@ -146,10 +146,59 @@ We hebben meerdere tests gedaan voor ons stroop-taak experiment. We hebben vorme
 Als ontwerpers moeten we heel goed rekening houden met lateralisatie. Als je voor kinderen ontwerpt onder de zes jaar, dan moet je er rekening mee houden dat zij nog geen dominante hersenhelft hebben en ook nog geen dominante hand. Na de leeftijd van zes, beginnen kinderen dit te ontwikkelen. Voor ontwerpers is de rechter hersenhelft van belang. Hier vinden creativiteit, intuitie en nieuwsgierigheid plaats. Dit zijn de belangrijke eigenschappen voor ontwerpers, zowel om te hebben als om rekening mee te houden wanneer je ontwerpt.  
   
 ## Ontwerp  
-
+![Van A -> B diagram](http://img06.deviantart.net/9768/i/2016/102/5/1/ab_diagram_by_jessedraws-d9ynqde.jpg)  
+Hierboven heb ik een diagram getekend om van punt A (student heeft lichamelijke klachten door lang stil te zitten) naar punt B (student kan productiever werken zonder lichamelijke klachten) te komen.  
+Ook heb ik een kleine testopstelling bedacht, waarin ik een aantal studenten vraag of ze elke 5 minuten even op willen staan terwijl ze aan het werk zijn, zonder dat ik een wekker zet of aangeef dat er 5 minuten voorbij zijn. Als ze meer dan de helft van de keren op tijd opstaan, dan heb ik ongelijk gehad over het feit dat studenten vergeetachtig zijn.  
   
 ## Prototype    
+Tijdens deze les heb ik met Arduino geëxperimenteerd.  
+
+Op zich is de Q Edison een prima drone om te gebruiken zolang je verwacht dat hij maar één actie uitvoerd. Als je meerdere acties moet gaan uitvoeren, kun je het beste kiezen voor een Arduino. Je kunt meerdere acties uitvoeren met een Arduino en je kunt er veel meer sensoren op aansluiten.  
   
+HARTSLAG SENSOR  
+Pulsesensor.com  
+9.95  
+Hartslagmeter  
+Moeilijkheidsgraad **  
+De mogelijkheid binnen het concept is om te kijken hoe de gebruiker reageert op de verandering van zijn omgeving. Door de hartslag te meten kunnen we zien of hij kalmer wordt of juist drukker van de verandering.  
+  
+LICHT INTENSITEIT SENSOR  
+GY302-BH1750  
+Arduino  
+3,50  
+licht meter  
+Moeilijkheidsgraad **  
+De mogelijkheid binnen het concept is om te kijken wat in hoeveel licht er nodig is om de gebruiker te laten reageren.  
+  
+DRUK SENSOR  
+FSR406  
+Interlink Electronics  
+15,13  
+druk sensor  
+moeilijkheidsgraad **  
+10 gram - 10 kg  
+De mogelijkheid binnen het concept is om deze sensor in een stoel of kussen te plaatsen. Als de gebruiker dan gaat verzitten, dus het gewicht veranderd, dan gaan we het licht van de lamp aanpassen.  
+  
+TEMPERATUUR SENSOR  
+SEN-10988  
+Analog Devices  
+1.50  
+Temperatuur sensor  
+moeilijkheidsgraad *  
+2.7 V to 5.5 VDC  
+10 mV/°C scale factor  
+±2°C accuracy over temperature  
+±0.5°C linearity  
+−40°C to +125°C  
+De mogelijkheid binnen het concept is dat we de temperatuur kunnen meten, omdat dit effect kan hebben op hoe de gebruiker zich voelt en gedraagt tijdens het werken.  
+  
+BEWEGINGS SENSOR  
+HC-SR501  
+9,95  
+PIR sensor  
+moeilijkheidsgraad **  
+werkt tot ongeveer 6 meter afstand  
+De mogelijkheid binnen het concept is om deze sensor te gebruiken om te zien of de gebruiker beweegt of onderuit zakt.  
   
 # Iteratie 3  
 ## Test  
