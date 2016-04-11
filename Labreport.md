@@ -1,5 +1,8 @@
-Labreport 
- 
+### Labreport 
+Het Labreport zullen wij gebruiken als 'samenvatting' voor ons proces en ons uiteindelijke concept. Eerst leggen we het concept uit zoals die na een aantal iteraties er uit is gaan zien. Daarna volgt een korte samenvatting van de iteraties de we hebben doorlopen, met de daarbij behorende extra's die ons over ons concept lieten na denken, zodat we naar de volgende iteratie konden.  
+
+--------------------------------------------------------------------------------------------------------------------------  
+
 Theory    
 CMD studenten moeten vaak, thuis of op school, lang achter elkaar achter hun laptop werken. Hier door wordt de houding na enige tijd minder optimaal; de student gaat onderuit gezakt zitten. Door het voor een langere periode zitten in een slechte houding ontstaan lichamelijke klachten, zoals rugpijn.   
  
