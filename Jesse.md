@@ -205,17 +205,72 @@ Het probleem wat wij willen oplossen is de slechte werkhouding van studenten, di
 Voor deze opdracht hebben we het gelaten voor wat het is. We hebben geen geregistreerde data die ons resultaten kan tonen. Dat wat we uit de test hebben gehaald is puur vanuit waarneming. Wij hebben helaas geen literair bewijs.  
   
 ## Analyse  
+1. Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?  
+In vrijwel elk vakgebied kom je naar mijn idee in aanraking met menselijke communicatie. Het is belangrijk om kennis te hebben over de functies van menselijke communicatie als je een product gaat ontwerpen. Als je product namelijk niet duidelijk met de gebruiker kan communiceren, op een manier de de gebruiker prettig/gewenst vindt, dan werkt in feite je product niet goed.  
 
+2. Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?  
+Het zender-ontvanger model is te vergelijken met een telefoongesprek. De ene persoon zegt iets door de telefoon, dit is de zender. Bij de andere persoon komt dit door de speakers binnen, dit is de ontvanger. Wat kan er nou gebeuren in een telefoongesprek? Omdat de ontvanger het gezicht van de zender niet kan zien, weet de ontvanger ook niet altijd hoe hij een bericht moet opvatten. Als er zo'n misverstand ontstaat, dan noemen we dat ruis. Dit komt dus omdat je elkaar niet kunt zien, in dit geval.  
+
+3. Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?  
+Je kunt rekening houden met de hoeveelheid ruis die je creëert. Door bijvoorbeeld een app te maken met hele duidelijke communicatie, dus zo min mogelijk ruis, zal deze als prettig worden ervaren en heb je mogelijk een super app gemaakt.  
+  
+4. Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.  
+
+Een Sensory Gap is: het verschil tussen een object en de informatie die het op dat moment afgeeft.  
+Een Semantic Gap is: het verschil tussen informatie die je uit visuele data haalt en de interpretatie van de desbetreffende informatie, afhankelijk van de situatie.
+Bij deze twee begrippen gaat het om context. Om deze te koppelen aan de communicatieve aspecten van multimedia moet je rekening houden wat je wilt communiceren en hoe je dit wil communiceren.  
+  
+  
+
+1. Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?  
+Wanneer de zender een signaal verstuurd dnaar de ontvanger, maar de ontvanger begrijpt het signaal niet, dankzij ruis, dan is er sprake van een misverstand. Daarom dat ik zeg dat deze modellen geschikt zijn om de aspecten van menselijke communicatie te verklaren/beïnvloeden.  
+  
+2. Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?  
+Door een onduidelijk signaal, dus veel ruis, wordt een boodschap niet begrepen. Hierdoor ontstaat een miscommunicatie, wat soms leidt tot ruzie en onbegrip etc. Als CMD'er is het van groot belang om dit onderscheid te kunnen maken. Als je zo min mogelijk ruis kan creëeren, dan verzend je een sterk signaal, waardoor klanten over het algemeen tevreden zullen zijn omdat er geen sprake is van miscommunicatie.  
+  
+3. Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?  
+Mensen gaan anders om met hun onderlinge emotionele-verbondenheid dan met die in de wereld om hen heen. In onderlinge kringen gelden andere regels, gewoonten en spreekt men toch vaak een 'eigen taal'. In de buitenwereld daarentegen, wordt op een beschaafdere, meer afstandelijke manier gecommuniceerd.  
+  
+4. Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?  
+Social Media zorgt ervoor dat je elkaar minder goed kan peilen, omdat je de reactie niet op het gezicht of aan de houding kunt zien, of de intonatie van het bericht kunt verstaan. Dit is een rede dat smiley's het zo goed doen. Hiermee kun je aangeven hoe je je erbij voelt of wat je erover denkt.  
+  
   
 ## Ontwerp  
 Ik heb ter vergelijking de Fitbit bekeken. Dit is een stappenloper die ik zelf in bezit heb, die mij motiveerd om elke dag 10.000 stappen te laten zetten, onder andere door gamification omdat ik met andere mensen een wedstrijd kan houden wie de meeste stappen in de afgelopen werkweek heeft gezet. Dit product stimuleert gezond leven en beweging. Ons concept wil dit ook stimuleren, maar dan door de houding te verbeteren en om de zoveel tijd even te rekken en te strekken.  
   
-Ik denk persoonlijk dat als ik kijk naar de mark van wearables, die momenteel nog in de kinderschoenen staat, dat we er uiteindelijk uit gaan zien als Iron Man, omdat we zoveel wearables dragen. Dit is natuurlijk een grapje, maar we gaan wel degelijk de kant op van half mens half machine. Straks zijn alle kleren en accesoires die we dragen 'wearables'.  
+Ik denk persoonlijk dat als ik kijk naar de markt van wearables, die momenteel nog in de kinderschoenen staat, dat we er uiteindelijk uit gaan zien als Iron Man, omdat we zoveel wearables dragen. Dit is natuurlijk een grapje, maar we gaan wel degelijk de kant op van half mens half machine. Straks zijn alle kleren en accesoires die we dragen 'wearables'.  
   
 ## Prototype    
+Ik heb gekozen naar de draaiknop te kijken. Een relatief simpele sensor, maar eentje die we kunnen gebruiken als voorganger van de druk sensor.  
+1. Wat heb je nodig om de sensor te laten werken?  
+Om deze sensor te laten werken heb ik uiteraard een Arduino nodig, een paar kabeltjes en een breadboard.  
 
+2. Hoe weet je dat je sensor werkt?  
+Door een lampje aan te sluiten, zou ik kunnen zien of het lampje feller of minder fel gaat branden. Daardoor weet ik dat de sensor werkt.  
   
+3. Beschrijf de technische eigenschappen van deze sensor.  
+
+Weerstand: 500 kΩ  
+Afm. schroefdraad: M10  
+Met schakelaar  
+Schakelspanning (max.): 250 V/AC  
+Categorie: Draaipotmeter  
+Positie schakelaar: 1x aan/aan  
+Schakelfunctie: 1 x aan/aan met drukbediening  
+Uitgang: Mono  
+Draaihoek (mechanisch): 270 °  
+Asuitvoering: Glad, Kunststof  
+Weerstandscurve: Lineair  
+Aansluiting: Print  
+Weerstandsverloop: Lineair  
+Schakelstroom (max.): 10 A  
+As-Ø: 4 mm  
   
+4. Wat is een alternatief, als je het niet aan de praat krijgt?  
+Het alternatief voor als dit niet lukt is een drukknopje. Maar dan heb ik alleen aan/uit en niet verschillende gradaties van aan.    
+  
+De aansturing van een bestaand product met Arduino ging mij qua kennis nog vér boven de pet. Daarbij had ik ook niet de juiste kabels (nog het geld om deze te kopen) om dit te realiseren, of de tijd om dit goed in elkaar te zetten. Tevens vind ik dit totaal niet relevant voor ons eigen product.  
+     
 # Iteratie 4  
 ## Test  
 ## Analyse  
