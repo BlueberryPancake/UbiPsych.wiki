@@ -501,15 +501,21 @@ Op de EXPO hebben we ons prototype meegenomen zoals gemaakt bij de test in week 
 
 Om die reden hebben we deze opzet meegenomen, met een draaiknopje in plaats van een sensor, en een LED'je in plaats van het grote ambient licht. Op deze manier kunnen wij in ieder geval uitleggen hoe ons concept in zijn werk gaat. De draaiknop vervangt hier namelijk de druksensor; Hoe meer druk, hoe feller het licht aan gaat.   
 
+Voor de EXPO hebben we posters gemaakt om het probleem en de oplossing te visualiseren  
+Hieronder het probleem & de oplossing  
 ![Poster - Het probleem](http://s9.postimg.org/abjc0yc3j/IMG_20160405_121134.jpg)
 ![Poster - Het concept](http://s9.postimg.org/mspzo479b/IMG_20160405_121141.jpg)  
+
+ 
+De Arduino set-up  
 ![Adruino set-up](http://s9.postimg.org/s1gf890an/IMG_20160405_WA0001.jpg)  
 ![EXPO - Opstelling](http://s9.postimg.org/5kev56tvj/IMG_20160405_WA0003.jpg)
 
+Op deze foto's hieronder zien we Jordy in onze testopstelling zitten. Het is niet erg goed te zien, maar in de eerste foto zou het lampje niet of nauwelijks branden. Daarna hebben we de draaiknop verder open gedraaid, zodat de LED feller gaat branden. Het effect zou een opgewekte Jordy moeten worden die voor een langere tijd goed aan het werk kan blijven.  
 
-//// Test ///    
-
-![Test - voor](http://s9.postimg.org/jlquqqxfj/IMG_20160405_WA0000.jpg)  
+Natuurlijk is, nogmaals, deze opstelling niet genoeg om een daadwerkelijk degelijke test uit te voeren. Van een aantal voorbijgangers en docenten krijgen we ook de reactie dat ons prototype nog aan de magere kant was. Maar omdat we met deze opstelling wel ons concept helder konden uitleggen, kwamen daarna positieve reacties.   
+ 
+![Test - voor](http://s9.postimg.org/jlquqqxfj/IMG_20160405_WA0000.jpg)
 ![Test - Na](http://s9.postimg.org/lsv3eo2pr/IMG_20160405_WA0002.jpg)  
 
 **Reflectie EXPO**  
@@ -519,3 +525,6 @@ Over de EXPO zelf wil ik nog even kwijt dat de organisatie en planning wel ruim 
 Maar, naast dit, zeker nuttig en leuk dat het georganiseerd wordt. Het is absouluut bij een vak als deze, waarbij je elkaar weinig ziet, leuk om van iedereen te kijken wat ze hebben gemaakt. Een wat meer technische EXPO dan we gewend zijn kan zeker interessant uitpakken. Er waren enkele groepen die hier echt iets leuks van hadden gemaakt. Ik vond het op mijn plaats dan wel weer jammer dat ik zelf niet zo ver heb kunnen komen.  
 
 **Reflectie UBIPSYCH**  
+Over Ubipsych is inmiddels al heel veel gevallen. Er is veel verwarring ontstaan, en dat is lastig. Als student wil je je werk kunnen maken, aan de slag, en een mooi resultaat leveren. Persoonlijk heb ik me niet geheel aangesloten bij de vele klachten die er geweest zijn. Meestal was voor mij de bedoeling wel duidelijk. Waar het om draaide was dat we een ontwerpopdracht kozen om mee aan de slag te gaan, en daar bij continue het proces in 4 stappen doorliepen. Natuurlijk zijn daar dan de opdrachten, maar ook als je deze een keer niet hebt gedaan, of anders, had ik best het gevoel dat ik ook dit kon vertellen. Want we zijn als groep wel elke les aan de slag geweest. Dat is ook een proces.  
+
+Daarnaast wil ik zeggen dat ik het juist goed vind dat er actief wordt nagedacht over het verbeteren van ons onderwijs. Dit was vast niet voor niks als ik losse flarden over de twee vakken van vorige jaar mag geloven, waar meen ik ook nog tijdsdruk bij kwam kijken omdat ze toen nog los van elkaar stonden. Ook denk ik, dat de twee vakken samen zeker goed samen zouden kunnen, maar dat er nog een ander getweaked moet worden aan de precieze vorm van begeleiding en inhoud. Want nu dacht ik steeds, oh! Design Psychology dat lijkt me echt interessesant (En is wel degelijk toe te passen op de ontwerpopdracht van Ubicom!) Ook wanneer ik met de opdrachten bezig ben denk ik, oh leuk! maar ik weet er vaak de antwoorden niet op. Ik heb er tijdens Ubipsych vrijwel niks van meegekregen en dat vind ik echt heel jammer.  
