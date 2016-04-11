@@ -140,9 +140,14 @@ Het is bijvoorbeeld niet mogelijk om alle muziek die op dit moment bestaat zelf 
 6. Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?  
 Er zijn vele apps en spelletjes gemaakt die hiermee werken. Eentje die mij nu te binnen schiet is Brain Trainer voor de Nintendo DS.  
 
-
-
+We hebben meerdere tests gedaan voor ons stroop-taak experiment. We hebben vormen verandert in combinatie met woorden en gekeken naar kleur. In de les werd een experiment gedemonstreerd waarbij bijvoorbeeld het woord 'ROOD' in het blauw is geschreven. Wij moesten de woorden lezen en dan de kleur van het woord noemen. Dit is lastiger dan ik dacht, en hieruit blijkt dat wij dus sneller informatie uit woorden kunnen halen dan uit kleuren.  
+  
+![Brain Test](http://img11.deviantart.net/4e43/i/2016/102/0/9/brain_test_by_jessedraws-d9ynjwc.png)  
+Als ontwerpers moeten we heel goed rekening houden met lateralisatie. Als je voor kinderen ontwerpt onder de zes jaar, dan moet je er rekening mee houden dat zij nog geen dominante hersenhelft hebben en ook nog geen dominante hand. Na de leeftijd van zes, beginnen kinderen dit te ontwikkelen. Voor ontwerpers is de rechter hersenhelft van belang. Hier vinden creativiteit, intuitie en nieuwsgierigheid plaats. Dit zijn de belangrijke eigenschappen voor ontwerpers, zowel om te hebben als om rekening mee te houden wanneer je ontwerpt.  
+  
 ## Ontwerp  
+
+  
 ## Prototype    
   
   
