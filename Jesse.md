@@ -303,15 +303,22 @@ Waarom dit waardevol is bij het ontwikkelen van Multimedia is omdat we ontwerpen
 
   
 ## Ontwerp  
-  
+Tijdens de laatste iteratie van ontwerpen hebben we gekeken naar het 'pivotten' van ons product. Dus het mogelijk in een andere setting inzetten of andere doelgroep aanspreken, mocht het product op deze manier floppen.  
+Onze ideeën zijn terug te vinden op de Team Wiki.    
   
 ## Prototype  
-  
-  
-  
-  
-# Expo  
-Bij de Expo kon ik helaas niet aanwezig zijn. Daarom dat ik van tevoren al een Arduino prototype'tje in elkaar had gezet, voor mijn team om te gebruiken op de Expo.  
+Tijdens de laatste iteratie van het prototypen heb ik een Arduino prototype'tje gemaakt voor mijn team om te gebruiken op de Expo, omdat ik daar zelf helaas niet aanwezig kon zijn.    
   
   
 # Reflectie UbiPsych  
+In het begin was het even wennen dat we op een nieuwe locatie zaten. Ik vond het persoonlijk niet zo heel storend, maar het was wel een minder inspirerende locatie dan ik had verwacht.  
+Ook was het goed luisteren naar wat de docenten zeiden, alleen zei de ene dat de Definition of Done leidend was en de ander dat ons eigen ontwerp leidend was. Dit vond ik persoonlijk erg lastig, omdat ik graag doe wat er van mij word verwacht, maar niet precies meer weet wat ik moet doen, als er verschillende dingen gezegd worden.  
+Persoonlijk vond ik het erg jammer dat jaargenoten met al hun klachten naar een facebook bericht gingen, persoonlijk vind ik dit onprofessioneel opgelost van mijn jaargenoten, want naar mijn idee is niemand naar een docent gestapt om alles te bespreken, maar goed, dat is terzijde want dat gaat niet over het vak zelf.  
+Toen ik in de derde week eenmaal een beetje het licht begon te zien en begreep wat de bedoeling was, kon ik samen met mijn team goed vooruit en hebben we geprobeerd er het beste van te maken wat we konden.  
+Ook wil ik mijn complimenten geven voor het opzetten van een interventie aan de docenten. Dit was voor mij erg verhelderend, en ik vond het een sterke zet om te zien dat alle docenten, ondanks dat niet iedereen hetzelfde zei, toch achter hetzelfde doel staat. Namelijk, ons de beste educatie mogelijk aanleveren.  
+Ik heb het vak als zeer chaotisch ervaren in het begin, maar toen ik het eenmaal begon te begrijpen kon ik de verbanden leggen waarvan jullie hoopten dat we die zelf gingen leggen. Wel moet ik nog even kwijt dat ik Github een minder prettig medium vind voor verslagen als deze en ook voor de samenwerking in teamverband vind ik het lastig.  
+Al met al vond ik het een goed vak om te volgen en heb ik er veel van geleerd.   
+  
+Jesse Slabbekoorn  
+0876415  
+CMD3X  
