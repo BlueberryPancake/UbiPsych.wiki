@@ -28,8 +28,26 @@ _We gaan eerst testen waar studenten op reageren. Bijvoorbeeld een melding van e
 Benodigd materiaal     
 _Benodigde materialen zijn een adruino, een druksensor, een lampje (melding), lamp (ambient light), een (draai)knopje_   
  
- 
- 
+
+--------------------------------------------------------------------------------------------------------------------------  
+
+In dit labreport vatten we kort samen wat we de afgelopen weken hebben gedaan. Uitgebreidde toelichting per fase is te vinden in onze Teamwiki.  
+
+Iteratie 1;
+In deze fase hebben we vooral veel verkent met de Q Edison en nagedacht wat we er allemaal mee zouden kunnen doen. Vervolgens hebben we onze ontwerpopdracht vastgesteld en hier mogelijke testvormen bij bedacht.  
+
+Iteratie 2;  
+In de tweede iteratie leerden we over basiselementen voor een gedragsexperiment. Ook hierbij hebben we nagedacht over hoe we dit konden invullen voor onze eigen ontwerpopdracht. We hebben een aantal verschillende richtingen bedacht voor een concept. Ook kwam hier de Arduino bij kijken. Wat zijn verschillen en overeenkomsten met de Arduino en de Q Edison, en welke keuzes maken we voor onze ontwerpopdracht, op basis van deze kennis?  
+
+Iteratie 3;  
+We hebben ons concept vast gesteld zoals deze hierboven uitgebreid is omschreven. We hebben gekeken naar de houdingen van studenten en de productiviteit en/of beleving die ze daar bij hebben. Daarnaast hebben we nagedacht over hoe mensen onderling en met de buitenwereld communiceren. Hoe heeft dit vervolgens een effect op ons concept, en kunnen we deze hier op aanscherpen?  
+
+Iteratie 4;  
+Is al veel meer oplossingsgericht; we maken een lamp die reageert op de druksensor. De druksensor met de druk en interpreteerd hieruit de houding van de student. Hoe meer druk op een punt, hoe feller de lamp gaat branden. Dit gebeurd zo gelijkmatig, dat de student hier nauwelijks erg in heeft. Toch heeft dit zodanig effect dat hij weer een boost krijgt en onbewust beter gaat zitten, en dus langer kan doorwerken.  
+
+Daarnaast hebben we de Ladder of Enchantment naast ons concept gelegd en gekeken waar we nu zijn en wat we nog kunnen aanpassen.  
+
+
  
  
  
