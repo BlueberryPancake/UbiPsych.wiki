@@ -463,17 +463,32 @@ In je ooghoeken is het kleine LED'je van de Arduino echt niet te zien. Het conce
 
 **#29 Theory of Mind & Sociale Intelligentie**  
 * _Waarom is het van belang om kennis te hebben over ToM?_  
+The theory of mind gaat over de logica waarover ons brein al beschikt. Veel van deze dingen zijn zo van zelfsprekend dat we er niet meer bij stil staan. Natuurlijk, als je weet dat de ene bril zwart geverft is en de ander niet, weet je wie jou wel en niet kan zien. Maar toch; wij mensen kunnen dit. Dieren niet.  
+
 * _Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?_  
+Misschien het tegenovergestelde idee: ik kan me een expriment herinneren bij jonge babies. Hiervan is bekend dat wat zij zien er is, en wat zij niet zien, er niet is. Ik denk dat je dit zou kunnen zien als hun Theory of Mind. Later werd er een moeder, een baby en een vreemde gefilmd in een wachtkamer. Allemaal goed, de moeder zat op de stoel te wachten terwijl de baby niks vermoedend aan het spelen was. Tot het moment dat de moeder de kamer uitliep. De baby krijsde het uit. Want als de moeder niet in de kamer was; dan was ze er ook helemaal niet. Dat er nog iemand anders in de kamer was om de baby op te vangen, deed er niet toe.    
+
 * _Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?_  
-* _Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_  
-////////////////////////////////////////////////////////////////////////
+Mensen kunnen zich ergens op focussen. Dat houdt in dat ookal kijken ze ergens naar, het ze misschien helemaal niet opvalt. Het experiment met _the invisable gorilla_, legt dit heel duidelijk uit. Wanneer je zo gefocussed bent op het tellen hoevaak de bal wordt overgegooid, heb je helemaal niet gezien dat er iemand in een gorilla pak dwars door het veld liep: omdat je er niet van uit ging dat er andere dingen konden veranderen, heb je dit gewoon gemist.    
+Voor dieren geldt dit niet. Die zien gewoon wat ze zien.  
+
+Dit geldt ook voor (web)ontwerp. Als je iets gemaakt hebt, een bepaalde functie, en het is in je ontwerp verwerkt, hoeft dit niet te betekenen dat mensen het ook daadwerklijk zien.  
+
+* _Als ToM een biologisch fenomeen is dat je kunt meten, in hoeverre kun je dan spreken van zoiets als sociale intelligentie? Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?_  
+Dieren zijn wel sociaal intelligent, ze communiceren alleen anders dan wij mensen.  
   
 **#30 Theory of Mind (ToM) versus Communicatie & Multimedia Design (CMD)**     
 * _Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?_  
+Omdat je ontwerpt voor de gebruiker. Om deze reden is het van belang dat je weet hoe je gebruiker denkt. Het grootste voorbeeld is te geven aan de hand van leeftijd. Een kind van 6 heeft een andere ToM dan een van 11, of iemand van volwassen leeftijd. Dit heeft met ontwikkeling te maken, en is zeker van belang bij het ontwerpen. Een kind is dus nog minder in staat om logische redeneringen te doen dan een volwassene. Om je product zo goed mogelijk aan te laten slaan moet deze passen bij de doelgroep EN zijn gedachtegang.  
+
 * _Welke methoden ken je waarmee je op ToM kunt testen bij babies?_  
-* _Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_  
-* _Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_  
-////////////////////////////////////////////////////////////////////////
+Ha. Zie opdracht 29.  
+
+* _Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?_   
+Ik denk dat dit te maken kan hebben met het feit dat mensen van elkaar kunnen _leren_ doormiddel van onze manier van communiceren; namelijk taal. Op deze manier heeft de mens zich op allerlei fronten zeer snel ontwikkeld. Ik denk dat de ToM daar evenredig in mee is gegroeid.  
+
+* _Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aantonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?_  
+Interessante gedachte, maar ik denk wel dat het waar is. Ik denk dat Autisme of Schizofrenie wel een verbinding heeft met ToM, vanwege het idee dat alle details zichtbaar zijn, alle stukjes als een puzzel in elkaar vallen, autisten de logica vinden, en schizofrene alles in zich opnemen. Al is dit lastig om als leek te verwoorden. Maar ik zie wel een kans in overlapping. Bij sommige mensen (Autisten of Schizofrene), zouden aspecten van de ToM dus misschien meer tot uiting komen.   
 
 ----------------------------------------------------------------------
 
@@ -528,3 +543,5 @@ Maar, naast dit, zeker nuttig en leuk dat het georganiseerd wordt. Het is absoul
 Over Ubipsych is inmiddels al heel veel gevallen. Er is veel verwarring ontstaan, en dat is lastig. Als student wil je je werk kunnen maken, aan de slag, en een mooi resultaat leveren. Persoonlijk heb ik me niet geheel aangesloten bij de vele klachten die er geweest zijn. Meestal was voor mij de bedoeling wel duidelijk. Waar het om draaide was dat we een ontwerpopdracht kozen om mee aan de slag te gaan, en daar bij continue het proces in 4 stappen doorliepen. Natuurlijk zijn daar dan de opdrachten, maar ook als je deze een keer niet hebt gedaan, of anders, had ik best het gevoel dat ik ook dit kon vertellen. Want we zijn als groep wel elke les aan de slag geweest. Dat is ook een proces.  
 
 Daarnaast wil ik zeggen dat ik het juist goed vind dat er actief wordt nagedacht over het verbeteren van ons onderwijs. Dit was vast niet voor niks als ik losse flarden over de twee vakken van vorige jaar mag geloven, waar meen ik ook nog tijdsdruk bij kwam kijken omdat ze toen nog los van elkaar stonden. Ook denk ik, dat de twee vakken samen zeker goed samen zouden kunnen, maar dat er nog een ander getweaked moet worden aan de precieze vorm van begeleiding en inhoud. Want nu dacht ik steeds, oh! Design Psychology dat lijkt me echt interessesant (En is wel degelijk toe te passen op de ontwerpopdracht van Ubicom!) Ook wanneer ik met de opdrachten bezig ben denk ik, oh leuk! maar ik weet er vaak de antwoorden niet op. Ik heb er tijdens Ubipsych vrijwel niks van meegekregen en dat vind ik echt heel jammer.  
+
+Algoed, van mij appart mag dit best worden doorgezet. Alleen dan even.. iets anders ;-)
