@@ -36,7 +36,7 @@ _Benodigde materialen zijn een adruino, een druksensor, een lampje (melding), la
 
 In dit labreport vatten we kort samen wat we de afgelopen weken hebben gedaan. Uitgebreidde toelichting per fase is te vinden in onze Teamwiki.  
 
-Iteratie 1;
+Iteratie 1;  
 In deze fase hebben we vooral veel verkent met de Q Edison en nagedacht wat we er allemaal mee zouden kunnen doen. Vervolgens hebben we onze ontwerpopdracht vastgesteld en hier mogelijke testvormen bij bedacht.  
 
 Iteratie 2;  
