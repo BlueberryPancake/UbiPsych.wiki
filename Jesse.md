@@ -278,7 +278,29 @@ Vervolgens hebben we een test uitgevoerd en zoals we al verwacht hadden, reageer
 
 Ons plan van aanpak staat op de Team Wiki.  
 ## Analyse  
+1. Waarom is het van belang om kennis te hebben over ToM?  
+Het is belangrijk om kennis te hebben over ToM omdat je ToM ook moet kunnen toepassen in je ontwerpen. Je ontwerpt voor een bepaalde doelgroep, dan moet je ook weten hoe ze in elkaar zitten en hoe ze denken.  
+2. Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?  
+Bij het testen van kinderen wordt vaak gebruikt gemaakt van de SallyAnne methode. Bij het testen van jongvolwassenen zijn er meerdere methodes mogelijk. Een paar voorbeelden zijn: ToM Stories, Heider-Simmel (like) animations, Mind in Eye (Interpretation) Tasks, Faux pas en False-belief-tasks.  
+3. Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?   
+Wij als mens kijken veel meer om ons heen omdat we vanuit instinct gewend zijn dat er altijd ergens gevaar is. Wij observeren vrijwel alles om ons heen. Tevens leven Chimps in groepen samen, terwijl mensen veel vaker op zichzelf zijn. Vandaar dat we meer moeten kunnen zien.
+4. Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?  
+Als ToM een biologisch fenomeen is, dan zijn mensen de meest sociaal intelligente dieren, maar dat neemt niet weg dat dieren waar ToM niet volledig ontwikkeld is, niet sociaal intelligent zijn. Ze zijn alleen minder sociaal intelligent omdat het niet ver genoeg door ontwikkeld is.  
   
+  
+1. Waarom is het van belang voor CMD’ers om kennis te hebben over ToM; hoe kan je dit laten terug komen in je Signatuur en/of het Ontwerpproces?  
+Door te weten hoe de hersenen van je doelgroep werken, kun je daar op inspelen en mogelijk zelfs elementen in laten komen die speciaal voor die doelgroep bedoelt zijn, en tevens terugkomen in jouw signatuur.  
+  
+2. Welke methoden ken je waarmee je op ToM kunt testen bij babies?  
+Baby's leren door na te doen. Zij beginnen door hun ouders na te doen en doen voornamelijk de dingen na die zij grappig of leuk vinden. Door bijvoorbeeld emoties en gezichtsuitdrukkingen door elkaar te gooien, zullen de baby's verward raken en het even niet meer snappen, omdat ze dat niet zo aangeleerd hebben gekregen.  
+  
+3. Wat kan volgens jouw een verklaring zijn waarom ToM waarschijnlijk niet voorkomt bij Chimpanzees? In hoeverre zou het ontwikkelen van natuurlijke taal hiermee samen kunnen hangen?  
+De ontwikkeling van taal is de belangrijkste manier van communiceren voor mensen. Door elkaar in taal te begrijpen komen wij een stuk hoger te staan dan de Chimpanzees die elkaar niet begrijpen met taal.    
+  
+4. Als ToM een biologisch fenomeen is dat je kunt meten; kun je dan aan tonen dat ieder mens Autistische en/of schizofrene aspecten in zich draagt? Waarom is dit inzicht waardevol bij het ontwikkelen van multimedia?  
+Ik denk dat je dit wel degelijk kunt meten, en iedereen geeft wel eens aan een beetje autistisch of schizofreen te zijn.  
+Waarom dit waardevol is bij het ontwikkelen van Multimedia is omdat we ontwerpen daarop kunnen aanpassen. Nog duidelijker communiceren en zo min mogelijk ruis proberen te creëeren, dat is wat het belangrijkste is.
+
   
 ## Ontwerp  
   
