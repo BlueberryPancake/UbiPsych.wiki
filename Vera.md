@@ -297,18 +297,18 @@ _Beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillend
 **#12 Arduino vs Q Edison**  
 Deze code voor het knipperen van de LED in de Arduino komt gewoon uit de bibliotheek van het Arduino softwareprogramma. Het doet precies wat we willen: het laat het LED'je dat op de Arduino zelf zit, steeds 1 seconde aan gaan, en dan weer 1 seconde uit.  
 
-void setup() {
-  // Het LED'je op het board zit aangesloten op pin 13. Dus, deze moeten we aanspreken.
-  pinMode(13, OUTPUT);
-}
-
-// De loop functie zorgt er voor dat het proces blijft herhalen.
-void loop() {
-  digitalWrite(13, HIGH);   // bij een hoog voltagelevel gaat de LED aan
-  delay(1000);              // wacht 1 seconde, voor de volgende taak begint
-  digitalWrite(13, LOW);    // bij een laag voltagelevel gaat de LED weer uit
-  delay(1000);              // wacht weer 1 seconde
-}
+    void setup() {
+      // Het LED'je op het board zit aangesloten op pin 13. Dus, deze moeten we aanspreken.
+      pinMode(13, OUTPUT);
+    }
+    
+    // De loop functie zorgt er voor dat het proces blijft herhalen.
+    void loop() {
+     digitalWrite(13, HIGH);   // bij een hoog voltagelevel gaat de LED aan
+     delay(1000);              // wacht 1 seconde, voor de volgende taak begint
+     digitalWrite(13, LOW);    // bij een laag voltagelevel gaat de LED weer uit
+     delay(1000);              // wacht weer 1 seconde
+    }    
 
 _Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino?._  
 De Q Edison en de Arduino zijn beiden drones; een soort robots die d.m.v. sensoren een en ander meten en daar "iets" mee doen, afhankelijk van hoe ze geprogrameerd zijn. Een groot verschil is dan de Arduino uit te breiden is met allerlei typen sensoren; je kan er bijna alles wel mee. De Q Edison daar in tegen is beperkt tot de typen sensoren die zijn ingebouwd.  
@@ -394,8 +394,13 @@ De zender zendt bij het vertellen van zijn verhaal signalen uit. Bijvoorbeeld ee
 * _Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?_  
 Wanneer we dit terugbrengen naar waar we ons met deze module bezig houden; wanneer iemand een apparaat niet goed begrijpt, bijvoorbeeld omdat het hem niet bekend is, of omdat het niet intuitief genoeg werkt, noemen we dat ook ruis. De signalen worden wel gegeven, maar door ontbreken van kennis of het niet intuitief genoeg werken van het apparaat, komen deze niet (goed) aan bij de ontvanger.
   
-* _Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA?_  
-/////////////////////////////////
+* _Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA?_    
+Sensory gap:  
+Het verschil tussen het object en de informatie die er over is.   
+
+Semantic gap: het verschil tussen de feitelijke data, en de betekenis van het product die wij er aan geven in de taal die wij spreken en begrijpen.    
+
+Omdat het bij deze begrippen draait om het moment en de context van het product, is het relevant hier rekening mee te houden als ontwerper voor moderne multimedia. De tijd waarin het product zich zal ontwikkelen is belangrijk voor zijn succes.  
 
 **#24 De toekomst van Mens-Machine-Interactie Is brein-machine communicatie**    
 * _Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?_  
@@ -405,10 +410,10 @@ Ja, de twee modellen zijn altijd van toepassing. In het voorbeeld van het eerste
 Als CMD'er wil je dat er geen ruis ontstaat; je wilt dat de gebruiker jou product of dienst zodanig kan gebruiken dat hij zich er geen vragen bij stelt. Wanneer het niet helemaal duidelijk is wat er wordt bedoeld, ontstaat er ruis. De gebruiker weet bijvoorbeeld niet goed wat hij met het product moet. Wanneer andere mensen dit zelfde probleem ervaren, en dit van elkaar ook weten, verspreid dit zich. 
 
 * _Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?_  
-///////////////////////
+Voor onderlinge verbondenheid (of contacten), gelden andere "regels" dan voor contacten met de rest van de wereld. Dit heeft te maken met beleefdheid; wat is in welke situatie wel of niet toepasselijk? Maar ook het verschil kunnen zien tussen wat je tegen je vrieden zegt, en wat je zegt tegen vreemden, zakenpartners of collega's.  
 
 * _Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?_  
-//////////////////////
+Sociale media zorgen er voor dat we op een andere manier met elkaar zijn gaan communiceren. De inter-menselijke verbondenheid gaat over hoe mensen zich onderling met elkaar verbonden voelen.  Door sociale media communiceren we veelal digitaal met elkaar, en minder "in het echt". Dit zal er voor zorgen dat er meer emotionele afstand is tussen inter-menselijke relaties.  
 
 ----------------------------------------------------------------------
 
@@ -450,7 +455,7 @@ Week 5 van Ubipsych. Nog steeds geen druksensor. Deze hadden we kunnen kopen, ma
 Om die reden hebben we gekeken naar alternatieven. Kunnen we wel iets maken, in het superklein, waarmee we in iedergeval ons concept duidelijk kunnen uitleggen? Om die reden hebben we eerst gekeken hoe we met een dimknopje, een lampje feller of zachter kunnen laten branden. Het idee is dat de dimknop in dit geval de druksensor vervangt. Hoe meer druk; hoe meer licht. Hoe verder je de dimknop aandraait (ja dit moet dan met de hand, maar goed, het is een prototype), hoe feller het licht.  
     
 **#32 2de iteratie Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
-//////////////////// Reflecteer op test /////////////
+In je ooghoeken is het kleine LED'je van de Arduino echt niet te zien. Het concept zal dus echt aangesloten moeten worden op een groter licht, liefst een systeem dat de hele ruimte subtiel verlicht. Het nadeel hier van is weer dat het product niet meegenomen kan worden. Waarschijnlijk zal de uitwerking van het concept een lampje worden dat makkelijk draagbaar is. Misschien moet er dan nog iets bedacht worden om het licht zo te versterken dat het zodanig opvalt, dat het daadwerkelijk effect gaat hebben.  
 
 ----------------------------------------------------------------------
 
@@ -480,14 +485,14 @@ _Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://
 **#34 stip aan de horizon 2: pivot voorbereiden**    
 _Dit is een gezamenlijke opdracht. Deze is te vinden op onze [Teamwiki](https://github.com/BlueberryPancake/UbiPsych/wiki/Team-Wiki---Team-Unicorn!)_  
 
-//////// nog iets toe te voegen? ///////////////////////////
-
 ----------------------------------------------------------------------
 
 ###### Prototypen  
 
 **#35 Arduino - PC interface**     
-///// Ehm. //////
+Deze opdracht hebben we gelaten voor wat die is. Eerlijk gezegd voelt het een beetje als of die nog uit het niets valt, zo aan het einde van de module. Uit de gegeven informatie weet ik even niet wat ik hier mee kan doen.  
+
+We hebben ons als groep daarom gefocused op de invulling van de EXPO.  
 
 ----------------------------------------------------------------------
 
