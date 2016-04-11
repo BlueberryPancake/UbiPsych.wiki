@@ -550,7 +550,7 @@ Zo, nu is het tijd voor:
   
   
 ##Expo  
-Op de EXPO hebben we ons prototype meegenomen zoals gemaakt bij de test in week 5. Voor een dergelijk prototype zoals zij hem in ons hoofd hebben is namelijk een hoop meer nodig. Dit kost allemaal veel tijd en geld om senoren te kopen. Ook gaat de kennis om deze materialen samen te laten werken voor ons nog te ver.
+Op de EXPO hebben we ons prototype meegenomen zoals gemaakt bij de test in week 5. Voor een dergelijk prototype zoals wij hem in ons hoofd hebben is namelijk een hoop meer nodig. Dit kost allemaal veel tijd en geld om sensoren te kopen. Ook gaat de kennis om deze materialen samen te laten werken voor ons nog te ver.
 
 Om die reden hebben we deze opzet meegenomen, met een draaiknopje in plaats van een sensor, en een LED'je in plaats van het grote ambient licht. Op deze manier kunnen wij in ieder geval uitleggen hoe ons concept in zijn werk gaat. De draaiknop vervangt hier namelijk de druksensor; Hoe meer druk, hoe feller het licht aan gaat.  
 
