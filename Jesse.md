@@ -273,14 +273,23 @@ De aansturing van een bestaand product met Arduino ging mij qua kennis nog vér 
      
 # Iteratie 4  
 ## Test  
+Inmiddels zijn we in de laatste iteratie beland. We hebben nog steeds geen druk sensor dus moesten we iets anders bedenken. Ik heb een draaiknop (potentiometer) gebruikt om de druk sensor te vervangen.  
+Vervolgens hebben we een test uitgevoerd en zoals we al verwacht hadden, reageerde de testpersoon op het lampje waardoor hij/zij zijn/haar houding aanpaste. De uitkomst laat zien dat onze hypothese juist was. Wanneer de testpersoon onderuit gezakt ging zitten en het lampje feller werd, zagen we dat het werd opgemerkt en dat de testpersoon weer rechtop ging zitten.  
+
+Ons plan van aanpak staat op de Team Wiki.  
 ## Analyse  
+  
+  
 ## Ontwerp  
-## Prototype    
+  
+  
+## Prototype  
+  
   
   
   
 # Expo  
-  
+Bij de Expo kon ik helaas niet aanwezig zijn. Daarom dat ik van tevoren al een Arduino prototype'tje in elkaar had gezet, voor mijn team om te gebruiken op de Expo.  
   
   
 # Reflectie UbiPsych  
