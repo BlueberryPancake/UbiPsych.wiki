@@ -494,7 +494,20 @@ Bij gebrek aan een druksensor hebben we deze vervangen door een draaiknop. De la
 
 Code Arduino  
   
-///////////////////Jesse voegt hier nog de code toe en foto's met toelichting//////////////////////////
+int LEDpin = 10;  //define the pin number  
+  
+void setup(){  
+pinMode(LEDpin,OUTPUT); //declare pin as output  
+}  
+  
+void loop(){  
+digitalWrite(LEDpin,HIGH);  //turn on  
+delay(500);                //wait half second  
+digitalWrite(LEDpin,LOW);   // turn off  
+delay(500);                //wait half second  
+}  
+  
+![Arduino Prototype](http://img14.deviantart.net/b0d3/i/2016/102/b/c/img_20160410_wa0002_by_jessedraws-d9yo5jp.jpg)  
   
 ### Analyseren  
 Deze fase was een individueel onderdeel.
