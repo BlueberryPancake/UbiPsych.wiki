@@ -550,16 +550,23 @@ Zo, nu is het tijd voor:
   
   
 ##Expo  
-///////stukje over de expo//////////////  
-  
+Op de EXPO hebben we ons prototype meegenomen zoals gemaakt bij de test in week 5. Voor een dergelijk prototype zoals zij hem in ons hoofd hebben is namelijk een hoop meer nodig. Dit kost allemaal veel tijd en geld om senoren te kopen. Ook gaat de kennis om deze materialen samen te laten werken voor ons nog te ver.
+
+Om die reden hebben we deze opzet meegenomen, met een draaiknopje in plaats van een sensor, en een LED'je in plaats van het grote ambient licht. Op deze manier kunnen wij in ieder geval uitleggen hoe ons concept in zijn werk gaat. De draaiknop vervangt hier namelijk de druksensor; Hoe meer druk, hoe feller het licht aan gaat.  
+
+![Arduino-opstelling](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/38040f12-5f6d-434a-b4ff-ccefc4a3aaf6.jpg)  
+Arduino opstelling  
+
+Voor de expo hebben we posters gemaakt om het probleem en de oplossing te visualiseren:  
 ![Probleem-oplossing](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/probleem-oplossing.jpg)  
 Probleem - Oplossing  
   
-![Arduino-opstelling](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/38040f12-5f6d-434a-b4ff-ccefc4a3aaf6.jpg)  
-Arduino opstelling  
-  
+
 ![Expo](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/e1662124-366b-4924-9c0d-d6d7b7737447.jpg)  
 Expo  
+
+Op deze foto zien we Jordy in onze testopstelling zitten. Het is niet erg goed te zien, maar in de eerste foto zou het lampje niet of nauwelijks branden. Daarna hebben we de draaiknop verder open gedraaid, zodat de LED feller gaat branden. Het effect zou een opgewekte Jordy moeten worden die voor een langere tijd goed aan het werk kan blijven.  
   
 ![Test-situatie](https://stud.hosted.hr.nl/0875256/wp-content/uploads/2016/03/expotest.jpg)  
-Test situatie    
+
+Natuurlijk is, nogmaals, deze opstelling niet genoeg om een daadwerkelijk degelijke test uit te voeren. Van een aantal voorbijgangers en docenten krijgen we ook de reactie dat ons prototype nog aan de magere kant was. Maar omdat we met deze opstelling wel ons concept helder konden uitleggen, kwamen daarna positieve reacties.  
