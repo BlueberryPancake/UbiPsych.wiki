@@ -1,5 +1,7 @@
 # Iteratie 1
 ## Test  
+We hebben in teamverband gekeken naar de leuke drones die aan ons overhandigd werden, namelijk de Q Edison.  
+We zijn begonnen met spelenderwijs ontdekken wat de Q Edison wel en niet kan. Meer hierover vind u op onze Team Wiki.  
   
 ## Analyse   
 Tijdens onze eerste iteratie hebben ons gericht bij Analyse gericht op de toepasselijkheid van de menselijke maat op drones.  
