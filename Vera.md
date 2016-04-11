@@ -496,9 +496,10 @@ We hebben ons als groep daarom gefocused op de invulling van de EXPO.
 
 ----------------------------------------------------------------------
 
-### EXPO  
-**Vertel wat we op de expo hebben gedaan**   
-//// prototype en waarom ///  
+### EXPO     
+Op de EXPO hebben we ons prototype meegenomen zoals gemaakt bij de test in week 5. Voor een dergelijk prototype zoals zij hem in ons hoofd hebben is namelijk een hoop meer nodig. Dit kost allemaal veel tijd en geld om senoren te kopen. Ook gaat de kennis om deze materialen samen te laten werken voor ons nog te ver.  
+
+Om die reden hebben we deze opzet meegenomen, met een draaiknopje in plaats van een sensor, en een LED'je in plaats van het grote ambient licht. Op deze manier kunnen wij in ieder geval uitleggen hoe ons concept in zijn werk gaat. De draaiknop vervangt hier namelijk de druksensor; Hoe meer druk, hoe feller het licht aan gaat.   
 
 ![Poster - Het probleem](http://s9.postimg.org/abjc0yc3j/IMG_20160405_121134.jpg)
 ![Poster - Het concept](http://s9.postimg.org/mspzo479b/IMG_20160405_121141.jpg)  
@@ -511,10 +512,10 @@ We hebben ons als groep daarom gefocused op de invulling van de EXPO.
 ![Test - voor](http://s9.postimg.org/jlquqqxfj/IMG_20160405_WA0000.jpg)  
 ![Test - Na](http://s9.postimg.org/lsv3eo2pr/IMG_20160405_WA0002.jpg)  
 
-//// reflecteer over de test ///  
+**Reflectie EXPO**  
+Een aantal keer hebben we wel reacties gekregen over de minimale uitvoering voor ons prototype, maar telkens wanneer we het concept uitlegde, en aan de hand van de vervangende elementen uitlegde hoe het te werk gaat, kregen we steeds wel positieve reacties. Naast ons was een groepje dat simpelweg een bureaulamp had meegenomen en de Arduino daar in verstopt had als het ware. De Arduino zat helemaal niet daadwerklijk aan de lamp aangesloten. Toch zag het er gelijk indrukwekkender uit. Een slimme oplossing vond ik zelf, waar ik zelf niet op gekomen ben.    
 
-**Reflecteer op de expo**  
-/// gebruik feedback ///  
-/// algemene indruk / eigen ervaring / mening ///  
+Over de EXPO zelf wil ik nog even kwijt dat de organisatie en planning wel ruim genomen was. Het idee dat wij zelf publiek zouden trekken voor de expo was totaal niet over gekomen, enkel omdat wij hier om hadden gevraagd wat de bedoeling was. Daarna zou nog de hele middag beschikbaar zijn voor ons zelf om rond te kijken. Het leek een beetje te veel.  
+Maar, naast dit, zeker nuttig en leuk dat het georganiseerd wordt. Het is absouluut bij een vak als deze, waarbij je elkaar weinig ziet, leuk om van iedereen te kijken wat ze hebben gemaakt. Een wat meer technische EXPO dan we gewend zijn kan zeker interessant uitpakken. Er waren enkele groepen die hier echt iets leuks van hadden gemaakt. Ik vond het op mijn plaats dan wel weer jammer dat ik zelf niet zo ver heb kunnen komen.  
 
-**Reflecteer over het vak**  
+**Reflectie UBIPSYCH**  
