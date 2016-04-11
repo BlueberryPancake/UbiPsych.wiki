@@ -151,8 +151,6 @@ Hierboven heb ik een diagram getekend om van punt A (student heeft lichamelijke 
 Ook heb ik een kleine testopstelling bedacht, waarin ik een aantal studenten vraag of ze elke 5 minuten even op willen staan terwijl ze aan het werk zijn, zonder dat ik een wekker zet of aangeef dat er 5 minuten voorbij zijn. Als ze meer dan de helft van de keren op tijd opstaan, dan heb ik ongelijk gehad over het feit dat studenten vergeetachtig zijn.  
   
 ## Prototype    
-Tijdens deze les heb ik met Arduino geëxperimenteerd.  
-
 Op zich is de Q Edison een prima drone om te gebruiken zolang je verwacht dat hij maar één actie uitvoerd. Als je meerdere acties moet gaan uitvoeren, kun je het beste kiezen voor een Arduino. Je kunt meerdere acties uitvoeren met een Arduino en je kunt er veel meer sensoren op aansluiten.  
   
 HARTSLAG SENSOR  
@@ -202,9 +200,20 @@ De mogelijkheid binnen het concept is om deze sensor te gebruiken om te zien of 
   
 # Iteratie 3  
 ## Test  
+Het probleem wat wij willen oplossen is de slechte werkhouding van studenten, die rugklachten veroorzaken. Daarom hebben we meerdere experimenten en testjes gedaan. We hebben bij dit experiment nogmaals naar de houding van studenten gekeken. Bij de onderuitgezakte houding is duidelijk te zien dat de rug krom loopt. Nu blijkt achteraf ook dat deze student rugklachten heeft gehad. Hierdoor kan de student dus niet fijn werken. De student die de actievere houding heeft, zit rechtop en lijkt beter en geconcentreerder aan het werk te zijn. Zij gaf aan zich beter te kunnen concentreren door een goede houding aan te nemen.  
+  
+Voor deze opdracht hebben we het gelaten voor wat het is. We hebben geen geregistreerde data die ons resultaten kan tonen. Dat wat we uit de test hebben gehaald is puur vanuit waarneming. Wij hebben helaas geen literair bewijs.  
+  
 ## Analyse  
+
+  
 ## Ontwerp  
+Ik heb ter vergelijking de Fitbit bekeken. Dit is een stappenloper die ik zelf in bezit heb, die mij motiveerd om elke dag 10.000 stappen te laten zetten, onder andere door gamification omdat ik met andere mensen een wedstrijd kan houden wie de meeste stappen in de afgelopen werkweek heeft gezet. Dit product stimuleert gezond leven en beweging. Ons concept wil dit ook stimuleren, maar dan door de houding te verbeteren en om de zoveel tijd even te rekken en te strekken.  
+  
+Ik denk persoonlijk dat als ik kijk naar de mark van wearables, die momenteel nog in de kinderschoenen staat, dat we er uiteindelijk uit gaan zien als Iron Man, omdat we zoveel wearables dragen. Dit is natuurlijk een grapje, maar we gaan wel degelijk de kant op van half mens half machine. Straks zijn alle kleren en accesoires die we dragen 'wearables'.  
+  
 ## Prototype    
+
   
   
 # Iteratie 4  
