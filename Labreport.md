@@ -11,7 +11,7 @@ CMD studenten werken (bijna) altijd achter een laptop.
 Vaak maken ze lange dagen of moeten ze lang blijven zitten vanwege deadlines.   
  
 Hypothesis   
-We denken dat wanneer het licht om de student heen anticipeert op zijn houding, en dus gemoedstand, dit een positief effect heeft op de student. Hij zal daarom onbewust weer beter gaan zitten, en zal dus minder lichamelijke klachten hebben.   
+We denken dat wanneer het licht om de student heen anticipeert op zijn houding, en dus gemoedstoestand, dit een positief effect heeft op de student. Hij zal daarom onbewust weer beter gaan zitten, en zal dus minder lichamelijke klachten hebben.   
  
 -------------------------------------------------------------------------------------------------------------------------- 
  
@@ -34,7 +34,7 @@ _Benodigde materialen zijn een adruino, een druksensor, een lampje (melding), la
 
 --------------------------------------------------------------------------------------------------------------------------  
 
-In dit labreport vatten we kort samen wat we de afgelopen weken hebben gedaan. Uitgebreidde toelichting per fase is te vinden in onze Teamwiki.  
+In dit labreport vatten we kort samen wat we de afgelopen weken hebben gedaan. Uitgebreide toelichting per fase is te vinden in onze Teamwiki.  
 
 Iteratie 1;  
 In deze fase hebben we vooral veel verkent met de Q Edison en nagedacht wat we er allemaal mee zouden kunnen doen. Vervolgens hebben we onze ontwerpopdracht vastgesteld en hier mogelijke testvormen bij bedacht.  
