@@ -46,7 +46,7 @@ Iteratie 3;
 We hebben ons concept vast gesteld zoals deze hierboven uitgebreid is omschreven. We hebben gekeken naar de houdingen van studenten en de productiviteit en/of beleving die ze daar bij hebben. Daarnaast hebben we nagedacht over hoe mensen onderling en met de buitenwereld communiceren. Hoe heeft dit vervolgens een effect op ons concept, en kunnen we deze hier op aanscherpen?  
 
 Iteratie 4;  
-Is al veel meer oplossingsgericht; we maken een lamp die reageert op de druksensor. De druksensor met de druk en interpreteerd hieruit de houding van de student. Hoe meer druk op een punt, hoe feller de lamp gaat branden. Dit gebeurd zo gelijkmatig, dat de student hier nauwelijks erg in heeft. Toch heeft dit zodanig effect dat hij weer een boost krijgt en onbewust beter gaat zitten, en dus langer kan doorwerken.  
+Is al veel meer oplossingsgericht; we maken een lamp die reageert op de druksensor. De druksensor met de druk en interpreteert hieruit de houding van de student. Hoe meer druk op een punt, hoe feller de lamp gaat branden. Dit gebeurd zo gelijkmatig, dat de student hier nauwelijks erg in heeft. Toch heeft dit zodanig effect dat hij weer een boost krijgt en onbewust beter gaat zitten, en dus langer kan doorwerken.  
 
 Daarnaast hebben we de Ladder of Enchantment naast ons concept gelegd en gekeken waar we nu zijn en wat we nog kunnen aanpassen.  
 
