@@ -3,15 +3,23 @@ Het Labreport zullen wij gebruiken als 'samenvatting' voor ons proces en ons uit
 
 --------------------------------------------------------------------------------------------------------------------------  
 
-Theory    
+##Theory    
 CMD studenten moeten vaak, thuis of op school, lang achter elkaar achter hun laptop werken. Hier door wordt de houding na enige tijd minder optimaal; de student gaat onderuit gezakt zitten. Door het voor een langere periode zitten in een slechte houding ontstaan lichamelijke klachten, zoals rugpijn.   
  
-Facts   
+##Facts   
 CMD studenten werken (bijna) altijd achter een laptop.   
 Vaak maken ze lange dagen of moeten ze lang blijven zitten vanwege deadlines.   
  
-Hypothesis   
+##Hypothesis   
 We denken dat wanneer het licht om de student heen anticipeert op zijn houding, en dus gemoedstoestand, dit een positief effect heeft op de student. Hij zal daarom onbewust weer beter gaan zitten, en zal dus minder lichamelijke klachten hebben.   
+
+##Testopstelling
+
+##Opbouw
+
+##Te verwacht data
+
+##Opzet van de ruimte
  
 -------------------------------------------------------------------------------------------------------------------------- 
  
@@ -50,7 +58,11 @@ Is al veel meer oplossingsgericht; we maken een lamp die reageert op de druksens
 
 Daarnaast hebben we de Ladder of Enchantment naast ons concept gelegd en gekeken waar we nu zijn en wat we nog kunnen aanpassen.  
 
+--------------------------------------------------------------------------------------------------------------------------
 
+## Algehele conclusie
+
+## Reflectie
  
  
  
