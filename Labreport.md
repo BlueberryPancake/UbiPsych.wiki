@@ -29,7 +29,7 @@ De procedure
 _We gaan eerst testen waar studenten op reageren. Bijvoorbeeld een melding van een lampje dat gaat branden om de student bewust te maken. Of een licht dat reageert op de houding van de student, waardoor hij juist onbewust zijn houding veranderd. Ook zullen we de studenten die op dit moment rugklachten ervaren door langdurig stilzitten, vragen hoe de klachten op den duur zijn na het uitproberen van het prototype ten opzicht van voor het meewerken aan het experiment._     
  
 Benodigd materiaal     
-_Benodigde materialen zijn een adruino, een druksensor, een lampje (melding), lamp (ambient light), een (draai)knopje_   
+_Benodigde materialen zijn een adruino, een druksensor, een lampje (melding), lamp (energy light), een (draai)knopje_   
  
 
 --------------------------------------------------------------------------------------------------------------------------  
