@@ -269,13 +269,18 @@ _Aanname: na pauze nemen of opdracht uitvoeren kan de student er weer tegenaan._
 7. Eind: minder klachten door afwisseling op de juiste momenten.         
 
 Aannames:  
-* Lang stilzitten veroorzaakt weinig motivatie en weinig engerie -> veroorzaakt ingezakte houding -> veroorzaakt lichamelijke klachten.  
+* Lang stilzitten veroorzaakt weinig motivatie en weinig engerie 
+* Dit veroorzaakt een ingezakte houding   
+* Een ingezakte houding veroorzaakt lichamelijke klachten.    
 * Om dit alles te voorkomen is het bevoordelijk om tussendoor even te stoppen, pauze te nemen of iets anders te doen.  
 * Dit zou het energie en het motivatie niveau weer omhoog moeten brengen.  
 * Er moet iets tegenover staan om studenten na een pauze weer te motiveren om verder te gaan.  
 
 Van uit het probleem dat is opgedeeld komen een aantal aannames. Het volledige concept is dus ook op te delen in meerdere testen. Om deze aannames te toetsen kan ik me afvragen:  
-* Hoe is de gemoedstand of energie  level van de student na een pauze of energizer (ten opzichte van ervoor)? Deze kan gemeten worden op dezelfde manier als voor de pauze of energizer. Hiernaast is observatie interessant om de lichaamstaal en emotie van de student af te kunnen lezen.  
+* Hoe is de gemoedstand of het energie  level van de student na lang stilzitten?  
+* Gaat de student hierdoor een andere houding aannemen?  
+* Kan ik door onderscheid te maken tussen studenten die een goede houding hebben en een ingezakte houding, bewijzen dat de lichamelijke klachten door een ingezakte houding komen?   
+* Hoe is de gemoedstand of het energie level van de student na een pauze of energizer (ten opzichte van ervoor)? Deze kan gemeten worden op dezelfde manier als voor de pauze of energizer. Hiernaast is observatie interessant om de lichaamstaal en emotie van de student af te kunnen lezen.  
 * Gaat de student daarna ook vanzelf weer aan het werk? Observeer: is er een hoge drempel, is er iets voor nodig om deze motivatie weer omhoog te krijgen? Of kan de student nu misschien wel helemaal niet meer aan het werk? Wat doet of zegt de student?  
 
 
