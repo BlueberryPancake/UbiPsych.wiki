@@ -3,16 +3,16 @@
   
 We hebben tijdens de conceptfase 4 verschillende concepten bedacht. Dit zijn de volgende:
 
-Concept 1:
+**Concept 1:**  
 De gebruiker yoga en mindfulness oefeningen laten uitvoeren op het moment dat de gebruiker langdurig een verkeerde houding aanneemt. 
 
-Concept 2:
+**Concept 2:**  
 Als de gebruiker na lang zitten een goede houding heeft behouden, en een verkeerde houding aanneemt dan wordt er koffie gezet en triggert dit de gebruiker om op te staan en koffie te gaan halen, om vervolgens weer met een goede houding aan het werk te kunnen.
 
-Concept 3:
+**Concept 3:**  
 Als de gebruiker na lang zitten een verkeerde houding aanneemt, willen wij de gebruiker triggeren door hem/haar een paar actieve opdrachten te laten uitvoeren. Wij denken hierbij aan een gamification concept.
 
-Concept 4:
+**Concept 4:**  
 Als de gebruiker een verkeerde houding aanneemt, dan wordt dit gemeten door een sensor in de stoel. De stoel triggert de gebruiker en resulteert in het verbeteren van de houding.
 
 Vanuit de bovenstaande concepten hebben we meerdere oplossingen samengevoegd en gediscussieerd over de toepasbaarheid. Omdat we verandering in de werkhouding van de student wilden veranderen vonden we het belangrijk dat de trigger plaatsvindt op de werkplek zelf. Om die reden hebben we er voor gekozen om ons vierde concept als basis te nemen.
