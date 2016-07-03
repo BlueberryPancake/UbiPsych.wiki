@@ -1,13 +1,13 @@
 ## Veranderingen voor de herkansing  
 (zodat de docent die dit nakijkt niet het hele verslag opnieuw door hoeft te ploegen)  
   
-We hebben tijdens de conceptfase 4 verschillende concepten bedacht. Dit zijn de volgende:
+We hebben tijdens de conceptfase, 4 verschillende concepten bedacht. Om aan te geven hoe we tot ons uiteindelijke concept zijn gekomen, willen we toelichten welke aspecten uit bedachte concepten we daarvoor hebben verwerkt.
 
 **Concept 1:**  
 De gebruiker yoga en mindfulness oefeningen laten uitvoeren op het moment dat de gebruiker langdurig een verkeerde houding aanneemt. 
 
 **Concept 2:**  
-Als de gebruiker na lang zitten een goede houding heeft behouden, en een verkeerde houding aanneemt dan wordt er koffie gezet en triggert dit de gebruiker om op te staan en koffie te gaan halen, om vervolgens weer met een goede houding aan het werk te kunnen.
+Als de gebruiker een verkeerde houding aanneemt dan wordt er koffie gezet en triggert dit de gebruiker om op te staan en koffie te gaan halen, om vervolgens weer met een goede houding aan het werk te kunnen.
 
 **Concept 3:**  
 Als de gebruiker na lang zitten een verkeerde houding aanneemt, willen wij de gebruiker triggeren door hem/haar een paar actieve opdrachten te laten uitvoeren. Wij denken hierbij aan een gamification concept.
@@ -16,7 +16,7 @@ Als de gebruiker na lang zitten een verkeerde houding aanneemt, willen wij de ge
 Als de gebruiker een verkeerde houding aanneemt, dan wordt dit gemeten door een sensor in de stoel. De stoel triggert de gebruiker en resulteert in het verbeteren van de houding.
 
 Vanuit de bovenstaande concepten hebben we meerdere oplossingen samengevoegd en gediscussieerd over de toepasbaarheid. Omdat we verandering in de werkhouding van de student wilden veranderen vonden we het belangrijk dat de trigger plaatsvindt op de werkplek zelf. Om die reden hebben we er voor gekozen om ons vierde concept als basis te nemen.
-In de eerste drie concepten wilden wij de gebruiker triggeren met de geur van koffie, door hem/haar een rondje te laten lopen of door yoga & mindfulness oefeningen te laten uitvoeren. Wanneer de gebruiker elke 15 minuten een slechte houding aanneemt betekent dat dat hij bezig blijft met opstaan. Dit heeft een negatieve invloed op de vooruitgang in zijn/haar werk. Daarom hebben we er voor gekozen dat het gevolg van de trigger tevens op de werkplaats moet plaatsvinden. Zo hoeft de gebruiker niet steeds op te staan en verbetert hij/zij zijn/haar houding wel.  
+In de eerste drie concepten wilden wij de gebruiker triggeren met de geur van koffie, door hem/haar een rondje te laten lopen of door yoga & mindfulness oefeningen te laten uitvoeren. Wanneer de gebruiker elke 15 minuten een slechte houding aanneemt betekent dat dat hij/zij bezig blijft met opstaan. Dit heeft een negatieve invloed op de vooruitgang in zijn/haar werk. Daarom hebben we er voor gekozen dat het gevolg van de trigger tevens op de werkplaats moet plaatsvinden. Zo hoeft de gebruiker niet steeds op te staan en verbetert hij/zij zijn/haar houding wel.  
   
 Voor aanvullende informatie sturen wij ons vernieuwde labreport mee in bijlage (staat na het Teamverslag in PDF).  
 Tevens sturen wij het onderzoek van Philips dat wij als bron gebruikt hebben mee in bijlage (staat na het Labreport in PDF). Het onderzoek van Philips bewijst de cognitieve werking van de lamp. Op dit onderzoek hebben wij ons concept deels voortgeborduurd.
