@@ -478,11 +478,11 @@ The Internet of Things zal zich zodanig uitbreiden, dat het niet alleen anticipe
 
 ###### Prototypen  
 
-**#27 Sensor, open u!**  
-/////////////////// Uitproberen van een sensor, zie emulator ///////////////////
-  
-**#28 Na input komt...**  
-///////////////// Hoe kan een bestaand product nuttig worden ingezet en hoe wordt deze bestuurd /////////////// 
+We hebben ons product nog steeds niet met behulp van harde data kunnen testen. Het oorspronkelijke idee was om een drone in te zetten die de productiviteit bijhoudt van de student, in combinatie met een druksensor die de houding van de student meet. De drone pakt de signalen op en zet de student tot een pauze of energizer toe. Dit kunnen we niet realiseren. Het is voor ons simpelweg te ingewikkeld.  
+
+In het ideale scenario heeft iedereen een zodanige smart workspace dat het volledig van hem leert en de gehele omgeving aanpast naar de voor hem ideale werkomstandigheden. Als de productiviteit omlaag gaat; is het tijd voor een pauze, even staan, even een rondje lopen. De 'werk'omgeving wordt tijdelijk even omgezet in iets anders. Is het mooi weer? dan zal je geadviseerd worden om een blokje om te lopen. Maar regent en stormt het buiten? Dan gaat het beeldscherm even uit en wordt er even ander licht aangezet.  
+
+Als ik terugkijk naar het originele probleem, dan speelt dit zich ook voornamelijk op school af. Het is moeilijk om in deze omgeving voor een lange tijd een goede houding aan te nemen. We gelovevn dat licht een grote invloed kan hebben op de houding van studenten. Onze hypothese luidt dan ook dat wanneer de student inzakt, en het licht hier op inspeelt (bijvoorbeeld langzamerhand feller branden), de student onbewust weer meer engergie krijgt en een betere houding aanneemt.
 
 ----------------------------------------------------------------------
 
