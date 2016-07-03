@@ -408,10 +408,14 @@ _Kies per persoon 5 sensoren om te verkennen en beschrijf wat je er mee zou kunn
 ###### Testen  
 
 **#21 Uitvoer gecontroleerde test van het IoT apparaat en/of service**    
-Bij dit experiment hebben we nog een keer gekeken naar de houding van studenten. Bij een onderuit gezakte houding is te zien dat de rug helemaal krom loopt, en de student niet optimaal en lekker kan werken. De student die een actievere houding aan neemt, en recht zit, lijkt geconcentreerder te kunnen werken en dit langer vol te houden.  
+We hebben de werkhouding van studenten op de foto vastgelegd vanaf de zijkant. Op deze manier is te zien hoe de rug van de student loopt die gespannen voor zijn laptop zit.  Bij een onderuit gezakte houding is te zien dat de rug helemaal krom loopt.  
 
 **#22 Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
-We hebben het voor deze opdracht hier bij gelaten. We hebben geen data geregistreerd die letterlijke resultaten toont. Direct kan ik hier dus over zeggen dat de resultaten weinig betrouwbaar zijn. Het geen we uit deze "test" halen is enkel een waarneming zonder literair bewijs.  
+We hebben uit deze test geen harde data gehaald; op deze foto's na. Deze informatie kunnen we niet in een grafiek weergeven. We zouden deze data specifieker kunnen meten met bijvoorbeeld de hierboven genoemde Distance and Gesture sensor. Als we dit hadden gedaan, dan was er harde data geweest over welke houding de studenten ten opzichte van elkaar aannemen. Deze data is dan informatie die rechtstreeks wordt doorgestuurd door de sensoren. Daarom is deze data altijd betrouwbaarder dan het blote oog. Deze data moet vervolgens wel eerst moeten worden geanalyseerd. De sensoren geven data in afstanden. Daarom moet eerst worden vastgesteld wanneer een houding goed is en wanneer slecht. 
+
+Uit het observeren van studenten komt informatie die is enkel gebaseerd op menselijke interpretatie. Deze informatie is daarom minder betrouwbaar omdat verschillende mensen de observatie op een andere manier kunnen interpreteren.
+
+Vervolgens zou je deze data kunnen vergelijken met dat wat de studenten zeggen. Onze hypothese zou kloppen wanneer de student met een slechtere houding (gemeten door de senor), aangeeft geen puf meer te hebben of zelfs ook klachten te hebben, dan klopt onze hypothese. Hoe voelen ze zich tijdens of na het werken?  
 
 ----------------------------------------------------------------------
 
