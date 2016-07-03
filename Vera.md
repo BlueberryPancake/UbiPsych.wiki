@@ -291,11 +291,15 @@ Van uit het probleem dat is opgedeeld komen een aantal aannames. Het volledige c
 
 **#19 Testontwerp**   
 _Beschrijf een professioneel testontwerp_  
-De student gaat aan het werk terwijl een drone zijn productiviteit bijhoudt en seintjes / opdrachten tussendoor geeft.  
+_Op basis van de gemaakte aannamens omtrend het concept, en de vragen die ik hier uit heb opgesteld, is een aantal tests uit te voeren of samen te combineren._   
+In de eerste instantie is voor een aantal vragen een observatie techniek relevant omdat het hier om de gemoedstand van de student gaat en het effect dat dit op hem heeft zowel lichamelijk als emotioneel.  
+De student (of aantal studenten) gaat aan het werk en er wordt op foto vastgelegd hoe zij er bij zitten (werkhouding). Er wordt geobserveerd of de studenten lekker aan het werk zijn. Gelet wordt op werkhouding, gezichtsuitdrukking, achtereenvolgens werken, afleiding (onderling). Na enige tijd, bijvoorbeeld een uur, wordt hetzelfde gedaan.    
+
+_Voor het concept dat wij als team hebben bedacht moeten bovenstaande antwoorden continue gemeten worden om de werkflow en werkhouding optimaal te houden. In een toekomstige test gaat de student aan het werk terwijl een drone zijn productiviteit bijhoudt en seintjes / opdrachten tussendoor geeft._  
 
 _Beschrijf de variabelen_
 * Constante variabelen: De student, de hoeveelheid werk, de omgeving waarin de student werkt; namelijk aan een bureau met stoel.  
-* Independent variables: Het werkritme van de student.    
+* Independent variables: Het werkritme van de student (lang doorwerken of consequent en met regelmaat pauze).     
 * Dependent variables: De mate van klachten van de student tijdens en na het werken.  
 
 _Beschrijf manieren waarop het fout kan gaan_
@@ -306,6 +310,8 @@ _Beschrijf manieren waarop het fout kan gaan_
 * De opdrachten zijn niet passend of leiden juist af.   
 
 _Beschrijf meer dan vijf verschillende testopstellingen, waarbij je verschillende zintuigen en sensoren gebruikt_  
+* _**Observeren en vastleggen**_ In een klaslokaal wordt de houding van de studenten aan het begin van het werken vastgelegd, en nog een keer na een uur. Tussendoor wordt er geobserveerd en gelet op werkhouding, gezichtsuitdrukking, lichaamshouding, de mate van achter elkaar kunnen doorwerken, afleiding van buiten af of onderling en al het andere dat opvalt. Hierbij is wat de studenten doen en zeggen relevant om te noteren.  
+
 * _**Bewegingssensor:**_ de mate van concentratie of productiviteit wordt geinterpreteerd naar aanleiding van de hoeveelheid beweging die gemeten wordt. Misschien gaat de student wel vaak verzitten, is hij onrustig, staat hij vaak op om andere dingen te doen.  
 
 * _**Druksensor:**_ meet waar de meeste druk wordt uitgeoefend in de stoel. Op basis van deze informatie wordt de houding van de student geinterpreteerd.  
