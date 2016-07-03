@@ -254,13 +254,36 @@ De twee hersenhelften zijn beiden voor andere taken verantwoordelijk. Zo is de l
 **#18 Probleem opdelen**
 _Een diagram om van A naar B te komen_ 
 Heldere begin en eindsituatie = ontwerpopdracht.  
-Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.
+Dus: van rugklachten door lang zitten naar - lang kunnen werken zonder klachten.  
+
+**Stappen:**   
+1. Huidig: student moet voor studie veel en lang stil zitten.  
+2. _Aanname: Door lang zitten weinig motivatie, ingezakte houding, weinig ergie en daarom lichamelijke klachten._    
+3. Willen: weten wanneer je het beste even kan stoppen en weer verder.  
+  _(Aanname: tussendoor willen stoppen is bevoordelijk voor de houding en het energie niveau, en dusook de lichamelijke klachten)._  
+4. Drone houdt bij wanneer je minder productief wordt.  
+5. Op het juiste moment pauze nemen / opdracht uitvoeren.  
+6. Weer klaar om verder te gaan.  
+_Aanname: na pauze nemen of opdracht uitvoeren kan de student er weer tegenaan._   
+   _Aanname: Er moet iets tegenover staan om de student te motiveren om weer verder te gaan._  
+7. Eind: minder klachten door afwisseling op de juiste momenten.         
+
+Aannames:  
+* Lang stilzitten veroorzaakt weinig motivatie en weinig engerie -> veroorzaakt ingezakte houding -> veroorzaakt lichamelijke klachten.  
+* Om dit alles te voorkomen is het bevoordelijk om tussendoor even te stoppen, pauze te nemen of iets anders te doen.  
+* Dit zou het energie en het motivatie niveau weer omhoog moeten brengen.  
+* Er moet iets tegenover staan om studenten na een pauze weer te motiveren om verder te gaan.  
+
+Van uit het probleem dat is opgedeeld komen een aantal aannames. Het volledige concept is dus ook op te delen in meerdere testen. Om deze aannames te toetsen kan ik me afvragen:  
+* Hoe is de gemoedstand of energie  level van de student na een pauze of energizer (ten opzichte van ervoor)? Deze kan gemeten worden op dezelfde manier als voor de pauze of energizer. Hiernaast is observatie interessant om de lichaamstaal en emotie van de student af te kunnen lezen.  
+* Gaat de student daarna ook vanzelf weer aan het werk? Observeer: is er een hoge drempel, is er iets voor nodig om deze motivatie weer omhoog te krijgen? Of kan de student nu misschien wel helemaal niet meer aan het werk? Wat doet of zegt de student?  
+
 
 
 ![Probleem opdelen](http://s22.postimg.org/l0badj3n5/IMG_20160217_124924.jpg) 
 
  
-   
+
 **#19 Testontwerp**   
 _Beschrijf een professioneel testontwerp_  
 De student gaat aan het werk terwijl een drone zijn productiviteit bijhoudt en seintjes / opdrachten tussendoor geeft.  
