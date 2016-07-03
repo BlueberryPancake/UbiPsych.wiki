@@ -1,7 +1,7 @@
 ## Veranderingen voor de herkansing  
 (zodat de docent die dit nakijkt niet het hele verslag opnieuw door hoeft te ploegen)  
   
-We hebben tijdens de conceptfase, 4 verschillende concepten bedacht. Om aan te geven hoe we tot ons uiteindelijke concept zijn gekomen, willen we toelichten welke aspecten uit bedachte concepten we daarvoor hebben verwerkt.
+We hebben tijdens de conceptfase, 4 verschillende concepten bedacht. Om aan te geven hoe we tot ons uiteindelijke concept zijn gekomen, willen we toelichten welke aspecten we uit de eerder verzonnen concepten we hebben meegenomen.  
 
 **Concept 1:**  
 De gebruiker yoga en mindfulness oefeningen laten uitvoeren op het moment dat de gebruiker langdurig een verkeerde houding aanneemt. 
