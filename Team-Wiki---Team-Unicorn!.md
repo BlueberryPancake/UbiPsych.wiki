@@ -19,8 +19,8 @@ Vanuit de bovenstaande concepten hebben we meerdere oplossingen samengevoegd en 
 In de eerste drie concepten wilden wij de gebruiker triggeren met de geur van koffie, door hem/haar een rondje te laten lopen of door yoga & mindfulness oefeningen te laten uitvoeren. Wanneer de gebruiker elke 15 minuten een slechte houding aanneemt betekent dat dat hij/zij bezig blijft met opstaan. Dit heeft een negatieve invloed op de vooruitgang in zijn/haar werk. Daarom hebben we er voor gekozen dat het gevolg van de trigger tevens op de werkplaats moet plaatsvinden. Zo hoeft de gebruiker niet steeds op te staan en verbetert hij/zij zijn/haar houding wel.  
   
 Voor aanvullende informatie sturen wij ons vernieuwde labreport mee in bijlage (staat na het Teamverslag in PDF).  
-Tevens sturen wij het onderzoek van Philips dat wij als bron gebruikt hebben mee in bijlage (staat na het Labreport in PDF). Het onderzoek van Philips bewijst de cognitieve werking van de lamp. Op dit onderzoek hebben wij ons concept deels voortgeborduurd.
-
+Tevens sturen wij het onderzoek van Philips dat wij als bron gebruikt hebben mee in bijlage (staat na het Labreport in PDF). Het onderzoek van Philips bewijst de cognitieve werking van de lamp. Op dit onderzoek hebben wij ons concept deels voortgeborduurd.  
+Tot slot is het individuele verslag toegevoegd, om een volledig verslag aan te leveren.  
 
 ## Iteratie 1  
 
