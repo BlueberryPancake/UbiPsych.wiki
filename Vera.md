@@ -492,10 +492,20 @@ Als ik terugkijk naar het originele probleem, dan speelt dit zich ook voornameli
 
 **#31 2de Iteratie Uitvoer gecontroleerde test van het IoT apparaat en/of service**  
 Week 5 van Ubipsych. Nog steeds geen druksensor. Deze hadden we kunnen kopen, maar dan nog zou er voor ons product een hoop meer bij komen kijken. We hebben bijvoorbeeld nodig; een lamp met een dimmer, een druksensor (die veel gewicht aan kan), maar voornamelijk zal het om de kennis gaan om deze twee samen te laten werken.  
+
 Om die reden hebben we gekeken naar alternatieven. Kunnen we wel iets maken, in het superklein, waarmee we in iedergeval ons concept duidelijk kunnen uitleggen? Om die reden hebben we eerst gekeken hoe we met een dimknopje, een lampje feller of zachter kunnen laten branden. Het idee is dat de dimknop in dit geval de druksensor vervangt. Hoe meer druk; hoe meer licht. Hoe verder je de dimknop aandraait (ja dit moet dan met de hand, maar goed, het is een prototype), hoe feller het licht.  
+
+--------------------------------------------------------------------------
+Het concept zoals het nu staat (dimlicht op basis van gemeten druk in de stoel), of zoals het ideaal zou zijn (een compleet eco-systeem) is beiden nog erg ingewikkeld. Hiervoor zouden we een druksensor in een stoel moeten bouwen. Een lamp hier op moeten aansluiten. En het dimlicht op basis van deze data moeten laten branden. 
+
+Het ecosysteem is nog erg groot, maar toch wil ik even terugkomen op het idee van de wearable. Dit omdat de gemoedstand van de student het resultaat is van alles wat hij die dag meemaakt, niet alleen thuis. Ik denk dat dit toch een aspect is dat voor het concept in ieder geval zeer relevant zal zijn. Wellicht kan er zelfs gebruikt gemaakt kunnen worden van de informatie die wearables als de fitbit meten. Deze apparaten meten al hoeveel je beweegt, slaapt, of je genoeg slaapt, goed of slecht, en of je wel vaak genoeg even op staat. Deze apparaten zijn er voor gemaakt om gebruikers zich op de lange duur weer fitter te laten voelen. Voor ons concept is dit heel erg van belang. De fitheid van de student bepaald zijn gemoedstand, mate van concentratie en dus ook werkvermogen. 
+
+Phillips heeft de ambient lights. Deze lichten kunnen al automatisch anders gaan branden op basis van wensen als het gaat om bijvoorbeeld sfeer of rustig wakker worden. Een combinatie van deze twee apparaten zou voor ons concept relevant zijn. De philips ambient light kan worden aangesloten op de data die de fitbit ophaalt. Op basis van deze informatie zou het de omgeving kunnen verlichten. Dit zou een begin kunnen zijn van ons concept, op basis van producten die al bestaan. 
     
 **#32 2de iteratie Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data?**      
-In je ooghoeken is het kleine LED'je van de Arduino echt niet te zien. Het concept zal dus echt aangesloten moeten worden op een groter licht, liefst een systeem dat de hele ruimte subtiel verlicht. Het nadeel hier van is weer dat het product niet meegenomen kan worden. Waarschijnlijk zal de uitwerking van het concept een lampje worden dat makkelijk draagbaar is. Misschien moet er dan nog iets bedacht worden om het licht zo te versterken dat het zodanig opvalt, dat het daadwerkelijk effect gaat hebben.  
+In je ooghoeken is het kleine LED'je van de Arduino echt niet te zien. Opnieuw is over de betrouwbaarheid te zeggen dat er niet met een prototype is getest die harde data genereerd. Data die bestaat uit cijfertjes, gemeten door sensoren. 
+
+Een een duidelijke reactie te krijgen van de testpersoon zal het concept dus echt aangesloten moeten worden op een groter licht, liefst een systeem dat de hele ruimte subtiel verlicht. Het nadeel hier van is weer dat het product niet meegenomen kan worden. Waarschijnlijk zal de uitwerking van het concept een lampje worden dat makkelijk draagbaar is. Misschien moet er dan nog iets bedacht worden om het licht zo te versterken dat het zodanig opvalt, dat het daadwerkelijk effect gaat hebben.  
 
 ----------------------------------------------------------------------
 
