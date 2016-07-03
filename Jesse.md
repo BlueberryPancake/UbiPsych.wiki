@@ -271,7 +271,7 @@ As-Ø: 4 mm
 4. Wat is een alternatief, als je het niet aan de praat krijgt?  
 Het alternatief voor als dit niet lukt is een drukknopje. Maar dan heb ik alleen aan/uit en niet verschillende gradaties van aan.    
   
-De aansturing van een bestaand product met Arduino ging mij qua kennis nog vér boven de pet. Daarbij had ik ook niet de juiste kabels (nog het geld om deze te kopen) om dit te realiseren, of de tijd om dit goed in elkaar te zetten. Tevens vind ik dit totaal niet relevant voor ons eigen product.  
+De aansturing van een bestaand product met Arduino ging mij qua kennis nog vér boven de pet. Daarbij had ik ook niet de juiste kabels (nog het geld om deze te kopen) om dit te realiseren, of de tijd om dit goed in elkaar te zetten.
      
 # Iteratie 4  
 ## Test  
